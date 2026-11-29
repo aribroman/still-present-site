@@ -122,7 +122,7 @@
 },
 "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-tickets-2002932300428": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-11-28T11:46:54Z"
+"checked_at": "2026-11-29T11:47:36Z"
 },
 "https://www.eventbrite.com/e/42nd-overeaters-anonymous-mens-retreat-oceanside-ca-november-20-22-2026-tickets-1996181394286": {
 "checked_at": "2026-11-27T16:37:05Z",
@@ -136,7 +136,7 @@
 },
 "https://www.eventbrite.com/e/yoga-for-recovery-oc-tickets-2003220547583": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-11-28T11:46:54Z"
+"checked_at": "2026-11-29T11:47:34Z"
 },
 "https://www.eventbrite.com/e/a-sublime-life-sobriety-festival-tickets-1253824826809": {
 "checked_at": "2026-11-28T11:46:54Z",
@@ -255,7 +255,7 @@
 },
 "https://www.eventbrite.com/e/drink-school-craft-cocktails-mocktails-with-clean-pour-club-tickets-2004095094376": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-11-28T11:46:57Z"
+"checked_at": "2026-11-29T11:47:35Z"
 },
 "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366406582": {
 "checked_at": "2026-11-28T11:46:57Z",
@@ -310,7 +310,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-group-meeting-english-tickets-2001042685539": {
-"checked_at": "2026-11-10T22:04:24Z",
+"checked_at": "2026-11-29T11:47:35Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-group-meeting-english-tickets-2001042685539",
 "startDate": "2026-11-08T19:00:00-06:00",
 "endDate": "2026-11-08T20:00:00-06:00",
@@ -320,7 +320,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002049876073": {
-"checked_at": "2026-11-10T22:04:24Z",
+"checked_at": "2026-11-29T11:47:35Z",
 "evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002049876073",
 "startDate": "2026-11-04T18:30:00-06:00",
 "endDate": "2026-11-04T19:30:00-06:00",
@@ -330,7 +330,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/herbal-mocktail-mixology-class-tickets-2004148341640": {
-"checked_at": "2026-11-10T22:04:24Z",
+"checked_at": "2026-11-29T11:47:35Z",
 "evidence_url": "https://www.eventbrite.com/e/herbal-mocktail-mixology-class-tickets-2004148341640",
 "startDate": "2026-11-07T14:00:00-06:00",
 "endDate": "2026-11-07T16:00:00-06:00",
@@ -340,7 +340,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002410049361": {
-"checked_at": "2026-11-10T22:04:24Z",
+"checked_at": "2026-11-29T11:47:36Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002410049361",
 "startDate": "2026-11-06T18:00:00-06:00",
 "endDate": "2026-11-06T20:00:00-06:00",
@@ -350,7 +350,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658": {
-"checked_at": "2026-11-10T22:04:25Z",
+"checked_at": "2026-11-29T11:47:36Z",
 "evidence_url": "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658",
 "startDate": "2027-01-15T17:00:00-06:00",
 "endDate": "2027-01-17T12:00:00-06:00",
@@ -362,14 +362,14 @@
 "org": false
 },
 "https://www.eventbrite.com/e/dc-squish-stretch-smoosh-snuggles-with-monique-peter-and-aviva-tickets-1999423773329": {
-"checked_at": "2026-11-10T22:04:25Z",
+"checked_at": "2026-11-29T11:47:38Z",
 "evidence_url": "https://www.eventbrite.com/e/dc-squish-stretch-smoosh-snuggles-with-monique-peter-and-aviva-tickets-1999423773329",
 "startDate": "2026-11-07T13:00:00-05:00",
 "endDate": "2026-11-07T17:30:00-05:00",
 "none": true
 },
 "https://www.eventbrite.com/e/open-mic-wednesdays-at-original-grinds-tickets-1979676714344": {
-"checked_at": "2026-11-10T22:04:25Z",
+"checked_at": "2026-11-29T11:47:39Z",
 "evidence_url": "https://www.eventbrite.com/e/open-mic-wednesdays-at-original-grinds-tickets-1979676714344",
 "startDate": "2026-11-04T19:00:00-05:00",
 "endDate": "2026-11-04T22:00:00-05:00",
@@ -379,7 +379,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1997551590580": {
-"checked_at": "2026-11-10T22:04:25Z",
+"checked_at": "2026-11-29T11:47:37Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1997551590580",
 "startDate": "2026-11-08T15:30:00-05:00",
 "endDate": "2026-11-08T16:30:00-05:00",
@@ -389,7 +389,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/greater-philadelphia-region-convention-of-narcotics-anonymous-2028-tickets-2003705531182": {
-"checked_at": "2026-11-10T22:04:25Z",
+"checked_at": "2026-11-29T11:47:37Z",
 "evidence_url": "https://www.eventbrite.com/e/greater-philadelphia-region-convention-of-narcotics-anonymous-2028-tickets-2003705531182",
 "startDate": "2028-04-14T13:00:00-04:00",
 "endDate": "2028-04-16T12:00:00-04:00",
@@ -401,40 +401,34 @@
 "org": true
 },
 "https://www.eventbrite.com/e/recovery-sound-bath-nov-21-tickets-2002166639315": {
-"checked_at": "2026-11-10T22:04:26Z",
+"checked_at": "2026-11-29T11:47:38Z",
 "evidence_url": "https://www.eventbrite.com/e/recovery-sound-bath-nov-21-tickets-2002166639315",
 "startDate": "2026-11-21T15:30:00-05:00",
 "endDate": "2026-11-21T17:00:00-05:00",
-"price_lo": 39.19,
-"price_hi": 39.19,
 "none": true
 },
 "https://www.eventbrite.com/e/celebrate-you-tickets-1988871461079": {
-"checked_at": "2026-11-10T22:04:26Z",
+"checked_at": "2026-11-29T11:47:38Z",
 "evidence_url": "https://www.eventbrite.com/e/celebrate-you-tickets-1988871461079",
 "startDate": "2026-11-21T18:00:00-05:00",
 "endDate": "2026-11-21T21:00:00-05:00",
-"price_lo": 0.0,
-"price_hi": 0.0,
 "quote": "ALCOHOL FREE event",
 "where": "event description",
 "match": "ALCOHOL FREE",
 "org": false
 },
 "https://www.eventbrite.com/e/pedal-for-p-man-11-tickets-2002463859308": {
-"checked_at": "2026-11-10T22:04:26Z",
+"checked_at": "2026-11-29T11:47:39Z",
 "evidence_url": "https://www.eventbrite.com/e/pedal-for-p-man-11-tickets-2002463859308",
 "startDate": "2026-11-14T10:00:00-05:00",
 "endDate": "2026-11-14T15:00:00-05:00",
-"price_lo": 17.85,
-"price_hi": 60.54,
 "quote": "Join us for the 11th annual Pedal for P-Man event, where we bike together to raise awareness and funds for Sober Social Activities!",
 "where": "event description",
 "match": "Sober",
 "org": false
 },
 "https://www.eventbrite.com/e/atlanta-new-years-eve-mega-event-cacao-kirtan-potluck-yoga-breathwork-tickets-2003981847652": {
-"checked_at": "2026-11-10T22:04:26Z",
+"checked_at": "2026-11-29T11:47:40Z",
 "evidence_url": "https://www.eventbrite.com/e/atlanta-new-years-eve-mega-event-cacao-kirtan-potluck-yoga-breathwork-tickets-2003981847652",
 "startDate": "2026-12-31T19:30:00-05:00",
 "endDate": "2027-01-01T00:30:00-05:00",
@@ -446,43 +440,37 @@
 "org": false
 },
 "https://www.eventbrite.com/e/babas-presents-i-hate-being-sober-tickets-2003818947413": {
-"checked_at": "2026-11-10T22:04:27Z",
-"evidence_url": "https://www.eventbrite.com/e/babas-presents-i-hate-being-sober-tickets-2003818947413",
+"checked_at": "2026-11-29T11:47:43Z",
+"evidence_url": "https://www.eventbrite.com/e/highness-cuisine-presents-i-hate-being-sober-tickets-2003818947413",
 "startDate": "2026-11-26T21:30:00-05:00",
 "endDate": "2026-11-27T03:00:00-05:00",
-"price_lo": 0.0,
-"price_hi": 25.24,
 "quote": "Kick back, ditch the dry vibes, and join us for a wild time where sobriety takes a backseat.",
 "where": "event description",
 "match": "sobriety",
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-2003666099240": {
-"checked_at": "2026-11-10T22:04:28Z",
+"checked_at": "2026-11-29T11:47:40Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-2003666099240",
 "startDate": "2026-11-19T21:00:00-05:00",
 "endDate": "2026-11-19T23:00:00-05:00",
-"price_lo": 10.64,
-"price_hi": 19.28,
 "quote": "6 comics: 2 are drunk, 2 are high, 2 are sober and 1 wins $100!",
 "where": "event description",
 "match": "sober",
 "org": false
 },
 "https://www.eventbrite.com/e/i-hate-being-sober-babas-thanksgiving-night-free-wrsvp-tickets-2003784957749": {
-"checked_at": "2026-11-10T22:04:28Z",
-"evidence_url": "https://www.eventbrite.com/e/i-hate-being-sober-babas-thanksgiving-night-free-wrsvp-tickets-2003784957749",
+"checked_at": "2026-11-29T11:47:40Z",
+"evidence_url": "https://www.eventbrite.com/e/i-hate-being-sober-highness-thanksgiving-night-free-wrsvp-tickets-2003784957749",
 "startDate": "2026-11-26T22:00:00-05:00",
 "endDate": "2026-11-27T02:00:00-05:00",
-"price_lo": 0.0,
-"price_hi": 19.44,
-"quote": "Eventbrite - Conflict Ent presents I HATE BEING SOBER @ BABA'S THANKSGIVING NIGHT (FREE W/RSVP) - Thursday, November 26, 2026 at Baba's Kitchen, Atlanta, GA.",
+"quote": "Eventbrite - Conflict Ent presents I HATE BEING SOBER @ HIGHNESS THANKSGIVING NIGHT (FREE W/RSVP) - Thursday, November 26, 2026 at Highness Cuisine, Atlanta, GA.",
 "where": "page description",
 "match": "SOBER",
 "org": false
 },
 "https://www.eventbrite.com/e/mocktails-monologues-tickets-2004024438041": {
-"checked_at": "2026-11-10T22:04:28Z",
+"checked_at": "2026-11-29T11:47:44Z",
 "evidence_url": "https://www.eventbrite.com/e/mocktails-monologues-tickets-2004024438041",
 "startDate": "2026-11-09T18:00:00-05:00",
 "endDate": "2026-11-09T21:00:00-05:00",
