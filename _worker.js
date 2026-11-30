@@ -18,6 +18,7 @@ function sbCors(request, url) {
     'https://stillpresent.pages.dev',
     'https://appassets.androidplatform.net',
     'https://aribroman.github.io',
+    'stillpresent://app',
   ];
   if (origin && (allowed.includes(origin) || origin.endsWith('.pages.dev'))) {
     h['Access-Control-Allow-Origin'] = origin;

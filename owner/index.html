@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a0a0a">
+<title>Owner · Still Present</title>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;src:url(/fonts/CormorantGaramond-500.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:400;src:url(/fonts/Inter-400.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:600;src:url(/fonts/Inter-600.ttf) format("truetype");font-display:swap}
+:root{--bg:#0a0a0a;--s1:#141414;--s2:#1c1c1e;--line:#2c2c2e;--line2:#3a3a3c;--gold:#c9a96e;--goldlo:#8b7248;--ivory:#f5f0e8;--muted:#b8b0a0;--dim:#5a5550;--ok:#9fbf8a;--bad:#e08a80}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ivory);font:400 16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% 20%,rgba(201,169,110,.07),transparent 65%) fixed,var(--bg)}
+main{max-width:520px;margin:0 auto;padding:calc(1rem + env(safe-area-inset-top)) 1.25rem 3rem}
+.top{display:flex;align-items:center;gap:.6rem;min-height:48px}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.5rem;letter-spacing:.06em;color:var(--gold);flex:1}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:2rem;line-height:1.15;margin:.8rem 0 .4rem}
+h3{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:500;margin:1.6rem 0 .6rem}
+p{margin:.4rem 0}.muted{color:var(--muted)}.small{font-size:.875rem}
+input{font:inherit;font-size:16px;color:var(--ivory);background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;width:100%;outline:none;color-scheme:dark;margin:.5rem 0}
+input:focus{border-color:var(--goldlo)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:disabled{opacity:.45;cursor:default}
+.primary{display:block;width:100%;background:var(--gold);color:#16120a;font-weight:600;border-radius:14px;padding:.9rem 1rem;margin:.6rem 0}
+.ghost{display:block;width:100%;border:1px solid var(--line2);color:var(--muted);border-radius:14px;padding:.8rem 1rem;margin:.4rem 0}
+.link{color:var(--muted);text-decoration:underline;font-size:.875rem;padding:.4rem 0}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem;margin:.7rem 0}
+.row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.name{font-weight:600;flex:1;min-width:0;overflow-wrap:anywhere}
+.email{color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}
+.note{margin:.5rem 0 0;font-size:.95rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.when{color:var(--dim);font-size:.8rem;margin-top:.3rem}
+.pill{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:.15rem .6rem;border:1px solid var(--line2);color:var(--muted)}
+.pill.ok{color:var(--ok);border-color:#4d6043}
+.act{display:flex;gap:.5rem;margin-top:.8rem}
+.act button{flex:1;margin:0;padding:.7rem}
+.msg{border-radius:12px;padding:.7rem .9rem;margin:.6rem 0;font-size:.95rem;background:var(--s2);border:1px solid var(--line)}
+.msg.err{border-color:#6b3a35;color:var(--bad)}
+.empty{color:var(--muted);text-align:center;padding:1.2rem 0}
+.tabs{display:flex;gap:.35rem;margin:.6rem 0 .2rem;overflow-x:auto}
+.tabs button{flex:1;white-space:nowrap;border:1px solid var(--line2);border-radius:99px;padding:.45rem .7rem;font-size:.85rem;color:var(--muted)}
+.tabs button.on{background:var(--gold);color:#16120a;border-color:var(--gold);font-weight:600}
+.tabs .badge{display:inline-block;min-width:1.2em;margin-left:.3rem;padding:0 .35rem;border-radius:99px;background:var(--bad);color:#16120a;font-size:.72rem;font-weight:600}
+.tabs button.on .badge{background:#16120a;color:var(--gold)}
+.pill.warn{color:#e0b070;border-color:#6b5535}.pill.bad{color:var(--bad);border-color:#6b3a35}
+.stats{color:var(--muted);font-size:.85rem;margin-top:.3rem}
+.post{white-space:pre-wrap;overflow-wrap:anywhere;margin:.5rem 0 0}
+.act.wrap{flex-wrap:wrap}.act.wrap button{flex:1 1 30%}
+.card.tap{cursor:pointer}.card.tap:active{border-color:var(--goldlo)}
+.why{font-size:.8rem;color:#e0b070;margin-top:.3rem}
+.sub{display:flex;gap:.5rem;margin:.3rem 0}.sub button{font-size:.85rem;color:var(--muted);padding:.3rem .2rem;border-bottom:2px solid transparent}.sub button.on{color:var(--ivory);border-color:var(--gold)}
+.back{display:flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.9rem;padding:.4rem 0}
+[hidden]{display:none!important}
+
+.swatch{display:inline-block;width:12px;height:12px;border-radius:99px;vertical-align:middle;margin-right:.4rem;border:1px solid rgba(255,255,255,.2)}
+.pill{display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:99px;border:1px solid var(--line2);color:var(--muted);letter-spacing:.04em}
+.pill.ok{border-color:rgba(159,191,138,.45);color:var(--ok);background:rgba(159,191,138,.08)}
+.pill.warn{border-color:rgba(201,169,110,.45);color:var(--gold);background:rgba(201,169,110,.08)}
+.pill.bad{border-color:rgba(224,138,128,.45);color:var(--bad);background:rgba(224,138,128,.08)}
+.cacts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.75rem}
+.cacts button,.cacts a{font-size:.82rem;border:1px solid var(--line2);border-radius:10px;padding:.45rem .72rem;color:var(--ivory);text-decoration:none;background:var(--s2)}
+.cacts button.hi{border-color:var(--goldlo);color:var(--gold)}
+.cacts button.danger{border-color:rgba(224,138,128,.45);color:var(--bad)}
+.fld{margin:.75rem 0}
+.fld label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:.2rem}
+.fld input[type="text"],.fld input[type="url"],.fld input[type="tel"],.fld input[type="date"],.fld input[type="number"]{margin:0}
+.color-row{display:flex;gap:.5rem;align-items:center}
+.color-row input[type="color"]{width:54px;height:44px;padding:4px;margin:0;border-radius:10px;cursor:pointer;flex:none}
+.chk{display:flex;align-items:center;gap:.6rem;margin:.85rem 0;font-size:.95rem}
+.chk input{width:20px;height:20px;margin:0;accent-color:var(--gold)}
+.evrow{background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:.75rem;margin:.5rem 0}
+.evrow input{background:var(--s1);margin:.28rem 0;padding:.58rem .75rem;font-size:.92rem}
+.toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:var(--gold);color:#16120a;font-weight:600;font-size:.88rem;padding:.55rem 1rem;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:50}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><div class="brand">Still Present · Owner</div><button id="out" class="link" hidden>Sign out</button></div>
+  <div id="msg" class="msg" hidden></div>
+
+  <section id="v-email" hidden>
+    <h2>Sign in</h2>
+    <p class="muted">For the owner only. Enter your email and we'll send you a sign-in email.</p>
+    <input id="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com">
+    <button id="send" class="primary">Send sign-in email</button>
+  </section>
+
+  <section id="v-code" hidden>
+    <h2>Check your email</h2>
+    <p class="muted">An email is on its way to <b id="sentto"></b>. Enter the code from it, or press and hold the sign-in link in it, copy it, and paste it here. (Don't tap the link.)</p>
+    <input id="code" type="text" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" placeholder="Code or sign-in link">
+    <button id="verify" class="primary">Sign in</button>
+    <button id="back" class="ghost">Use a different email</button>
+  </section>
+
+  <section id="v-list" hidden>
+    <p class="muted small">Signed in as <span id="who"></span></p>
+    <div id="notowner" hidden>
+      <h2>Not an owner yet</h2>
+      <p class="muted">This account can't approve hosts yet. Add <b id="ownemail"></b> to <code>private.owners</code> in Supabase, then tap Refresh.</p>
+    </div>
+    <div id="lists">
+      <div class="tabs" role="tablist">
+        <button data-tab="hosts" class="on">Hosts</button>
+        <button data-tab="groups">Groups</button>
+        <button data-tab="held">Held for review<span class="badge" id="b-held" hidden></span></button>
+        <button data-tab="reports">Reports<span class="badge" id="b-reports" hidden></span></button>
+        <button data-tab="centers">Centers</button>
+      </div>
+      <div id="t-hosts">
+        <h3>Waiting for approval</h3><div id="pending"></div>
+        <h3>Approved hosts</h3><div id="verified"></div>
+      </div>
+      <div id="t-groups" hidden>
+        <p class="muted small">Every group, including closed ones. Reading a group doesn't make you a member, and you never show in member lists.</p>
+        <div id="groups"></div>
+      </div>
+      <div id="t-held" hidden>
+        <p class="muted small">Posts the word filter held. Only the person who wrote it sees it (as "Waiting for review") until you approve or delete it.</p>
+        <div id="held"></div>
+      </div>
+      <div id="t-reports" hidden>
+        <div class="sub"><button data-rs="open" class="on">Open</button><button data-rs="resolved">Resolved</button></div>
+        <div id="reports"></div>
+      </div>
+      <div id="t-centers" hidden>
+        <p class="muted small">Create and brand treatment centers or sober homes. Changes go live immediately in the app, preview, and aggregate staff dashboard.</p>
+        <button id="c-new" class="primary">+ New center</button>
+        <div id="centers-list"></div>
+      </div>
+    </div>
+    <div id="v-group" hidden>
+      <button id="gback" class="back">‹ All groups</button>
+      <h2 id="gname"></h2>
+      <div id="gstats" class="stats"></div>
+      <h3>Board</h3><div id="gposts"></div>
+      <button id="gmore" class="ghost" hidden>Load older posts</button>
+      <h3>Members</h3><div id="gmembers"></div>
+    </div>
+
+    <div id="v-center-form" hidden>
+      <button id="cback" class="back">‹ All centers</button>
+      <h2 id="cf-title">New center</h2>
+      <p class="muted small">Branding appears inside the app only — never on the lock screen or notifications.</p>
+      <div class="fld"><label for="cf-name">Center name *</label><input id="cf-name" type="text" placeholder="Sunrise Recovery" maxlength="120"></div>
+      <div class="fld"><label for="cf-code">Center code * (4–24 letters/numbers)</label><input id="cf-code" type="text" placeholder="SUNRISE24" maxlength="24" autocapitalize="characters" autocomplete="off"></div>
+      <div class="fld"><label for="cf-tagline">Tagline (optional)</label><input id="cf-tagline" type="text" placeholder="Alumni support, one day at a time" maxlength="140"></div>
+      <div class="fld"><label for="cf-color-hex">Accent color</label><div class="color-row"><input id="cf-color" type="color" value="#7fa99b"><input id="cf-color-hex" type="text" value="#7fa99b" maxlength="9"></div></div>
+      <div class="fld"><label for="cf-logo">Logo URL (optional HTTPS image)</label><input id="cf-logo" type="url" placeholder="https://..."></div>
+      <h3>Support phone lines (shown on Urge screen)</h3>
+      <div class="fld"><label for="cf-urge-label">24/7 line button label</label><input id="cf-urge-label" type="text" placeholder="Call Sunrise 24/7" maxlength="60"></div>
+      <div class="fld"><label for="cf-urge-phone">24/7 line phone number</label><input id="cf-urge-phone" type="tel" placeholder="1-800-555-0199" maxlength="40"></div>
+      <div class="fld"><label for="cf-coord-label">Alumni coordinator label</label><input id="cf-coord-label" type="text" placeholder="Alumni Coordinator" maxlength="60"></div>
+      <div class="fld"><label for="cf-coord-phone">Alumni coordinator phone</label><input id="cf-coord-phone" type="tel" placeholder="1-800-555-0142" maxlength="40"></div>
+      <h3>Alumni events (shown on Hub screen)</h3>
+      <div id="cf-events"></div>
+      <button id="cf-add-ev" type="button" class="ghost">+ Add alumni event</button>
+      <h3>License & status</h3>
+      <div class="fld"><label for="cf-expires">Expiration date (optional — app drops branding after this date)</label><input id="cf-expires" type="date"></div>
+      <div class="fld"><label for="cf-fee">Flat monthly fee USD (private admin note only)</label><input id="cf-fee" type="number" min="0" step="1" placeholder="500"></div>
+      <label class="chk"><input id="cf-active" type="checkbox" checked><span>Active (clients can connect &amp; see branding)</span></label>
+      <button id="cf-save" type="button" class="primary">Save center</button>
+      <button id="cf-cancel" type="button" class="ghost">Cancel</button>
+    </div>
+    <button id="refresh" class="ghost">Refresh</button>
+  </section>
+<div id="toast" class="toast" hidden></div>
+</main>
+<script>
+(() => {
+const URL_ = "https://stillpresent.pages.dev/sb"   /* v3.6.10: through this site's pass-through (site/_worker.js) */, KEY = "sb_publishable_1qWsXhxNm-2MquSQZzd11Q_V_IQ8j3K", SKEY = 'present_owner_v1'
+const $ = id => document.getElementById(id)
+let S = null, pendingEmail = ''
+try { S = JSON.parse(localStorage.getItem(SKEY) || 'null') } catch (e) { S = null }
+const save = () => { try { S ? localStorage.setItem(SKEY, JSON.stringify(S)) : localStorage.removeItem(SKEY) } catch (e) {} }
+class GErr extends Error { constructor(code, detail) { super(code); this.code = code; this.detail = detail } }
+
+async function call(path, { method = 'GET', body, auth = true } = {}) {
+  const h = { apikey: KEY, 'Content-Type': 'application/json' }
+  if (auth && S && S.access_token) h.Authorization = 'Bearer ' + S.access_token
+  let r
+  try {
+    const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 20000)
+    r = await fetch(URL_ + path, { method, headers: h, body: body === undefined ? undefined : JSON.stringify(body), signal: ctl.signal })
+    clearTimeout(tm)
+  } catch (e) { throw new GErr('offline') }
+  const txt = await r.text(); let j = null; try { j = txt ? JSON.parse(txt) : null } catch (e) {}
+  if (r.ok) return j
+  const m = (j && (j.message || j.msg || j.error_description || j.error_code || j.error)) || ''
+  if (['not_owner', 'not_found', 'bad_status', 'invalid_code', 'invalid_name', 'invalid_events'].includes(m)) throw new GErr(m)
+  if (j && j.code === '23505') throw new GErr('dup_code')
+  if (r.status === 401 || /jwt|token/i.test(m)) throw new GErr('auth', m)
+  if (r.status === 429 || /rate limit/i.test(m)) throw new GErr('slow_down', m)
+  if (r.status >= 500) throw new GErr('asleep', m)
+  throw new GErr('failed', m || String(r.status))
+}
+function keep(j) {
+  if (!j || !j.access_token) throw new GErr('failed')
+  S = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || (Math.floor(Date.now() / 1000) + (j.expires_in || 3600)),
+        user: { id: j.user.id, email: (j.user.email || '') } }
+  save(); return S
+}
+async function fresh() {
+  if (!S || (S.expires_at && S.expires_at - 60 > Date.now() / 1000)) return
+  try { keep(await call('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: S.refresh_token }, auth: false })) }
+  catch (e) { if (e.code === 'auth' || e.code === 'failed') { S = null; save() } throw e }
+}
+async function rpc(fn, args = {}) {
+  await fresh()
+  if (!S) throw new GErr('auth')
+  try { return await call('/rest/v1/rpc/' + fn, { method: 'POST', body: args }) }
+  catch (e) { if (e.code === 'auth' && S && S.refresh_token) { S.expires_at = 0; await fresh(); return call('/rest/v1/rpc/' + fn, { method: 'POST', body: args }) } throw e }
+}
+function readCode(input) {
+  const v = String(input || '').trim()
+  const m = v.match(/[?&]token=([^&\s#]+)/), ty = v.match(/[?&]type=([a-z_]+)/)
+  if (m) return { token_hash: decodeURIComponent(m[1]), type: ty ? ty[1] : 'magiclink' }
+  const d = v.replace(/[\s-]/g, '')
+  if (/^\d{6,10}$/.test(d)) return { token: d }
+  return null
+}
+const WORDS = { offline: "Can't reach the server. Check the connection and try again.", asleep: 'The server is waking up or busy. Try again in a minute.',
+  slow_down: 'Too many tries. Wait a minute, then try again.', bad_email: 'That email doesn\'t look right.', bad_code: "That code or link didn't work. Send a new email and try again.",
+  auth: 'Your sign-in ended. Sign in again.', not_found: 'That is not there anymore. Tap Refresh.', bad_status: 'That did not work. Tap Refresh.', not_owner: "This account isn't an owner.", failed: 'Something went wrong. Try again.' }
+function say(code, isErr = true) {
+  const el = $('msg'); if (!code) { el.hidden = true; return }
+  el.textContent = WORDS[code] || code; el.className = 'msg' + (isErr ? ' err' : ''); el.hidden = false
+}
+function view(v) { for (const x of ['email', 'code', 'list']) $('v-' + x).hidden = x !== v; $('out').hidden = v !== 'list' }
+const fmt = t => { try { return new Date(t).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) } catch (e) { return t || '' } }
+
+function card(r) {
+  const c = document.createElement('div'); c.className = 'card'
+  const top = document.createElement('div'); top.className = 'row'
+  const n = document.createElement('div'); n.className = 'name'; n.textContent = r.name || r.email || 'No name'
+  const p = document.createElement('span'); p.className = 'pill' + (r.status === 'verified' ? ' ok' : ''); p.textContent = r.status === 'verified' ? 'Approved' : 'Waiting'
+  top.append(n, p); c.append(top)
+  if (r.email && r.name) { const e = document.createElement('div'); e.className = 'email'; e.textContent = r.email; c.append(e) }
+  if (r.note) { const o = document.createElement('p'); o.className = 'note'; o.textContent = r.note; c.append(o) }
+  const w = document.createElement('div'); w.className = 'when'
+  w.textContent = 'Asked ' + fmt(r.created_at) + (r.verified_at && r.status === 'verified' ? ' · approved ' + fmt(r.verified_at) : ''); c.append(w)
+  const a = document.createElement('div'); a.className = 'act'
+  const b = document.createElement('button')
+  if (r.status === 'verified') { b.className = 'ghost'; b.textContent = 'Revoke'; b.onclick = () => act(b, 'owner_revoke_host', { user_id: r.user_id }, 'Revoke host access for ' + (r.email || r.name) + '? Groups they already made stay.') }
+  else { b.className = 'primary'; b.textContent = 'Approve'; b.onclick = () => act(b, 'owner_approve_host', { request_id: r.user_id }) }
+  b.dataset.uid = r.user_id; a.append(b); c.append(a)
+  return c
+}
+async function act(btn, fn, args, ask) {
+  if (ask && !confirm(ask)) return
+  btn.disabled = true; say(null)
+  try { await rpc(fn, args); await load() } catch (e) { btn.disabled = false; handle(e) }
+}
+function handle(e) {
+  if (e.code === 'auth' && !S) { view('email'); say('auth'); return }
+  say(e.code || 'failed')
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e }
+function btn(cls, text, fn) { const b = el('button', cls, text); b.onclick = () => fn(b); return b }
+const REASON = { spam: 'Spam or selling', harassment: 'Harassment or hate', contact_info: 'Contact info / private contact', crisis: 'Someone may be in crisis', other: 'Something else' }
+const KIND = { sale: 'drug selling / sourcing', hold: 'selling or private contact', threat: 'threat', slur: 'slur' }
+let TAB = 'hosts', RS = 'open', G = null   // G = the open group {id, name, last}
+async function run(b, fn, args, ask) {
+  if (ask && !confirm(ask)) return false
+  if (b) b.disabled = true; say(null)
+  try { await rpc(fn, args); return true } catch (e) { if (b) b.disabled = false; handle(e); return false }
+}
+function postCard(p, opts = {}) {
+  const c = el('div', 'card'); c.dataset.pid = p.id
+  const top = el('div', 'row'); top.append(el('div', 'name', (p.author_name || 'Someone') + (p.author_role === 'host' ? ' (host)' : '')))
+  if (p.held) top.append(el('span', 'pill warn', 'Held'))
+  if (p.hidden_at) top.append(el('span', 'pill bad', p.hidden_reason === 'reports' ? 'Hidden after reports' : p.hidden_reason === 'admin' ? 'Hidden by you' : 'Hidden by host'))
+  if (p.open_reports) top.append(el('span', 'pill bad', p.open_reports + (p.open_reports === 1 ? ' report' : ' reports')))
+  if (p.author_status && p.author_status !== 'active') top.append(el('span', 'pill', p.author_status))
+  c.append(top)
+  if (opts.group) c.append(el('div', 'email', 'in ' + opts.group))
+  c.append(el('p', 'post', p.body))
+  if (p.held && (p.held_kind || p.held_match)) c.append(el('div', 'why', 'Held for: ' + (KIND[p.held_kind] || p.held_kind || '') + (p.held_match ? ' — “' + p.held_match + '”' : '')))
+  c.append(el('div', 'when', fmt(p.created_at)))
+  const a = el('div', 'act wrap')
+  const after = opts.after || (() => refresh())
+  if (p.held) a.append(btn('primary', 'Approve', async b => { if (await run(b, 'owner_unhide_post', { p_post_id: p.id })) after() }))
+  else if (p.hidden_at) a.append(btn('ghost', 'Show again', async b => { if (await run(b, 'owner_unhide_post', { p_post_id: p.id })) after() }))
+  else a.append(btn('ghost', 'Hide', async b => { if (await run(b, 'owner_hide_post', { p_post_id: p.id })) after() }))
+  a.append(btn('ghost', 'Delete', async b => { if (await run(b, 'owner_delete_post', { p_post_id: p.id }, 'Delete this post for everyone? This cannot be undone.')) after() }))
+  if (opts.openGroup) a.append(btn('ghost', 'Open group', () => openGroup({ id: opts.openGroup, name: opts.group })))
+  c.append(a); return c
+}
+async function loadHosts() {
+  const rows = await rpc('owner_list_host_requests')
+  const pe = $('pending'), ve = $('verified'); pe.textContent = ''; ve.textContent = ''
+  for (const r of rows || []) (r.status === 'verified' ? ve : pe).append(card(r))
+  if (!pe.children.length) pe.innerHTML = '<div class="empty">No one is waiting.</div>'
+  if (!ve.children.length) ve.innerHTML = '<div class="empty">No approved hosts yet.</div>'
+}
+async function loadGroups() {
+  const rows = await rpc('owner_list_groups'), box = $('groups'); box.textContent = ''
+  for (const g of rows || []) {
+    const c = el('div', 'card tap'); c.dataset.gid = g.id
+    const top = el('div', 'row'); top.append(el('div', 'name', g.name))
+    if (g.archived_at) top.append(el('span', 'pill', 'Closed'))
+    if (g.held_count) top.append(el('span', 'pill warn', g.held_count + ' held'))
+    if (g.open_reports) top.append(el('span', 'pill bad', g.open_reports + (g.open_reports === 1 ? ' report' : ' reports')))
+    c.append(top, el('div', 'email', 'Host: ' + (g.host_name || '—')),
+      el('div', 'stats', g.member_count + (g.member_count === 1 ? ' member' : ' members') + ' · ' + g.post_count + (g.post_count === 1 ? ' post' : ' posts') + ' · ' + (g.lang === 'es' ? 'Spanish' : 'English') + ' · ' + g.post_limit_per_hour + '/hour'),
+      el('div', 'when', 'Made ' + fmt(g.created_at) + (g.last_post_at ? ' · last post ' + fmt(g.last_post_at) : ' · no posts yet')))
+    c.onclick = () => openGroup(g); box.append(c)
+  }
+  if (!box.children.length) box.innerHTML = '<div class="empty">No groups yet.</div>'
+}
+async function loadHeld() {
+  const rows = await rpc('owner_list_held'), box = $('held'); box.textContent = ''
+  for (const p of rows || []) box.append(postCard({ ...p, held: true }, { group: p.group_name, openGroup: p.group_id }))
+  if (!box.children.length) box.innerHTML = '<div class="empty">Nothing is waiting for review.</div>'
+  badge('b-held', (rows || []).length)
+}
+async function loadReports() {
+  const rows = await rpc('owner_list_reports', { p_status: RS }), box = $('reports'); box.textContent = ''
+  for (const r of rows || []) {
+    const c = el('div', 'card'); c.dataset.rid = r.id
+    const top = el('div', 'row'); top.append(el('div', 'name', REASON[r.reason] || r.reason))
+    top.append(el('span', 'pill' + (r.status === 'open' ? ' bad' : ' ok'), r.status === 'open' ? 'Open' : r.status === 'dismissed' ? 'Dismissed' : 'Handled'))
+    c.append(top, el('div', 'email', 'in ' + r.group_name + ' · reported by ' + (r.reporter_name || 'someone who left')))
+    if (r.note) c.append(el('p', 'note', 'Note: ' + r.note))
+    c.append(el('p', 'post', (r.post_author || 'Someone') + ': ' + r.post_body + (r.post_deleted ? '  (deleted)' : r.post_hidden ? '  (hidden)' : '')))
+    c.append(el('div', 'when', 'Reported ' + fmt(r.created_at) + (r.resolved_at ? ' · resolved ' + fmt(r.resolved_at) : '')))
+    const a = el('div', 'act wrap')
+    if (r.status === 'open') {
+      a.append(btn('ghost', 'Dismiss', async b => { if (await run(b, 'owner_resolve_report', { p_report_id: r.id, p_status: 'dismissed' })) refresh() }))
+      if (!r.post_deleted && !r.post_hidden) a.append(btn('primary', 'Hide post', async b => { if (await run(b, 'owner_hide_post', { p_post_id: r.post_id }) && await run(null, 'owner_resolve_report', { p_report_id: r.id, p_status: 'actioned' })) refresh() }))
+      if (!r.post_deleted) a.append(btn('ghost', 'Delete post', async b => { if (await run(b, 'owner_delete_post', { p_post_id: r.post_id }, 'Delete this post for everyone? This cannot be undone.')) refresh() }))
+    }
+    a.append(btn('ghost', 'Open group', () => openGroup({ id: r.group_id, name: r.group_name })))
+    c.append(a); box.append(c)
+  }
+  if (!box.children.length) box.innerHTML = '<div class="empty">' + (RS === 'open' ? 'No open reports.' : 'No resolved reports yet.') + '</div>'
+  if (RS === 'open') badge('b-reports', (rows || []).length)
+}
+function badge(id, n) { const b = $(id); b.textContent = n; b.hidden = !n }
+async function openGroup(g) {
+  G = { id: g.id, name: g.name, last: null }
+  $('lists').hidden = true; $('v-group').hidden = false; $('gname').textContent = g.name || 'Group'
+  $('gposts').textContent = ''; $('gmembers').textContent = ''; window.scrollTo(0, 0)
+  await loadGroup(false)
+}
+async function loadGroup(more) {
+  if (!G) return
+  say(null)
+  try {
+    const [ps, ms] = await Promise.all([rpc('owner_group_posts', { p_group_id: G.id, p_before: more ? G.last : null, p_limit: 50 }), more ? null : rpc('owner_group_members', { p_group_id: G.id })])
+    const box = $('gposts'); if (!more) box.textContent = ''
+    for (const p of ps || []) box.append(postCard(p, { after: () => loadGroup(false) }))
+    if (!box.children.length) box.innerHTML = '<div class="empty">No posts yet.</div>'
+    G.last = ps && ps.length ? ps[ps.length - 1].created_at : G.last
+    $('gmore').hidden = !(ps && ps.length === 50)
+    if (ms) {
+      const mb = $('gmembers'); mb.textContent = ''
+      const act = ms.filter(m => m.status === 'active').length
+      $('gstats').textContent = act + (act === 1 ? ' member' : ' members') + ' · you are reading as the app team (not a member)'
+      for (const m of ms) {
+        const c = el('div', 'card'); c.dataset.uid = m.user_id
+        const top = el('div', 'row'); top.append(el('div', 'name', m.display_name))
+        top.append(el('span', 'pill' + (m.role === 'host' ? ' ok' : ''), m.role === 'host' ? 'Host' : 'Member'))
+        if (m.status !== 'active') top.append(el('span', 'pill bad', m.status === 'removed' ? 'Removed' : 'Left'))
+        c.append(top, el('div', 'when', 'Joined ' + fmt(m.joined_at) + ' · ' + m.post_count + (m.post_count === 1 ? ' post' : ' posts')))
+        if (m.role === 'member' && m.status === 'active') {
+          const a = el('div', 'act')
+          a.append(btn('ghost', 'Remove', async b => {
+            if (!confirm('Remove ' + m.display_name + ' from this group? They cannot join again with a code.')) return
+            const hide = confirm('Also hide everything ' + m.display_name + ' posted in this group? (OK = hide, Cancel = keep the posts)')
+            if (await run(b, 'owner_remove_member', { p_group_id: G.id, p_user_id: m.user_id, p_hide_posts: hide })) loadGroup(false)
+          }))
+          c.append(a)
+        }
+        mb.append(c)
+      }
+    }
+  } catch (e) { handle(e) }
+}
+function showTab(t) {
+  TAB = t; for (const b of document.querySelectorAll('.tabs button')) b.classList.toggle('on', b.dataset.tab === t)
+  for (const x of ['hosts', 'groups', 'held', 'reports', 'centers']) $('t-' + x).hidden = x !== t
+  $('v-group').hidden = true; $('v-center-form').hidden = true; $('lists').hidden = false; G = null; CE = null
+}
+async function refresh() {
+  if (G) return loadGroup(false)
+  if (CE) return
+  say(null)
+  try {
+    if (TAB === 'hosts') await loadHosts()
+    else if (TAB === 'groups') await loadGroups()
+    else if (TAB === 'held') await loadHeld()
+    else if (TAB === 'centers') await loadCenters()
+    else await loadReports()
+    if (TAB !== 'held') rpc('owner_list_held').then(r => badge('b-held', (r || []).length)).catch(() => {})
+    if (TAB !== 'reports' || RS !== 'open') rpc('owner_list_reports', { p_status: 'open' }).then(r => badge('b-reports', (r || []).length)).catch(() => {})
+  } catch (e) { handle(e) }
+}
+
+let CE = null, CENTERS_CACHE = []
+const SITE_ORIGIN = 'https://stillpresent.pages.dev'
+let toastTimer = null
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.hidden = false
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true }, 2200)
+}
+async function copyText(txt, label) {
+  try { await navigator.clipboard.writeText(txt); toast(label || 'Copied') }
+  catch (e) {
+    const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0'
+    document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); toast(label || 'Copied') } catch (e2) { prompt('Copy link:', txt) }
+    ta.remove()
+  }
+}
+function addEvRow(ev = {}) {
+  const wrap = el('div', 'evrow')
+  const iTitle = document.createElement('input'); iTitle.type = 'text'; iTitle.placeholder = 'Event title (e.g. Alumni Coffee)'; iTitle.value = ev.title || ''; iTitle.dataset.k = 'title'
+  const iWhen = document.createElement('input'); iWhen.type = 'text'; iWhen.placeholder = 'When (e.g. Saturdays · 10:00 AM)'; iWhen.value = ev.when || ''; iWhen.dataset.k = 'when'
+  const iWhere = document.createElement('input'); iWhere.type = 'text'; iWhere.placeholder = 'Where (e.g. Sunrise Courtyard)'; iWhere.value = ev.where || ''; iWhere.dataset.k = 'where'
+  const iNote = document.createElement('input'); iNote.type = 'text'; iNote.placeholder = 'Note (optional)'; iNote.value = ev.note || ''; iNote.dataset.k = 'note'
+  const rm = btn('link', 'Remove event', () => wrap.remove())
+  wrap.append(iTitle, iWhen, iWhere, iNote, rm)
+  $('cf-events').append(wrap)
+}
+function readEvents() {
+  const out = []
+  for (const row of $('cf-events').querySelectorAll('.evrow')) {
+    const o = {}
+    for (const inp of row.querySelectorAll('input')) o[inp.dataset.k] = inp.value.trim()
+    if (o.title || o.when || o.where) out.push(o)
+  }
+  return out
+}
+function openCenterForm(c) {
+  CE = c ? c.id : 'new'
+  say(null)
+  $('lists').hidden = true; $('v-group').hidden = true; $('v-center-form').hidden = false
+  $('cf-title').textContent = c ? ('Edit ' + c.name) : 'New center'
+  $('cf-name').value = (c && c.name) || ''
+  $('cf-code').value = (c && c.code) || ''
+  $('cf-tagline').value = (c && c.tagline) || ''
+  const col = (c && c.accent_color && /^#[0-9a-fA-F]{6}$/.test(c.accent_color)) ? c.accent_color : '#7fa99b'
+  $('cf-color').value = col; $('cf-color-hex').value = (c && c.accent_color) || col
+  $('cf-logo').value = (c && c.logo_url) || ''
+  $('cf-urge-label').value = (c && c.urge_label) || ''
+  $('cf-urge-phone').value = (c && c.urge_phone) || ''
+  $('cf-coord-label').value = (c && c.coordinator_label) || ''
+  $('cf-coord-phone').value = (c && c.coordinator_phone) || ''
+  $('cf-expires').value = (c && c.expires_at) || ''
+  $('cf-fee').value = (c && c.monthly_fee_usd !== null && c.monthly_fee_usd !== undefined) ? String(c.monthly_fee_usd) : ''
+  $('cf-active').checked = c ? !!c.is_active : true
+  $('cf-events').innerHTML = ''
+  const evs = (c && Array.isArray(c.events)) ? c.events : []
+  if (evs.length) evs.forEach(addEvRow)
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+$('cf-color').oninput = () => { $('cf-color-hex').value = $('cf-color').value }
+$('cf-color-hex').oninput = () => { const v = $('cf-color-hex').value.trim(); if (/^#[0-9a-fA-F]{6}$/.test(v)) $('cf-color').value = v }
+$('cf-code').oninput = () => { $('cf-code').value = $('cf-code').value.toUpperCase().replace(/[^A-Z0-9_-]/g, '') }
+$('cf-add-ev').onclick = () => addEvRow({})
+$('c-new').onclick = () => openCenterForm(null)
+$('cback').onclick = $('cf-cancel').onclick = () => { showTab('centers'); refresh() }
+$('cf-save').onclick = async () => {
+  say(null)
+  const name = $('cf-name').value.trim()
+  const code = $('cf-code').value.trim().toUpperCase()
+  if (!name) return say('invalid_name')
+  if (!/^[A-Z0-9][A-Z0-9_-]{3,23}$/.test(code)) return say('invalid_code')
+  const feeRaw = $('cf-fee').value.trim()
+  const fee = feeRaw === '' ? null : parseInt(feeRaw, 10)
+  const payload = {
+    p_id: CE && CE !== 'new' ? CE : null,
+    p_code: code,
+    p_name: name,
+    p_tagline: $('cf-tagline').value.trim() || null,
+    p_accent_color: $('cf-color-hex').value.trim() || '#7fa99b',
+    p_logo_url: $('cf-logo').value.trim() || null,
+    p_urge_label: $('cf-urge-label').value.trim() || null,
+    p_urge_phone: $('cf-urge-phone').value.trim() || null,
+    p_coordinator_label: $('cf-coord-label').value.trim() || null,
+    p_coordinator_phone: $('cf-coord-phone').value.trim() || null,
+    p_events: readEvents(),
+    p_monthly_fee_usd: Number.isFinite(fee) ? fee : null,
+    p_expires_at: $('cf-expires').value || null,
+    p_is_active: $('cf-active').checked,
+  }
+  $('cf-save').disabled = true
+  try {
+    await rpc('owner_upsert_center', payload)
+    toast('Center saved')
+    showTab('centers'); await loadCenters()
+  } catch (e) { handle(e) }
+  finally { $('cf-save').disabled = false }
+}
+async function loadCenters() {
+  const rows = await rpc('owner_list_centers') || []
+  CENTERS_CACHE = rows
+  const box = $('centers-list'); box.innerHTML = ''
+  if (!rows.length) { box.append(el('p', 'empty', 'No centers yet. Tap "+ New center" to create one.')); return }
+  for (const c of rows) {
+    const cardEl = el('div', 'card')
+    const head = el('div', 'row')
+    const title = el('div', 'name')
+    const sw = el('span', 'swatch'); sw.style.background = c.accent_color || '#7fa99b'
+    title.append(sw, document.createTextNode(c.name))
+    const statusText = c.expired ? 'Expired' : (c.is_active ? 'Active' : 'Paused')
+    const statusCls = c.expired ? 'pill bad' : (c.is_active ? 'pill ok' : 'pill warn')
+    head.append(title, el('span', statusCls, statusText))
+    cardEl.append(head)
+    const meta = [
+      'Code: ' + c.code,
+      c.expires_at ? ('Expires ' + c.expires_at) : 'No expiry',
+      (c.enrolled_count || 0) + ' connected (' + (c.active_7d_count || 0) + ' this week)',
+      c.monthly_fee_usd ? ('$' + c.monthly_fee_usd + '/mo') : null,
+    ].filter(Boolean).join(' · ')
+    cardEl.append(el('div', 'when', meta))
+    if (c.urge_phone || c.coordinator_phone) {
+      const lines = [c.urge_phone ? ((c.urge_label || '24/7 line') + ': ' + c.urge_phone) : null, c.coordinator_phone ? ((c.coordinator_label || 'Coordinator') + ': ' + c.coordinator_phone) : null].filter(Boolean).join(' · ')
+      cardEl.append(el('div', 'email', lines))
+    }
+    const acts = el('div', 'cacts')
+    acts.append(btn('hi', 'Edit', () => openCenterForm(c)))
+    acts.append(btn('', 'Copy Client Link', () => copyText(SITE_ORIGIN + '/?center=' + encodeURIComponent(c.code), 'Client link copied')))
+    const prevA = el('a', '', 'Open Preview'); prevA.href = SITE_ORIGIN + '/centers/preview/?code=' + encodeURIComponent(c.code); prevA.target = '_blank'; prevA.rel = 'noopener'
+    acts.append(prevA)
+    acts.append(btn('', 'Copy Dashboard Link', () => copyText(SITE_ORIGIN + '/centers/dashboard/?token=' + encodeURIComponent(c.dashboard_token), 'Dashboard link copied')))
+    acts.append(btn('', 'Rotate Dashboard Link', async b => {
+      if (!confirm('Generate a new dashboard link for ' + c.name + '? The previous link will stop working immediately.')) return
+      b.disabled = true
+      try {
+        const res = await rpc('owner_rotate_center_token', { p_id: c.id })
+        toast('Dashboard link rotated')
+        await loadCenters()
+        if (res && res.dashboard_token) copyText(SITE_ORIGIN + '/centers/dashboard/?token=' + encodeURIComponent(res.dashboard_token), 'New dashboard link copied')
+      } catch (e) { handle(e) } finally { b.disabled = false }
+    }))
+    acts.append(btn('', c.is_active ? 'Pause' : 'Activate', async b => {
+      b.disabled = true
+      try {
+        await rpc('owner_upsert_center', {
+          p_id: c.id, p_code: c.code, p_name: c.name, p_tagline: c.tagline, p_accent_color: c.accent_color,
+          p_logo_url: c.logo_url, p_urge_label: c.urge_label, p_urge_phone: c.urge_phone,
+          p_coordinator_label: c.coordinator_label, p_coordinator_phone: c.coordinator_phone,
+          p_events: c.events || [], p_monthly_fee_usd: c.monthly_fee_usd, p_expires_at: c.expires_at,
+          p_is_active: !c.is_active,
+        })
+        toast(c.is_active ? 'Center paused' : 'Center activated')
+        await loadCenters()
+      } catch (e) { handle(e) } finally { b.disabled = false }
+    }))
+    acts.append(btn('danger', 'Delete', async b => {
+      if (!confirm('Permanently delete ' + c.name + ' (' + c.code + ') and its anonymous counts?')) return
+      b.disabled = true
+      try { await rpc('owner_delete_center', { p_id: c.id }); toast('Center deleted'); await loadCenters() }
+      catch (e) { handle(e) } finally { b.disabled = false }
+    }))
+    cardEl.append(acts)
+    box.append(cardEl)
+  }
+}
+
+for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => { showTab(b.dataset.tab); refresh() }
+for (const b of document.querySelectorAll('.sub button')) b.onclick = () => { RS = b.dataset.rs; for (const x of document.querySelectorAll('.sub button')) x.classList.toggle('on', x === b); loadReports().catch(handle) }
+$('gback').onclick = () => { showTab('groups'); refresh() }
+$('gmore').onclick = () => loadGroup(true)
+async function load() {
+  view('list'); $('who').textContent = (S.user && S.user.email) || 'your account'
+  try { await rpc('owner_list_host_requests') }
+  catch (e) {
+    if (e.code === 'not_owner') { $('notowner').hidden = false; $('lists').hidden = true; $('v-group').hidden = true; $('ownemail').textContent = (S.user && S.user.email) || 'this email'; say(null); return }
+    handle(e); return
+  }
+  $('notowner').hidden = true; if (!G) $('lists').hidden = false
+  await refresh()
+}
+
+$('send').onclick = async () => {
+  const email = $('email').value.trim().toLowerCase(); say(null)
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say('bad_email')
+  $('send').disabled = true
+  try {
+    await call('/auth/v1/otp', { method: 'POST', body: { email, create_user: true }, auth: false })
+    pendingEmail = email; try { sessionStorage.setItem(SKEY + '_email', email) } catch (e) {}
+    $('sentto').textContent = email; $('code').value = ''; view('code')
+  } catch (e) { say(e.code) } finally { $('send').disabled = false }
+}
+$('verify').onclick = async () => {
+  const c = readCode($('code').value); say(null)
+  if (!c) return say('bad_code')
+  const body = c.token_hash ? { type: ['signup', 'magiclink', 'recovery', 'email_change'].includes(c.type) ? c.type : 'magiclink', token_hash: c.token_hash }
+                            : { type: 'email', email: pendingEmail, token: c.token }
+  $('verify').disabled = true
+  try { keep(await call('/auth/v1/verify', { method: 'POST', body, auth: false })); $('code').value = ''; await load() }
+  catch (e) { say(e.code === 'offline' || e.code === 'asleep' || e.code === 'slow_down' ? e.code : 'bad_code') }
+  finally { $('verify').disabled = false }
+}
+$('back').onclick = () => { say(null); view('email') }
+$('refresh').onclick = () => { say(null); load() }
+$('out').onclick = async () => {
+  try { if (S) await call('/auth/v1/logout', { method: 'POST' }) } catch (e) {}
+  S = null; save(); say(null); view('email')
+}
+// a sign-in link that came back to this page (only when the server allows this address as a redirect)
+if (location.hash.includes('access_token=')) {
+  const h = new URLSearchParams(location.hash.slice(1))
+  S = { access_token: h.get('access_token'), refresh_token: h.get('refresh_token'), expires_at: +h.get('expires_at') || 0, user: { id: '', email: '' } }
+  history.replaceState(null, '', location.pathname)
+  call('/auth/v1/user').then(u => { S.user = { id: u.id, email: u.email || '' }; save(); load() }).catch(() => { S = null; save(); view('email'); say('bad_code') })
+} else if (S && S.access_token) load()
+else { try { pendingEmail = sessionStorage.getItem(SKEY + '_email') || '' } catch (e) {} view('email') }
+})()
+</script>
+</body>
+</html>

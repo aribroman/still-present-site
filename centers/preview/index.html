@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>Live Center Preview · Still Present</title>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;src:url(/fonts/CormorantGaramond-500.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:400;src:url(/fonts/Inter-400.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:600;src:url(/fonts/Inter-600.ttf) format("truetype");font-display:swap}
+:root{--bg:#0a0a0a;--s1:#141414;--s2:#1c1c1e;--line:#2b2b2e;--gold:#c9a96e;--accent:#7fa99b;--ivory:#f5f0e8;--muted:#b8b0a0;--dim:#6e6960;--bad:#e08a80}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ivory);font:400 15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{max-width:980px;margin:0 auto;padding:1rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.45rem;letter-spacing:.06em;color:var(--gold);text-decoration:none}
+.bar{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.bar input{font:inherit;font-size:15px;color:var(--ivory);background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:.48rem .75rem;width:150px;text-transform:uppercase;outline:none}
+.bar button{font:inherit;font-size:.88rem;font-weight:600;background:var(--gold);color:#16120a;border:0;border-radius:10px;padding:.52rem .9rem;cursor:pointer}
+main{max-width:980px;margin:0 auto;padding:1.6rem 1.25rem 3.5rem}
+.status{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:1.4rem;color:var(--muted);font-size:.92rem}
+.status.err{border-color:rgba(224,138,128,.45);color:var(--bad)}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.8rem;align-items:start}
+.col-label{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.65rem;display:flex;justify-content:space-between;align-items:center}
+.col-label b{color:var(--ivory);font-weight:600}
+.phone{background:#0e100f;border:2px solid #2c2f2d;border-radius:36px;padding:1rem;min-height:560px;display:flex;flex-direction:column;box-shadow:0 18px 46px rgba(0,0,0,.55);position:relative;overflow:hidden}
+.notch{width:96px;height:18px;background:#050505;border-radius:99px;margin:0 auto .9rem}
+.center-pill{display:flex;align-items:center;gap:.55rem;padding:.45rem .75rem;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);margin-bottom:.9rem}
+.center-pill img{width:22px;height:22px;border-radius:6px;object-fit:contain;background:#fff;padding:2px}
+.center-dot{width:10px;height:10px;border-radius:99px;background:var(--accent);flex:none}
+.center-pill span{font-size:.82rem;color:var(--ivory);font-weight:500}
+.ptabs{display:flex;gap:.35rem;margin-bottom:1rem}
+.ptabs button{flex:1;font:inherit;font-size:.8rem;color:var(--muted);background:var(--s2);border:1px solid var(--line);border-radius:99px;padding:.42rem .5rem;cursor:pointer}
+.ptabs button.on{background:var(--accent);color:#0c110f;border-color:var(--accent);font-weight:600}
+.pbody{flex:1;display:flex;flex-direction:column;gap:.75rem}
+.qcard{background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:1.25rem;text-align:center}
+.qcard .days{font-family:"Cormorant Garamond",serif;font-size:2.4rem;line-height:1.1;color:var(--ivory)}
+.qcard .sub{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:.2rem}
+.qcard blockquote{font-family:"Cormorant Garamond",serif;font-size:1.35rem;line-height:1.35;margin:1rem 0 .4rem;color:var(--ivory)}
+.qcard cite{font-style:normal;font-size:.78rem;color:var(--muted)}
+.action-btn{display:flex;align-items:center;justify-content:space-between;gap:.6rem;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;color:var(--ivory);text-decoration:none}
+.action-btn.accent{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,#141414)}
+.action-btn small{display:block;color:var(--muted);font-size:.78rem;font-weight:400}
+.ev{background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.ev b{display:block;font-size:.94rem;margin-bottom:.15rem}
+.ev .meta{font-size:.8rem;color:var(--accent)}
+.ev .note{font-size:.82rem;color:var(--muted);margin-top:.25rem}
+.lock{background:radial-gradient(circle at 50% 25%,#1b221e,#0a0c0b 75%);justify-content:space-between;text-align:center;padding:1.2rem 1.3rem 1.8rem}
+.lock-time{margin-top:1.2rem}
+.lock-date{font-size:.86rem;color:#c7c1b6;letter-spacing:.04em}
+.lock-clock{font-size:3.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.05;color:#f5f0e8;margin:.15rem 0}
+.lock-quote{font-family:"Cormorant Garamond",serif;font-size:1.35rem;line-height:1.4;color:#e8e2d6;margin:1.6rem 0}
+.lock-notif{background:rgba(28,28,30,.82);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:.75rem .9rem;text-align:left}
+.lock-notif .ntop{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-bottom:.2rem}
+.lock-notif .ntxt{font-size:.84rem;color:var(--ivory)}
+.lock-badge{font-size:.76rem;color:#9fbf8a;background:rgba(159,191,138,.1);border:1px solid rgba(159,191,138,.3);border-radius:99px;padding:.35rem .75rem;display:inline-block;margin-top:.8rem}
+.foot-cta{margin-top:1.8rem;display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.foot-cta a{color:var(--gold);text-decoration:none;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/centers/">Still Present · Center Preview</a>
+  <form class="bar" id="switch-form">
+    <input id="code-in" type="text" maxlength="24" placeholder="SUNRISE24" aria-label="Center code">
+    <button type="submit">Load code</button>
+  </form>
+</header>
+<main>
+  <div id="status" class="status">Loading center configuration…</div>
+  <div class="phones" id="phones" hidden>
+    <div>
+      <div class="col-label"><b>Inside the app</b><span>Branded for alumni</span></div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="center-pill" id="c-pill">
+          <span class="center-dot" id="c-dot"></span>
+          <img id="c-logo" hidden alt="">
+          <span id="c-name"></span>
+        </div>
+        <div class="ptabs" role="tablist">
+          <button data-v="today" class="on">Today</button>
+          <button data-v="urge">Hard Moment</button>
+          <button data-v="hub">Alumni Hub</button>
+        </div>
+        <div class="pbody" id="v-today">
+          <div class="qcard">
+            <div class="days">47 days</div>
+            <div class="sub">Still Present</div>
+            <blockquote>“I don't have to fix the whole week today. I only have to handle the next hour.”</blockquote>
+            <cite id="c-tagline"></cite>
+          </div>
+          <div class="ev">
+            <b>Private daily space</b>
+            <div class="note">Journal entries, sober date, and preferences stay strictly on this phone — never shared with the center.</div>
+          </div>
+        </div>
+        <div class="pbody" id="v-urge" hidden>
+          <div class="ev">
+            <b>Pause. Breathe. Reach out.</b>
+            <div class="note">One-tap support configured by your center, right beside 988.</div>
+          </div>
+          <div id="urge-btns"></div>
+          <div class="action-btn"><div><b>988 Suicide &amp; Crisis Lifeline</b><small>Call or text 988 · Free, 24/7</small></div><span>Call</span></div>
+        </div>
+        <div class="pbody" id="v-hub" hidden>
+          <div class="col-label" style="margin-bottom:.2rem"><b id="hub-heading">From your center</b><span>Live updates</span></div>
+          <div id="hub-events"></div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="col-label"><b>Lock screen &amp; notifications</b><span>100% neutral — zero center branding</span></div>
+      <div class="phone lock">
+        <div>
+          <div class="notch"></div>
+          <div class="lock-time">
+            <div class="lock-date">Monday, November 30</div>
+            <div class="lock-clock">9:41</div>
+          </div>
+        </div>
+        <div class="lock-quote">“One honest minute at a time is enough.”</div>
+        <div>
+          <div class="lock-notif">
+            <div class="ntop"><span>Still Present</span><span>now</span></div>
+            <div class="ntxt">A quiet word for today is ready.</div>
+          </div>
+          <div class="lock-badge">No center name, logo, or program words</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot-cta" id="foot-cta" hidden>
+    <a id="open-app-link" href="/">Open live web app with this center code →</a>
+    <span style="color:#444">·</span>
+    <a href="/centers/">Back to overview</a>
+  </div>
+</main>
+<script>
+(() => {
+  const SB = 'https://stillpresent.pages.dev/sb';
+  const KEY = 'sb_publishable_1qWsXhxNm-2MquSQZzd11Q_V_IQ8j3K';
+  const $ = id => document.getElementById(id);
+  const qs = new URLSearchParams(location.search);
+  const initialCode = (qs.get('code') || 'SUNRISE24').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '') || 'SUNRISE24';
+  $('code-in').value = initialCode;
+
+  for (const b of document.querySelectorAll('.ptabs button')) {
+    b.onclick = () => {
+      for (const x of document.querySelectorAll('.ptabs button')) x.classList.toggle('on', x === b);
+      for (const v of ['today', 'urge', 'hub']) $('v-' + v).hidden = b.dataset.v !== v;
+    };
+  }
+
+  $('switch-form').onsubmit = e => {
+    e.preventDefault();
+    const c = ($('code-in').value || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+    if (!c) return;
+    history.replaceState(null, '', '?code=' + encodeURIComponent(c));
+    load(c);
+  };
+
+  function el(tag, cls, txt) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt !== undefined && txt !== null) e.textContent = txt;
+    return e;
+  }
+
+  async function load(code) {
+    const st = $('status');
+    st.className = 'status';
+    st.textContent = 'Loading ' + code + '…';
+    $('phones').hidden = true;
+    $('foot-cta').hidden = true;
+    try {
+      const r = await fetch(SB + '/rest/v1/rpc/get_center_config', {
+        method: 'POST',
+        headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ p_code: code }),
+      });
+      const j = await r.json();
+      if (!r.ok || !j || !j.found) {
+        st.className = 'status err';
+        st.textContent = 'No center found for code "' + code + '". Try SUNRISE24 or check the code in your Owner page.';
+        return;
+      }
+      if (!j.active) {
+        st.className = 'status err';
+        st.textContent = 'Center "' + code + '" is currently ' + (j.expired ? 'expired' : 'paused') + '. Active branding is automatically hidden in the app.';
+        return;
+      }
+      const accent = /^#[0-9a-fA-F]{3,8}$/.test(j.accent_color || '') ? j.accent_color : '#7fa99b';
+      document.documentElement.style.setProperty('--accent', accent);
+      $('c-name').textContent = 'Connected with ' + j.name;
+      $('c-tagline').textContent = j.tagline || j.name;
+      if (j.logo_url && /^https:\/\//i.test(j.logo_url)) {
+        $('c-logo').src = j.logo_url; $('c-logo').hidden = false; $('c-dot').hidden = true;
+      } else {
+        $('c-logo').hidden = true; $('c-dot').hidden = false;
+      }
+
+      const ub = $('urge-btns'); ub.innerHTML = '';
+      if (j.urge_phone) {
+        const a = el('a', 'action-btn accent'); a.href = 'tel:' + j.urge_phone.replace(/[^0-9+*#]/g, '');
+        const left = el('div'); left.append(el('b', '', j.urge_label || ('Call ' + j.name)), el('small', '', j.urge_phone));
+        a.append(left, el('span', '', 'Call')); ub.append(a);
+      }
+      if (j.coordinator_phone) {
+        const a = el('a', 'action-btn'); a.href = 'tel:' + j.coordinator_phone.replace(/[^0-9+*#]/g, '');
+        const left = el('div'); left.append(el('b', '', j.coordinator_label || 'Alumni Coordinator'), el('small', '', j.coordinator_phone));
+        a.append(left, el('span', '', 'Call')); ub.append(a);
+      }
+      if (!ub.children.length) {
+        ub.append(el('div', 'ev', 'No custom center phone lines configured yet.'));
+      }
+
+      $('hub-heading').textContent = 'From ' + j.name;
+      const he = $('hub-events'); he.innerHTML = '';
+      const evs = Array.isArray(j.events) ? j.events : [];
+      if (!evs.length) {
+        he.append(el('div', 'ev', 'No alumni events listed yet. Add events in the Owner page and they appear here immediately.'));
+      } else {
+        for (const ev of evs) {
+          const box = el('div', 'ev');
+          box.append(el('b', '', ev.title || 'Alumni Event'));
+          const meta = [ev.when, ev.where].filter(Boolean).join(' · ');
+          if (meta) box.append(el('div', 'meta', meta));
+          if (ev.note) box.append(el('div', 'note', ev.note));
+          he.append(box);
+        }
+      }
+
+      st.textContent = 'Live preview for ' + j.name + ' (code: ' + j.code + (j.expires_at ? ' · active through ' + j.expires_at : '') + ').';
+      $('open-app-link').href = '/?center=' + encodeURIComponent(j.code);
+      $('phones').hidden = false;
+      $('foot-cta').hidden = false;
+    } catch (e) {
+      st.className = 'status err';
+      st.textContent = 'Could not reach the server. Check your connection and try again.';
+    }
+  }
+
+  load(initialCode);
+})();
+</script>
+</body>
+</html>
