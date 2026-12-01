@@ -1004,5 +1004,217 @@
 "where": "event description",
 "match": "SMART Recovery",
 "org": false
+},
+"https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768284502": {
+"checked_at": "2026-12-01T13:10:37Z",
+"evidence_url": "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768284502",
+"startDate": "2026-11-30T17:00:00-08:00",
+"endDate": "2026-11-30T18:30:00-08:00",
+"quote": "Free, science-based SMART Recovery meetings.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561": {
+"checked_at": "2026-12-01T13:10:37Z",
+"evidence_url": "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561",
+"startDate": "2027-01-19T17:30:00-06:00",
+"endDate": "2027-01-19T19:30:00-06:00",
+"price_lo": 15.18,
+"price_hi": 28.52,
+"quote": "This January, Get Lit is going sober!",
+"where": "event description",
+"match": "sober",
+"org": false
+},
+"https://www.eventbrite.com/e/drink-school-craft-cocktails-mocktails-with-clean-pour-club-tickets-2002342742043": {
+"checked_at": "2026-12-01T13:10:37Z",
+"evidence_url": "https://www.eventbrite.com/e/drink-school-craft-cocktails-mocktails-with-clean-pour-club-tickets-2002342742043",
+"startDate": "2026-12-06T15:00:00-06:00",
+"endDate": "2026-12-06T17:00:00-06:00",
+"price_lo": 49.86,
+"price_hi": 49.86,
+"none": true
+},
+"https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125": {
+"checked_at": "2026-12-01T13:10:37Z",
+"evidence_url": "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125",
+"startDate": "2026-12-20T17:00:00-06:00",
+"endDate": "2026-12-20T19:00:00-06:00",
+"price_lo": 31.51,
+"price_hi": 96.37,
+"quote": "Sober but Still Feral: Get ready to unleash your inner artist at the 18+ Sober Opossum Paint & Sip!",
+"where": "event description",
+"match": "Sober",
+"org": false
+},
+"https://www.eventbrite.com/e/pole-x-pilates-tickets-2004550958879": {
+"checked_at": "2026-12-01T13:10:38Z",
+"evidence_url": "https://www.eventbrite.com/e/pole-x-pilates-tickets-2004550958879",
+"startDate": "2026-12-05T18:00:00-06:00",
+"endDate": "2026-12-05T20:30:00-06:00",
+"price_lo": 31.09,
+"price_hi": 60.17,
+"none": true
+},
+"https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363302297": {
+"checked_at": "2026-12-01T13:10:38Z",
+"evidence_url": "https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363302297",
+"startDate": "2026-12-02T16:30:00-06:00",
+"endDate": "2026-12-02T18:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "'s community meeting at New Beginnings Church offers a safe space for addiction recovery support.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366407585": {
+"checked_at": "2026-12-01T13:10:39Z",
+"evidence_url": "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366407585",
+"startDate": "2026-12-12T13:00:00-06:00",
+"endDate": "2026-12-12T17:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "'s community meeting at New Beginnings Church offers a safe space for addiction recovery support.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039302528": {
+"checked_at": "2026-12-01T13:10:38Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039302528",
+"startDate": "2026-11-30T12:00:00-06:00",
+"endDate": "2026-11-30T13:00:00-06:00",
+"quote": "SMART Recovery is a free, in-person, science-based support program for people who want to change their drinking, drug use or other behaviors",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/wide-awake-pilates-facials-wrinkle-relaxers-red-light-tickets-2005090388327": {
+"checked_at": "2026-12-01T13:10:38Z",
+"evidence_url": "https://www.eventbrite.com/e/wide-awake-pilates-facials-wrinkle-relaxers-red-light-tickets-2005090388327",
+"startDate": "2026-12-12T10:00:00-06:00",
+"endDate": "2026-12-12T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "An alcohol-free Saturday morning of Pilates, facials, wrinkle relaxers, red light therapy, and vision boards at Three Cities Social Club.",
+"where": "event description",
+"match": "alcohol-free",
+"org": false
+},
+"https://www.eventbrite.com/e/chicago-af-holiday-party-tickets-2003994160480": {
+"checked_at": "2026-12-01T13:10:39Z",
+"evidence_url": "https://www.eventbrite.com/e/chicago-af-holiday-party-tickets-2003994160480",
+"startDate": "2026-12-12T19:30:00-06:00",
+"endDate": "2026-12-12T22:00:00-06:00",
+"price_lo": 39.19,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/live-recording-of-gal-on-the-prowl-celebrating-5-years-sober-tickets-2005557699066": {
+"checked_at": "2026-12-01T13:10:45Z",
+"evidence_url": "https://www.eventbrite.com/e/live-recording-of-gal-on-the-prowl-celebrating-5-years-sober-tickets-2005557699066",
+"startDate": "2026-12-03T12:00:00-06:00",
+"endDate": "2026-12-03T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Join the live studio audience for an intimate Gal on the Prowl conversation with Sober Sis.",
+"where": "event description",
+"match": "Sober",
+"org": false
+},
+"https://www.eventbrite.com/e/festive-pilates-burn-in-dallas-a-pink-holiday-escape-tickets-2004533144596": {
+"checked_at": "2026-12-01T13:10:40Z",
+"evidence_url": "https://www.eventbrite.com/e/festive-pilates-burn-in-dallas-a-pink-holiday-escape-tickets-2004533144596",
+"startDate": "2026-12-06T09:00:00-06:00",
+"endDate": "2026-12-06T10:00:00-06:00",
+"price_lo": 14.5,
+"price_hi": 24.5,
+"none": true
+},
+"https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002059625233": {
+"checked_at": "2026-12-01T13:10:41Z",
+"evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002059625233",
+"startDate": "2026-12-02T18:30:00-06:00",
+"endDate": "2026-12-02T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Healing Through the Savior: Addiction Recovery Program (Open to All)",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031": {
+"checked_at": "2026-12-01T13:10:40Z",
+"evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031",
+"startDate": "2027-01-08T18:00:00-06:00",
+"endDate": "2027-01-08T20:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Eventbrite - Sober Girls Houston presents Sober Girls Houston Mocktail Tour - Friday, January 8, 2027 at Better Luck Tomorrow, Houston, TX.",
+"where": "page description",
+"match": "Sober",
+"org": false
+},
+"https://www.eventbrite.com/e/a-day-of-mindfulness-practice-tickets-2003530332157": {
+"checked_at": "2026-12-01T13:10:41Z",
+"evidence_url": "https://www.eventbrite.com/e/a-day-of-mindfulness-practice-tickets-2003530332157",
+"startDate": "2026-12-12T08:00:00-06:00",
+"endDate": "2026-12-12T16:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/radiant-soul-yoga-meditation-and-spiritual-activation-tickets-2005304004258": {
+"checked_at": "2026-12-01T13:10:42Z",
+"evidence_url": "https://www.eventbrite.com/e/radiant-soul-rb-yoga-meditation-and-spiritual-activation-tickets-2005304004258",
+"startDate": "2026-12-06T13:00:00-06:00",
+"endDate": "2026-12-06T15:00:00-06:00",
+"price_lo": 28.52,
+"price_hi": 28.52,
+"none": true
+},
+"https://www.eventbrite.com/e/yin-yoga-tickets-1988601789484": {
+"checked_at": "2026-12-01T13:10:41Z",
+"evidence_url": "https://www.eventbrite.com/e/yin-yoga-tickets-1988601789484",
+"startDate": "2026-12-01T18:30:00-06:00",
+"endDate": "2026-12-01T19:30:00-06:00",
+"price_lo": 28.52,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804": {
+"checked_at": "2026-12-01T13:10:42Z",
+"evidence_url": "https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804",
+"startDate": "2026-12-19T14:00:00-06:00",
+"endDate": "2026-12-19T16:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "A casual, fun monthly meet-up for people in recovery: Hope for the Holidays - The Comeback Club.",
+"where": "event description",
+"match": "people in recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972": {
+"checked_at": "2026-12-01T13:10:42Z",
+"evidence_url": "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972",
+"startDate": "2027-01-17T17:00:00-06:00",
+"endDate": "2027-01-17T21:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "A free alcohol-free nighttime wellness social during Chevron Houston Marathon weekend.",
+"where": "event description",
+"match": "alcohol-free",
+"org": false
+},
+"https://www.eventbrite.com/e/pre-holiday-reset-stretch-recovery-with-coach-rinnie-tickets-2005488364685": {
+"checked_at": "2026-12-01T13:10:42Z",
+"evidence_url": "https://www.eventbrite.com/e/pre-holiday-reset-stretch-recovery-with-coach-rinnie-tickets-2005488364685",
+"startDate": "2026-12-12T13:00:00-05:00",
+"endDate": "2026-12-12T16:00:00-05:00",
+"price_lo": 24.57,
+"price_hi": 24.57,
+"none": true
 }
 }
