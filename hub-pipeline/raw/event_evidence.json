@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-01T13:10:51Z"
+"checked_at": "2026-12-02T13:03:17Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -834,5 +834,65 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/5-vizcaya-village-wellness-class-yoga-breathwork-sound-healing-tickets-738838213987?occurrence=2026-12-06&aff=web",
 "checked_at": "2026-11-30T11:59:35Z"
+},
+"https://www.eventbrite.com/e/sound-bath-tickets-2003241739970": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-tickets-2003241739970",
+"checked_at": "2026-12-02T13:03:17Z"
+},
+"https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709067814": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709067814",
+"checked_at": "2026-12-02T13:03:17Z"
+},
+"https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507599760": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507599760",
+"checked_at": "2026-12-02T13:03:17Z"
+},
+"https://www.frostscience.org/event/muve-volunteer-workday-january-2027/": {
+"none": true,
+"evidence_url": "https://www.frostscience.org/event/muve-volunteer-workday-january-2027/",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721087712": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721087712",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.eventbrite.com/e/portside-pilates-marinemax-pompano-yacht-center-tickets-2004496520051": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/portside-pilates-marinemax-pompano-yacht-center-tickets-2004496520051",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005422297075": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005422297075",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.eventbrite.com/e/yoga-sound-bath-nature-bonnet-museum-garden-tickets-2005138595516": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-sound-bath-nature-bonnet-museum-garden-tickets-2005138595516",
+"checked_at": "2026-12-02T13:03:18Z"
+},
+"https://www.hollywoodfl.org/calendar.aspx?EID=12066": {
+"none": true,
+"evidence_url": "https://www.hollywoodfl.org/calendar.aspx?EID=12066",
+"checked_at": "2026-12-02T13:03:19Z"
+},
+"https://www.hallandalebeachfl.gov/calendar.aspx?EID=8193": {
+"none": true,
+"evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8193",
+"checked_at": "2026-12-02T13:03:20Z"
+},
+"https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194": {
+"none": true,
+"evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194",
+"checked_at": "2026-12-02T13:03:21Z"
 }
 }

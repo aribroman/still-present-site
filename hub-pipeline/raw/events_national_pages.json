@@ -480,31 +480,27 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-1998132746834": {
-"checked_at": "2026-11-10T22:04:28Z",
+"checked_at": "2026-12-02T13:03:06Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-1998132746834",
 "startDate": "2026-11-15T21:00:00-05:00",
 "endDate": "2026-11-15T23:00:00-05:00",
-"price_lo": 13.39,
-"price_hi": 13.39,
 "quote": "Every third Sunday we have 6 comics: 2 are drunk, 2 are high & 2 are sober.",
 "where": "event description",
 "match": "sober",
 "org": false
 },
 "https://www.eventbrite.com/e/signature-tea-blending-experience-lawrenceville-tickets-2003915787063": {
-"checked_at": "2026-11-10T22:04:28Z",
+"checked_at": "2026-12-02T13:03:06Z",
 "evidence_url": "https://www.eventbrite.com/e/signature-tea-blending-experience-lawrenceville-tickets-2003915787063",
 "startDate": "2026-11-12T18:00:00-05:00",
 "endDate": "2026-11-12T19:00:00-05:00",
-"price_lo": 69.82,
-"price_hi": 92.44,
 "quote": "For tea lovers and sober-curious and anyone looking for a chill social experience designing signature drinks.",
 "where": "event description",
 "match": "sober-curious",
 "org": false
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-fa-meeting-saturday-stockbridge-1030am-tickets-1996414643942": {
-"checked_at": "2026-11-10T22:04:28Z",
+"checked_at": "2026-12-02T13:03:07Z",
 "evidence_url": "https://www.eventbrite.com/e/food-addicts-in-recovery-fa-meeting-saturday-stockbridge-1030am-tickets-1996414643942",
 "startDate": "2026-11-07T10:30:00-05:00",
 "endDate": "2026-11-07T12:00:00-05:00",
@@ -514,19 +510,17 @@
 "org": false
 },
 "https://www.eventbrite.com/e/run-for-recovery-5k-thanksgiving-morning-tickets-2003086753401": {
-"checked_at": "2026-11-10T22:04:29Z",
+"checked_at": "2026-12-02T13:03:07Z",
 "evidence_url": "https://www.eventbrite.com/e/run-for-recovery-5k-thanksgiving-morning-tickets-2003086753401",
 "startDate": "2026-11-26T08:00:00-07:00",
 "endDate": "2026-11-26T10:00:00-07:00",
-"price_lo": 0.0,
-"price_hi": 500.0,
 "quote": "Join us for our 8th Annual Run for Recovery 5K on Nov 26th at 8 AM.",
 "where": "event description",
 "match": "Recovery 5K",
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1980427479904": {
-"checked_at": "2026-11-10T22:04:29Z",
+"checked_at": "2026-12-02T13:03:07Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1980427479904",
 "startDate": "2026-12-16T19:00:00-07:00",
 "endDate": "2026-12-16T20:00:00-07:00",
@@ -538,7 +532,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-meetings-tickets-1996973279837": {
-"checked_at": "2026-11-10T22:04:29Z",
+"checked_at": "2026-12-02T13:03:07Z",
 "evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-meetings-tickets-1996973279837",
 "startDate": "2026-11-03T18:00:00-07:00",
 "endDate": "2026-11-03T19:00:00-07:00",
@@ -548,7 +542,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-tickets-1997249012561": {
-"checked_at": "2026-11-10T22:04:29Z",
+"checked_at": "2026-12-02T13:03:08Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-tickets-1997249012561",
 "startDate": "2026-11-05T18:00:00-07:00",
 "endDate": "2026-11-05T19:00:00-07:00",
@@ -558,14 +552,14 @@
 "org": false
 },
 "https://www.eventbrite.com/e/free-restorative-yoga-tickets-1549754229619": {
-"checked_at": "2026-11-10T22:04:29Z",
+"checked_at": "2026-12-02T13:03:08Z",
 "evidence_url": "https://www.eventbrite.com/e/free-restorative-yoga-tickets-1549754229619",
 "startDate": "2026-11-04T17:00:00-07:00",
 "endDate": "2026-11-04T18:00:00-07:00",
 "none": true
 },
 "https://www.eventbrite.com/e/centra-ecstatic-dance-worcester-tickets-2004043216207": {
-"checked_at": "2026-11-10T22:04:30Z",
+"checked_at": "2026-12-02T13:03:08Z",
 "evidence_url": "https://www.eventbrite.com/e/centra-ecstatic-dance-worcester-tickets-2004043216207",
 "startDate": "2026-11-07T12:30:00-05:00",
 "endDate": "2026-11-07T16:00:00-05:00",
@@ -575,19 +569,17 @@
 "org": false
 },
 "https://www.eventbrite.com/e/paint-party-with-clear-mind-newport-tickets-2004232015912": {
-"checked_at": "2026-11-10T22:04:31Z",
+"checked_at": "2026-12-02T13:03:08Z",
 "evidence_url": "https://www.eventbrite.com/e/paint-party-with-clear-mind-newport-tickets-2004232015912",
 "startDate": "2026-11-20T18:00:00-05:00",
 "endDate": "2026-11-20T20:00:00-05:00",
-"price_lo": 28.52,
-"price_hi": 28.52,
 "quote": "Join Newports awesome sober community at Movement Nutrition for a paint party with Mermaid Masterpieces!",
 "where": "event description",
 "match": "sober",
 "org": false
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
-"checked_at": "2026-11-10T22:04:30Z",
+"checked_at": "2026-12-02T13:03:08Z",
 "evidence_url": "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161",
 "startDate": "2026-11-06T10:00:00-05:00",
 "endDate": "2026-11-06T11:30:00-05:00",
@@ -597,19 +589,17 @@
 "org": true
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
-"checked_at": "2026-11-10T22:04:30Z",
+"checked_at": "2026-12-02T13:03:09Z",
 "evidence_url": "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394",
 "startDate": "2026-11-14",
 "endDate": "2026-11-14",
-"price_lo": 0.0,
-"price_hi": 0.0,
 "quote": "Join us at Bushnell Park from 11 AM\u20133 PM for CCAR\u2019s Recovery Walks, Connecticut\u2019s BIGGEST Recovery Month celebration!",
 "where": "event description",
 "match": "Recovery Month",
 "org": false
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
-"checked_at": "2026-11-10T22:04:31Z",
+"checked_at": "2026-12-02T13:03:09Z",
 "evidence_url": "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425",
 "startDate": "2027-01-08T18:30:00-05:00",
 "endDate": "2027-01-08T20:00:00-05:00",
@@ -618,7 +608,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
-"checked_at": "2026-11-10T22:04:31Z",
+"checked_at": "2026-12-02T13:03:09Z",
 "evidence_url": "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030",
 "startDate": "2026-11-08T10:00:00-05:00",
 "endDate": "2026-11-08T11:30:00-05:00",
@@ -1215,6 +1205,61 @@
 "endDate": "2026-12-12T16:00:00-05:00",
 "price_lo": 24.57,
 "price_hi": 24.57,
+"none": true
+},
+"https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682094108": {
+"checked_at": "2026-12-02T13:03:06Z",
+"evidence_url": "https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682094108",
+"startDate": "2026-12-03T19:00:00-05:00",
+"endDate": "2026-12-03T21:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Eventbrite - Mary Kay Isaacs presents Celebrate Recovery - Thursday, December 3, 2026 at Oakdale Church, Community Hall, Olney, MD.",
+"where": "page description",
+"match": "Celebrate Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/sweat-heal-signature-dance-fitness-class-tickets-2004908431088": {
+"checked_at": "2026-12-02T13:03:05Z",
+"evidence_url": "https://www.eventbrite.com/e/sweat-heal-signature-dance-fitness-class-tickets-2004908431088",
+"startDate": "2026-12-12T10:30:00-05:00",
+"endDate": "2026-12-12T12:30:00-05:00",
+"price_lo": 17.85,
+"price_hi": 28.52,
+"none": true
+},
+"https://www.eventbrite.com/e/sound-healing-and-yoga-nidra-meditation-tickets-1997051869902": {
+"checked_at": "2026-12-02T13:03:06Z",
+"evidence_url": "https://www.eventbrite.com/e/sound-healing-and-yoga-nidra-meditation-tickets-1997051869902",
+"startDate": "2026-11-30T18:00:00-05:00",
+"endDate": "2026-11-30T19:00:00-05:00",
+"none": true
+},
+"https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685647089": {
+"checked_at": "2026-12-02T13:03:06Z",
+"evidence_url": "https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685647089",
+"startDate": "2026-12-05T09:30:00-05:00",
+"endDate": "2026-12-05T10:30:00-05:00",
+"price_lo": 33.85,
+"price_hi": 33.85,
+"none": true
+},
+"https://www.eventbrite.com/e/midnight-matness-pilates-for-a-purpose-tickets-2005064460777": {
+"checked_at": "2026-12-02T13:03:06Z",
+"evidence_url": "https://www.eventbrite.com/e/midnight-matness-pilates-for-a-purpose-tickets-2005064460777",
+"startDate": "2026-12-13T00:00:00-05:00",
+"endDate": "2026-12-13T01:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/yoga-sound-healing-shadow-workshop-and-cacao-ceremony-tickets-2004821697666": {
+"checked_at": "2026-12-02T13:03:06Z",
+"evidence_url": "https://www.eventbrite.com/e/yoga-sound-healing-shadow-workshop-and-cacao-ceremony-tickets-2004821697666",
+"startDate": "2026-12-11T19:00:00-05:00",
+"endDate": "2026-12-11T21:00:00-05:00",
+"price_lo": 44.0,
+"price_hi": 55.0,
 "none": true
 }
 }
