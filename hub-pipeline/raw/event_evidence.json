@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-02T13:03:17Z"
+"checked_at": "2026-12-03T13:19:15Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -894,5 +894,10 @@
 "none": true,
 "evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194",
 "checked_at": "2026-12-02T13:03:21Z"
+},
+"https://www.hollywoodfl.org/calendar.aspx?EID=15737": {
+"none": true,
+"evidence_url": "https://www.hollywoodfl.org/calendar.aspx?EID=15737",
+"checked_at": "2026-12-03T13:19:15Z"
 }
 }
