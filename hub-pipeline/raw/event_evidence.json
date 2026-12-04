@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-04T12:00:28Z"
+"checked_at": "2026-12-04T17:39:42Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -531,7 +531,7 @@
 "https://www.eventbrite.com/e/pilates-on-the-pool-deck-at-wyndham-grand-jupiter-with-pilaform-pilates-tickets-2004185127668": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pilates-on-the-pool-deck-at-wyndham-grand-jupiter-with-pilaform-pilates-tickets-2004185127668",
-"checked_at": "2026-11-27T16:33:36Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/yoga-on-the-beach-in-south-beach-tickets-2002901560484": {
 "none": true,
@@ -541,7 +541,7 @@
 "https://www.eventbrite.com/e/pilates-recharge-sol-sea-tickets-2002647255852": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pilates-recharge-sol-sea-tickets-2002647255852",
-"checked_at": "2026-11-27T16:33:36Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/free-sunday-vinyasa-yoga-tickets-2003718911202": {
 "none": true,
@@ -556,7 +556,7 @@
 "https://www.eventbrite.com/e/mindful-broward-community-of-practice-mbrc-meet-up-registration-1986045854614": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/mindful-broward-community-of-practice-mbrc-meet-up-registration-1986045854614",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/delray-vibe-flow-house-yoga-sound-healing-cinema-night-tickets-2004548949870": {
 "none": true,
@@ -672,7 +672,7 @@
 "https://www.eventbrite.com/e/under-the-moon-sound-bath-community-gathering-tickets-2004677364963": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/under-the-moon-sound-bath-community-gathering-tickets-2004677364963",
-"checked_at": "2026-11-27T16:33:37Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/pilates-shop-spina-wellness-club-x-haute-honey-tickets-2004737283180": {
 "none": true,
@@ -712,7 +712,7 @@
 "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005417792602": {
 "none": true,
@@ -732,7 +732,7 @@
 "https://www.eventbrite.com/e/gymshark-wynwood-run-club-the-gslc-warm-up-tickets-2005292372467": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/gymshark-wynwood-run-club-the-gslc-warm-up-tickets-2005292372467",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-04T17:39:42Z"
 },
 "https://www.eventbrite.com/e/kundalini-yoga-for-prosperity-with-amrita-tickets-2002238352812": {
 "none": true,
@@ -742,12 +742,12 @@
 "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2004761567816": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2004761567816",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-04T17:39:42Z"
 },
 "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507598757": {
 "none": true,
@@ -780,7 +780,7 @@
 "https://www.eventbrite.com/e/the-art-of-stillness-yoga-sound-and-canvas-at-the-kampong-tickets-2005051104829": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/the-art-of-stillness-yoga-sound-and-canvas-at-the-kampong-tickets-2005051104829",
-"checked_at": "2026-11-27T16:33:37Z"
+"checked_at": "2026-12-04T17:39:42Z"
 },
 "https://www.eventbrite.com/e/yoga-flow-on-the-lawn-the-ray-hotel-tickets-2005479026755": {
 "none": true,
@@ -818,7 +818,7 @@
 "https://www.northmiamifl.gov/calendar.aspx?EID=5950": {
 "none": true,
 "evidence_url": "https://www.northmiamifl.gov/calendar.aspx?EID=5950",
-"checked_at": "2026-11-27T16:33:38Z"
+"checked_at": "2026-12-04T17:39:43Z"
 },
 "https://www.eventbrite.com/e/vinyin-yoga-weekly-friday-mornings-flow-stretch-tickets-1996981596713": {
 "none": true,

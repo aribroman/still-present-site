@@ -660,7 +660,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/new-years-eve-dance-presented-by-the-soho-group-nycypaa-tickets-2005111773290": {
-"checked_at": "2026-11-27T16:37:01Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-dance-presented-by-the-soho-group-nycypaa-tickets-2005111773290",
 "startDate": "2026-12-31T20:30:00-05:00",
 "endDate": "2027-01-01T01:00:00-05:00",
@@ -672,7 +672,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindinspired-speed-dating-sober-singles-night-in-flatiron-tickets-2004833277301": {
-"checked_at": "2026-11-27T16:37:01Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindinspired-speed-dating-sober-singles-night-in-flatiron-tickets-2004833277301",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -693,7 +693,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/love-is-blind-singles-mixer-the-maze-sober-nyc-dating-event-tickets-2004833274292": {
-"checked_at": "2026-11-27T16:37:02Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blind-singles-mixer-the-maze-sober-nyc-dating-event-tickets-2004833274292",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -705,7 +705,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/blind-date-mixer-love-is-blindstyle-singles-night-the-maze-nyc-tickets-2004833276298": {
-"checked_at": "2026-11-27T16:37:02Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/blind-date-mixer-love-is-blindstyle-singles-night-the-maze-nyc-tickets-2004833276298",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -717,7 +717,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindstyle-speed-dating-the-maze-alcohol-free-nyc-singles-tickets-2004833278304": {
-"checked_at": "2026-11-27T16:37:02Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindstyle-speed-dating-the-maze-alcohol-free-nyc-singles-tickets-2004833278304",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -729,7 +729,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindinspired-singles-mixer-the-maze-nyc-alcohol-free-tickets-2004833272286": {
-"checked_at": "2026-11-27T16:37:02Z",
+"checked_at": "2026-12-04T17:39:35Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindinspired-singles-mixer-the-maze-nyc-alcohol-free-tickets-2004833272286",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -741,19 +741,17 @@
 "org": false
 },
 "https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226193011": {
-"checked_at": "2026-11-27T16:37:02Z",
+"checked_at": "2026-12-04T17:39:37Z",
 "evidence_url": "https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226193011",
 "startDate": "2026-12-02T11:00:00-05:00",
 "endDate": "2026-12-02T12:00:00-05:00",
-"price_lo": 0.0,
-"price_hi": 0.0,
 "quote": "Learn how yoga can aid in recovery from substance use and eating disorders.",
 "where": "event description",
 "match": "in recovery",
 "org": false
 },
 "https://www.eventbrite.com/e/jazz-jam-hosted-by-erli-perez-tickets-2004929190179": {
-"checked_at": "2026-11-27T16:37:03Z",
+"checked_at": "2026-12-04T17:39:36Z",
 "evidence_url": "https://www.eventbrite.com/e/jazz-jam-hosted-by-erli-perez-tickets-2004929190179",
 "startDate": "2026-12-06T17:00:00-05:00",
 "endDate": "2026-12-06T20:00:00-05:00",
@@ -765,7 +763,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/thursday-sessions-at-no-more-cafe-tickets-2004929194191": {
-"checked_at": "2026-11-27T16:37:03Z",
+"checked_at": "2026-12-04T17:39:36Z",
 "evidence_url": "https://www.eventbrite.com/e/thursday-sessions-at-no-more-cafe-tickets-2004929194191",
 "startDate": "2026-12-17T20:00:00-05:00",
 "endDate": "2026-12-17T21:00:00-05:00",
