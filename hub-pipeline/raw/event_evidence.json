@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-05T19:11:31Z"
+"checked_at": "2026-12-06T19:09:49Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -697,7 +697,7 @@
 "https://www.eventbrite.com/e/ceremonial-sound-bath-meditation-tickets-2004449874533": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/ceremonial-sound-bath-meditation-tickets-2004449874533",
-"checked_at": "2026-11-27T16:33:34Z"
+"checked_at": "2026-12-06T19:09:50Z"
 },
 "https://www.eventbrite.com/e/5-sunday-yoga-at-the-vizcaya-village-farmers-market-tickets-738838213987?aff=web&occurrence=2026-11-29": {
 "none": true,
@@ -785,7 +785,7 @@
 "https://www.eventbrite.com/e/yoga-flow-on-the-lawn-the-ray-hotel-tickets-2005479026755": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/yoga-flow-on-the-lawn-the-ray-hotel-tickets-2005479026755",
-"checked_at": "2026-11-27T16:33:37Z"
+"checked_at": "2026-12-06T19:09:50Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892753033": {
 "quote": "Come get a great sober workout!",
@@ -899,5 +899,65 @@
 "none": true,
 "evidence_url": "https://www.hollywoodfl.org/calendar.aspx?EID=15737",
 "checked_at": "2026-12-03T13:19:15Z"
+},
+"https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860826270": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860826270",
+"checked_at": "2026-12-06T19:09:49Z"
+},
+"https://www.eventbrite.com/e/milestone-run-club-end-of-year-celebration-tickets-2005221364079": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/milestone-run-club-end-of-year-celebration-tickets-2005221364079",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925570869": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925570869",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/pilates-supercars-tickets-2002923229296": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/pilates-supercars-tickets-2002923229296",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/sound-bath-at-south-pointe-park-tickets-2005480135070": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-at-south-pointe-park-tickets-2005480135070",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/from-mats-to-chats-pilates-lattes-new-connections-tickets-2004965333284": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/from-mats-to-chats-pilates-lattes-new-connections-tickets-2004965333284",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721088715": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721088715",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/tree-nursery-volunteer-day-general-public-122326-tickets-2002820645465": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/tree-nursery-volunteer-day-general-public-122326-tickets-2002820645465",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475346262": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475346262",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367602783": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367602783",
+"checked_at": "2026-12-06T19:09:50Z"
+},
+"https://www.eventbrite.com/e/5-sunday-yoga-at-the-vizcaya-village-farmers-market-tickets-738838213987?aff=web&occurrence=2026-12-13": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/5-vizcaya-village-wellness-class-yoga-breathwork-sound-healing-tickets-738838213987?occurrence=2026-12-13&aff=web",
+"checked_at": "2026-12-06T19:09:51Z"
+},
+"https://www.eventbrite.com/e/full-moon-beach-yoga-free-flow-release-on-fort-lauderdale-beach-registration-2005823152043": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-beach-yoga-free-flow-release-on-fort-lauderdale-beach-registration-2005823152043",
+"checked_at": "2026-12-06T19:09:51Z"
 }
 }
