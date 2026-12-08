@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-06T19:09:49Z"
+"checked_at": "2026-12-08T00:26:46Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -218,7 +218,7 @@
 "https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1282026-tickets-1986645058850": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1282026-tickets-1986645058850",
-"checked_at": "2026-11-09T22:01:57Z"
+"checked_at": "2026-12-08T00:26:47Z"
 },
 "https://www.eventbrite.com/e/pilates-mat-on-the-intracoastal-tickets-1984672154841": {
 "none": true,
@@ -793,7 +793,7 @@
 "evidence_url": "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892753033",
 "match": "sober",
 "org": false,
-"checked_at": "2026-11-27T16:33:37Z"
+"checked_at": "2026-12-08T00:26:48Z"
 },
 "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721086709": {
 "none": true,
@@ -959,5 +959,53 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-beach-yoga-free-flow-release-on-fort-lauderdale-beach-registration-2005823152043",
 "checked_at": "2026-12-06T19:09:51Z"
+},
+"https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-122326-invite-share-tickets-2005081080487": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-122326-invite-share-tickets-2005081080487",
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/pilates-padel-x-tickets-2005551473445": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/pilates-padel-x-tickets-2005551473445",
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287",
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/delray-vibe-flow-house-mingle-acai-yoga-cinema-night-jam-sesh-tickets-2006046524155": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/delray-vibe-flow-house-mingle-acai-yoga-cinema-night-jam-sesh-tickets-2006046524155",
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709068817": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709068817",
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/thursday-food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983470720318": {
+"quote": "Thursday Food Addicts In Recovery Anonymous(FA)- IN PERSON MEETING",
+"where": "event name",
+"evidence_url": "https://www.eventbrite.com/e/thursday-food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983470720318",
+"match": "Food Addicts In Recovery Anonymous",
+"org": true,
+"checked_at": "2026-12-08T00:26:47Z"
+},
+"https://www.eventbrite.com/e/wellness-program-inspire-breathwork-tickets-2005796653786": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/wellness-program-inspire-breathwork-tickets-2005796653786",
+"checked_at": "2026-12-08T00:26:48Z"
+},
+"https://www.eventbrite.com/e/moonlight-meditation-at-the-rooftop-of-unframed-tickets-2005034709791": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/moonlight-meditation-at-the-rooftop-of-unframed-tickets-2005034709791",
+"checked_at": "2026-12-08T00:26:48Z"
+},
+"https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507600763": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507600763",
+"checked_at": "2026-12-08T00:26:48Z"
 }
 }

@@ -784,7 +784,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/sisterhood-salon-holiday-exhale-gentle-qigong-breath-work-tickets-2004787580621": {
-"checked_at": "2026-11-30T11:59:12Z",
+"checked_at": "2026-12-08T00:26:23Z",
 "evidence_url": "https://www.eventbrite.com/e/sisterhood-salon-holiday-exhale-gentle-qigong-breath-work-tickets-2004787580621",
 "startDate": "2026-12-14T17:00:00-05:00",
 "endDate": "2026-12-14T18:30:00-05:00",
@@ -793,7 +793,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/beyond-yoga-x-reforming-pilates-mat-sculpt-tickets-2004823379697": {
-"checked_at": "2026-11-30T11:59:12Z",
+"checked_at": "2026-12-08T00:26:23Z",
 "evidence_url": "https://www.eventbrite.com/e/beyond-yoga-x-reforming-pilates-mat-sculpt-tickets-2004823379697",
 "startDate": "2026-12-19T10:30:00-05:00",
 "endDate": "2026-12-19T11:30:00-05:00",
@@ -823,7 +823,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880": {
-"checked_at": "2026-11-30T11:59:12Z",
+"checked_at": "2026-12-08T00:26:23Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880",
 "startDate": "2026-12-31T20:00:00-08:00",
 "endDate": "2027-01-01T01:00:00-08:00",
@@ -859,7 +859,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882": {
-"checked_at": "2026-11-30T11:59:13Z",
+"checked_at": "2026-12-08T00:26:24Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882",
 "startDate": "2027-01-01T21:00:00-08:00",
 "endDate": "2027-01-01T22:30:00-08:00",
@@ -871,7 +871,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/astrology-and-tarot-club-tickets-2005230183458": {
-"checked_at": "2026-11-30T11:59:13Z",
+"checked_at": "2026-12-08T00:26:23Z",
 "evidence_url": "https://www.eventbrite.com/e/astrology-and-tarot-club-tickets-2005230183458",
 "startDate": "2026-12-12T17:00:00-08:00",
 "endDate": "2026-12-12T19:00:00-08:00",
@@ -883,13 +883,13 @@
 "org": false
 },
 "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943": {
-"checked_at": "2026-11-30T11:59:13Z",
+"checked_at": "2026-12-08T00:26:24Z",
 "evidence_url": "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943",
 "startDate": "2026-12-25T19:30:00-08:00",
 "endDate": "2026-12-25T23:30:00-08:00",
 "price_lo": 25.0,
 "price_hi": 45.0,
-"quote": "A sober, come-as-you-are Christmas night ecstatic dance for anyone craving community, at The Zula",
+"quote": "A sober, come-as-you-are Christmas night ecstatic dance for anyone craving community,",
 "where": "event description",
 "match": "sober",
 "org": false
@@ -916,7 +916,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157": {
-"checked_at": "2026-11-30T11:59:14Z",
+"checked_at": "2026-12-08T00:26:24Z",
 "evidence_url": "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157",
 "startDate": "2027-01-20T18:30:00-08:00",
 "endDate": "2027-01-20T20:30:00-08:00",
@@ -1483,5 +1483,134 @@
 "where": "event description",
 "match": "addiction recovery",
 "org": false
+},
+"https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822": {
+"checked_at": "2026-12-08T00:26:24Z",
+"evidence_url": "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822",
+"startDate": "2027-01-18T19:00:00-08:00",
+"endDate": "2027-01-18T21:00:00-08:00",
+"price_lo": 37.32,
+"price_hi": 37.32,
+"quote": "Eventbrite - Malik Books presents Angela White (Formerly Blac Chyna) \u2013 Sober Mine Book Signing, Meet & Greet - Monday, January 18, 2027 at Malik Books, Culver City, CA.",
+"where": "page description",
+"match": "Sober",
+"org": false
+},
+"https://www.eventbrite.com/e/queer-yoga-slow-flow-art-house-pasadena-tickets-1976758058566": {
+"checked_at": "2026-12-08T00:26:24Z",
+"evidence_url": "https://www.eventbrite.com/e/queer-yoga-slow-flow-art-house-pasadena-tickets-1976758058566",
+"startDate": "2026-12-13T13:00:00-08:00",
+"endDate": "2026-12-13T14:00:00-08:00",
+"price_lo": 7.5,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142": {
+"checked_at": "2026-12-08T00:26:24Z",
+"evidence_url": "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142",
+"startDate": "2027-01-03T19:00:00-08:00",
+"endDate": "2027-01-03T20:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Addiction Recovery Support (Weekly - Sundays @ 7 and 8)",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/free-queer-outdoor-yoga-tickets-1328789658639": {
+"checked_at": "2026-12-08T00:26:25Z",
+"evidence_url": "https://www.eventbrite.com/e/free-queer-outdoor-yoga-tickets-1328789658639",
+"startDate": "2026-12-13T13:00:00-08:00",
+"endDate": "2026-12-13T14:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 45.0,
+"none": true
+},
+"https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970": {
+"checked_at": "2026-12-08T00:26:25Z",
+"evidence_url": "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970",
+"startDate": "2027-01-06T18:30:00-06:00",
+"endDate": "2027-01-06T21:00:00-06:00",
+"price_lo": 37.02,
+"price_hi": 42.79,
+"quote": "Eventbrite - Meet IRL | A Better Way to Connect presents Meet IRL | Sober Speed Dating | Ages 30-39 - Wednesday, January 6, 2027 at Passages Wine and Books, Chicago, IL.",
+"where": "page description",
+"match": "Sober",
+"org": false
+},
+"https://www.eventbrite.com/e/drink-school-craft-cocktails-mocktails-with-clean-pour-club-tickets-2002342838331": {
+"checked_at": "2026-12-08T00:26:25Z",
+"evidence_url": "https://www.eventbrite.com/e/drink-school-craft-cocktails-mocktails-with-clean-pour-club-tickets-2002342838331",
+"startDate": "2026-12-12T16:00:00-06:00",
+"endDate": "2026-12-12T18:00:00-06:00",
+"price_lo": 49.86,
+"price_hi": 49.86,
+"none": true
+},
+"https://www.eventbrite.com/e/wellness-in-the-sky-sound-bath-meditation-tickets-1996744832545": {
+"checked_at": "2026-12-08T00:26:26Z",
+"evidence_url": "https://www.eventbrite.com/e/wellness-in-the-sky-sound-bath-meditation-tickets-1996744832545",
+"startDate": "2026-12-15T18:30:00-06:00",
+"endDate": "2026-12-15T21:00:00-06:00",
+"price_lo": 39.19,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/doom-yoga-tickets-2004917750964": {
+"checked_at": "2026-12-08T00:26:26Z",
+"evidence_url": "https://www.eventbrite.com/e/doom-yoga-tickets-2004917750964",
+"startDate": "2026-12-11T18:30:00-06:00",
+"endDate": "2026-12-11T20:00:00-06:00",
+"price_lo": 36.9,
+"price_hi": 36.9,
+"none": true
+},
+"https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039323591": {
+"checked_at": "2026-12-08T00:26:27Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039323591",
+"startDate": "2026-12-08T12:00:00-06:00",
+"endDate": "2026-12-08T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery is a free, in-person, science-based support program for people who want to change their drinking, drug use or other behaviors",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/wellness-walk-and-yoga-oak-cliff-registration-2005739065538": {
+"checked_at": "2026-12-08T00:26:26Z",
+"evidence_url": "https://www.eventbrite.com/e/wellness-walk-and-yoga-oak-cliff-registration-2005739065538",
+"startDate": "2026-12-12T10:00:00-06:00",
+"endDate": "2026-12-12T12:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/free-hatha-yoga-class-strength-mobility-tickets-2003184268070": {
+"checked_at": "2026-12-08T00:26:26Z",
+"evidence_url": "https://www.eventbrite.com/e/free-hatha-yoga-class-strength-mobility-tickets-2003184268070",
+"startDate": "2026-12-16T19:15:00-06:00",
+"endDate": "2026-12-16T20:15:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/pilates-and-prayer-tickets-2005484572342": {
+"checked_at": "2026-12-08T00:26:27Z",
+"evidence_url": "https://www.eventbrite.com/e/pilates-and-prayer-tickets-2005484572342",
+"startDate": "2026-12-30T18:30:00-06:00",
+"endDate": "2026-12-30T20:00:00-06:00",
+"price_lo": 30.87,
+"price_hi": 30.87,
+"none": true
+},
+"https://www.eventbrite.com/e/hike-x-yoga-at-cedar-ridge-preserve-tickets-2004987899781": {
+"checked_at": "2026-12-08T00:26:27Z",
+"evidence_url": "https://www.eventbrite.com/e/hike-x-yoga-at-cedar-ridge-preserve-tickets-2004987899781",
+"startDate": "2026-12-13T09:00:00-06:00",
+"endDate": "2026-12-13T11:00:00-06:00",
+"price_lo": 23.18,
+"price_hi": 23.18,
+"none": true
 }
 }
