@@ -350,7 +350,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658": {
-"checked_at": "2026-11-29T11:47:36Z",
+"checked_at": "2026-12-08T22:18:20Z",
 "evidence_url": "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658",
 "startDate": "2027-01-15T17:00:00-06:00",
 "endDate": "2027-01-17T12:00:00-06:00",
@@ -1004,7 +1004,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561": {
-"checked_at": "2026-12-01T13:10:37Z",
+"checked_at": "2026-12-08T22:18:19Z",
 "evidence_url": "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561",
 "startDate": "2027-01-19T17:30:00-06:00",
 "endDate": "2027-01-19T19:30:00-06:00",
@@ -1025,7 +1025,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125": {
-"checked_at": "2026-12-01T13:10:37Z",
+"checked_at": "2026-12-08T22:18:18Z",
 "evidence_url": "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125",
 "startDate": "2026-12-20T17:00:00-06:00",
 "endDate": "2026-12-20T19:00:00-06:00",
@@ -1058,7 +1058,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366407585": {
-"checked_at": "2026-12-01T13:10:39Z",
+"checked_at": "2026-12-08T22:18:18Z",
 "evidence_url": "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366407585",
 "startDate": "2026-12-12T13:00:00-06:00",
 "endDate": "2026-12-12T17:00:00-06:00",
@@ -1080,7 +1080,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/wide-awake-pilates-facials-wrinkle-relaxers-red-light-tickets-2005090388327": {
-"checked_at": "2026-12-01T13:10:38Z",
+"checked_at": "2026-12-08T22:18:18Z",
 "evidence_url": "https://www.eventbrite.com/e/wide-awake-pilates-facials-wrinkle-relaxers-red-light-tickets-2005090388327",
 "startDate": "2026-12-12T10:00:00-06:00",
 "endDate": "2026-12-12T13:00:00-06:00",
@@ -1092,7 +1092,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/chicago-af-holiday-party-tickets-2003994160480": {
-"checked_at": "2026-12-01T13:10:39Z",
+"checked_at": "2026-12-08T22:18:19Z",
 "evidence_url": "https://www.eventbrite.com/e/chicago-af-holiday-party-tickets-2003994160480",
 "startDate": "2026-12-12T19:30:00-06:00",
 "endDate": "2026-12-12T22:00:00-06:00",
@@ -1134,7 +1134,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031": {
-"checked_at": "2026-12-01T13:10:40Z",
+"checked_at": "2026-12-08T22:18:21Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031",
 "startDate": "2027-01-08T18:00:00-06:00",
 "endDate": "2027-01-08T20:00:00-06:00",
@@ -1173,7 +1173,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804": {
-"checked_at": "2026-12-01T13:10:42Z",
+"checked_at": "2026-12-08T22:18:20Z",
 "evidence_url": "https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804",
 "startDate": "2026-12-19T14:00:00-06:00",
 "endDate": "2026-12-19T16:00:00-06:00",
@@ -1185,7 +1185,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972": {
-"checked_at": "2026-12-01T13:10:42Z",
+"checked_at": "2026-12-08T22:18:20Z",
 "evidence_url": "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972",
 "startDate": "2027-01-17T17:00:00-06:00",
 "endDate": "2027-01-17T21:00:00-06:00",
@@ -1611,6 +1611,120 @@
 "endDate": "2026-12-13T11:00:00-06:00",
 "price_lo": 23.18,
 "price_hi": 23.18,
+"none": true
+},
+"https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768286508": {
+"checked_at": "2026-12-08T22:18:18Z",
+"evidence_url": "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768286508",
+"startDate": "2026-12-14T17:00:00-08:00",
+"endDate": "2026-12-14T18:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Free, science-based SMART Recovery meetings.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039370732": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039370732",
+"startDate": "2026-12-09T12:00:00-06:00",
+"endDate": "2026-12-09T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery is a free, in-person, science-based support program for people who want to change their drinking, drug use or other behaviors",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/soulful-saturday-yoga-tickets-2005824916320": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/soulful-saturday-yoga-tickets-2005824916320",
+"startDate": "2026-12-12T10:00:00-06:00",
+"endDate": "2026-12-12T11:00:00-06:00",
+"price_lo": 17.85,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/the-emergence-9d-breathwork-sound-experience-tickets-2003093415327": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/the-emergence-9d-breathwork-sound-experience-tickets-2003093415327",
+"startDate": "2026-12-09T19:00:00-06:00",
+"endDate": "2026-12-09T21:00:00-06:00",
+"price_lo": 55.2,
+"price_hi": 87.21,
+"none": true
+},
+"https://www.eventbrite.com/e/the-sovereign-breath-9d-breathwork-sound-experience-tickets-2003105611807": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/the-sovereign-breath-9d-breathwork-sound-experience-tickets-2003105611807",
+"startDate": "2026-12-16T19:00:00-06:00",
+"endDate": "2026-12-16T21:00:00-06:00",
+"price_lo": 55.2,
+"price_hi": 87.21,
+"none": true
+},
+"https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518": {
+"checked_at": "2026-12-08T22:18:20Z",
+"evidence_url": "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518",
+"startDate": "2027-01-30T10:00:00-06:00",
+"endDate": "2027-01-30T12:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Join us for a jiu-jitsu seminar taught by Rafael Formiga Barbosa, followed by open mat, support people taking the next step in recovery.",
+"where": "event description",
+"match": "in recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002049795833": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002049795833",
+"startDate": "2026-12-09T18:30:00-06:00",
+"endDate": "2026-12-09T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Healing Through the Savior: Addiction Recovery Program (Open to All)",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/mocktail-mixology-workshop-tickets-2005888950849": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/mocktail-mixology-workshop-tickets-2005888950849",
+"startDate": "2026-12-10T19:30:00-06:00",
+"endDate": "2026-12-10T21:00:00-06:00",
+"price_lo": 77.08,
+"price_hi": 77.08,
+"quote": "Dive into the art of crafting delicious, alcohol-free drinks using wellness-forward ingredients!",
+"where": "event description",
+"match": "alcohol-free",
+"org": false
+},
+"https://www.eventbrite.com/e/pilates-pastries-presents-tickets-2005505578171": {
+"checked_at": "2026-12-08T22:18:19Z",
+"evidence_url": "https://www.eventbrite.com/e/pilates-pastries-presents-tickets-2005505578171",
+"startDate": "2026-12-12T09:30:00-06:00",
+"endDate": "2026-12-12T11:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/plus-1-sisters-pilates-the-bloom-society-1227-tickets-2005608921273": {
+"checked_at": "2026-12-08T22:18:20Z",
+"evidence_url": "https://www.eventbrite.com/e/plus-1-sisters-pilates-the-bloom-society-1227-tickets-2005608921273",
+"startDate": "2026-12-27T13:30:00-06:00",
+"endDate": "2026-12-27T14:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/13th-annual-silent-nights-meditation-tickets-1996850788462": {
+"checked_at": "2026-12-08T22:18:20Z",
+"evidence_url": "https://www.eventbrite.com/e/13th-annual-silent-nights-meditation-tickets-1996850788462",
+"startDate": "2026-12-10T18:30:00-06:00",
+"endDate": "2026-12-10T19:45:00-06:00",
+"price_lo": 0.0,
+"price_hi": 28.52,
 "none": true
 }
 }
