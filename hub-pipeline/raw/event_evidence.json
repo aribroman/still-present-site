@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-08T22:18:41Z"
+"checked_at": "2026-12-10T01:23:55Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -858,7 +858,7 @@
 "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304",
-"checked_at": "2026-12-02T13:03:18Z"
+"checked_at": "2026-12-10T01:23:56Z"
 },
 "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721087712": {
 "none": true,
@@ -883,17 +883,17 @@
 "https://www.hollywoodfl.org/calendar.aspx?EID=12066": {
 "none": true,
 "evidence_url": "https://www.hollywoodfl.org/calendar.aspx?EID=12066",
-"checked_at": "2026-12-02T13:03:19Z"
+"checked_at": "2026-12-10T01:23:57Z"
 },
 "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8193": {
 "none": true,
 "evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8193",
-"checked_at": "2026-12-02T13:03:20Z"
+"checked_at": "2026-12-10T01:23:57Z"
 },
 "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194": {
 "none": true,
 "evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194",
-"checked_at": "2026-12-02T13:03:21Z"
+"checked_at": "2026-12-10T01:23:57Z"
 },
 "https://www.hollywoodfl.org/calendar.aspx?EID=15737": {
 "none": true,
@@ -1007,5 +1007,55 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507600763",
 "checked_at": "2026-12-08T00:26:48Z"
+},
+"https://www.eventbrite.com/e/jetset-on-the-mat-holiday-edition-pilates-by-the-christmas-tree-tickets-2006081240994": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/jetset-on-the-mat-holiday-edition-pilates-by-the-christmas-tree-tickets-2006081240994",
+"checked_at": "2026-12-10T01:23:56Z"
+},
+"https://www.eventbrite.com/e/awaken-an-epic-poolside-sound-bath-under-the-stars-tickets-2005908924591": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/awaken-an-epic-poolside-sound-bath-under-the-stars-tickets-2005908924591",
+"checked_at": "2026-12-10T01:23:56Z"
+},
+"https://www.eventbrite.com/e/silent-night-yoga-dharma-talk-tickets-2006345708022": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/silent-night-yoga-dharma-talk-tickets-2006345708022",
+"checked_at": "2026-12-10T01:23:56Z"
+},
+"https://www.eventbrite.com/e/7-years-of-sunshine-anniversary-yoga-in-the-park-tickets-2005706596422": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/7-years-of-sunshine-anniversary-yoga-in-the-park-tickets-2005706596422",
+"checked_at": "2026-12-10T01:23:56Z"
+},
+"https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723688792": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723688792",
+"checked_at": "2026-12-10T01:23:56Z"
+},
+"https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367603786": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367603786",
+"checked_at": "2026-12-10T01:23:57Z"
+},
+"https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2005967549941": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2005967549941",
+"checked_at": "2026-12-10T01:23:57Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16770": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16770",
+"checked_at": "2026-12-10T01:23:57Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16823": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16823",
+"checked_at": "2026-12-10T01:23:57Z"
+},
+"https://www.ppines.com/calendar.aspx?EID=8433": {
+"none": true,
+"evidence_url": "https://www.ppines.com/calendar.aspx?EID=8433",
+"checked_at": "2026-12-10T01:23:58Z"
 }
 }
