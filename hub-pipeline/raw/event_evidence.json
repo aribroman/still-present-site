@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-11T04:17:55Z"
+"checked_at": "2026-12-12T04:03:09Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -541,7 +541,7 @@
 "https://www.eventbrite.com/e/pilates-recharge-sol-sea-tickets-2002647255852": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pilates-recharge-sol-sea-tickets-2002647255852",
-"checked_at": "2026-12-04T17:39:43Z"
+"checked_at": "2026-12-12T04:03:09Z"
 },
 "https://www.eventbrite.com/e/free-sunday-vinyasa-yoga-tickets-2003718911202": {
 "none": true,
@@ -556,7 +556,7 @@
 "https://www.eventbrite.com/e/mindful-broward-community-of-practice-mbrc-meet-up-registration-1986045854614": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/mindful-broward-community-of-practice-mbrc-meet-up-registration-1986045854614",
-"checked_at": "2026-12-04T17:39:43Z"
+"checked_at": "2026-12-12T04:03:09Z"
 },
 "https://www.eventbrite.com/e/delray-vibe-flow-house-yoga-sound-healing-cinema-night-tickets-2004548949870": {
 "none": true,
@@ -712,7 +712,7 @@
 "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126",
-"checked_at": "2026-12-04T17:39:43Z"
+"checked_at": "2026-12-12T04:03:09Z"
 },
 "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005417792602": {
 "none": true,
@@ -742,7 +742,7 @@
 "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609",
-"checked_at": "2026-12-04T17:39:43Z"
+"checked_at": "2026-12-12T04:03:09Z"
 },
 "https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2004761567816": {
 "none": true,
@@ -1057,5 +1057,15 @@
 "none": true,
 "evidence_url": "https://www.ppines.com/calendar.aspx?EID=8433",
 "checked_at": "2026-12-10T01:23:58Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16824": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16824",
+"checked_at": "2026-12-12T04:03:09Z"
+},
+"https://www.northmiamifl.gov/calendar.aspx?EID=5951": {
+"none": true,
+"evidence_url": "https://www.northmiamifl.gov/calendar.aspx?EID=5951",
+"checked_at": "2026-12-12T04:03:10Z"
 }
 }
