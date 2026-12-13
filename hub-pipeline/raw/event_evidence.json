@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-12T04:03:09Z"
+"checked_at": "2026-12-13T02:40:35Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1067,5 +1067,10 @@
 "none": true,
 "evidence_url": "https://www.northmiamifl.gov/calendar.aspx?EID=5951",
 "checked_at": "2026-12-12T04:03:10Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16771": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16771",
+"checked_at": "2026-12-13T02:40:35Z"
 }
 }
