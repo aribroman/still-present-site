@@ -758,7 +758,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/thursday-sessions-at-no-more-cafe-tickets-2004929194191": {
-"checked_at": "2026-12-04T17:39:36Z",
+"checked_at": "2026-12-14T02:25:05Z",
 "evidence_url": "https://www.eventbrite.com/e/thursday-sessions-at-no-more-cafe-tickets-2004929194191",
 "startDate": "2026-12-17T20:00:00-05:00",
 "endDate": "2026-12-17T21:00:00-05:00",
@@ -1256,19 +1256,19 @@
 "none": true
 },
 "https://www.eventbrite.com/e/soberisoverrated-holiday-appreciation-tickets-2005803159244": {
-"checked_at": "2026-12-06T19:09:20Z",
+"checked_at": "2026-12-14T02:25:04Z",
 "evidence_url": "https://www.eventbrite.com/e/soberisoverrated-holiday-appreciation-tickets-2005803159244",
 "startDate": "2026-12-26T22:00:00-05:00",
 "endDate": "2026-12-27T04:00:00-05:00",
 "price_lo": 0.0,
-"price_hi": 33.85,
+"price_hi": 0.0,
 "quote": "Eventbrite - iLLest Fresh presents Sober.",
 "where": "page description",
 "match": "Sober",
 "org": false
 },
 "https://www.eventbrite.com/e/late-20s30s-alcohol-free-happy-hour-maze-x-shaka-club-flatiron-tickets-2005211867675": {
-"checked_at": "2026-12-06T19:09:23Z",
+"checked_at": "2026-12-14T02:25:04Z",
 "evidence_url": "https://www.eventbrite.com/e/late-20s30s-alcohol-free-happy-hour-maze-x-shaka-club-flatiron-tickets-2005211867675",
 "startDate": "2027-01-07T19:30:00-05:00",
 "endDate": "2027-01-07T21:30:00-05:00",
@@ -1322,7 +1322,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-la-the-wildest-holiday-comedy-show-tickets-2003994202606": {
-"checked_at": "2026-12-06T19:09:22Z",
+"checked_at": "2026-12-14T02:25:06Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-la-the-wildest-holiday-comedy-show-tickets-2003994202606",
 "startDate": "2026-12-18T21:00:00-08:00",
 "endDate": "2026-12-18T22:30:00-08:00",
@@ -1346,7 +1346,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/boom-nye-sober-soiree-black-gold-masquerade-hosted-by-glen-alen-tickets-2005721858070": {
-"checked_at": "2026-12-06T19:09:26Z",
+"checked_at": "2026-12-14T02:25:05Z",
 "evidence_url": "https://www.eventbrite.com/e/boom-nye-sober-soiree-black-gold-masquerade-hosted-by-glen-alen-tickets-2005721858070",
 "startDate": "2026-12-31T21:30:00-08:00",
 "endDate": "2027-01-01T00:30:00-08:00",
@@ -1382,7 +1382,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/yoga-for-recovery-oc-tickets-2004461688870": {
-"checked_at": "2026-12-06T19:09:24Z",
+"checked_at": "2026-12-14T02:25:07Z",
 "evidence_url": "https://www.eventbrite.com/e/yoga-for-recovery-oc-tickets-2004461688870",
 "startDate": "2027-01-07T18:30:00-08:00",
 "endDate": "2027-01-07T20:00:00-08:00",
@@ -1804,5 +1804,148 @@
 "price_lo": 33.85,
 "price_hi": 33.85,
 "none": true
+},
+"https://www.eventbrite.com/e/naked-yoga-new-york-tickets-2005246936567": {
+"checked_at": "2026-12-14T02:25:04Z",
+"evidence_url": "https://www.eventbrite.com/e/naked-yoga-new-york-tickets-2005246936567",
+"startDate": "2026-12-26T12:00:00-05:00",
+"endDate": "2026-12-26T13:30:00-05:00",
+"price_lo": 23.18,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/red-light-yin-yoga-tickets-2005939872156": {
+"checked_at": "2026-12-14T02:25:05Z",
+"evidence_url": "https://www.eventbrite.com/e/red-light-yin-yoga-tickets-2005939872156",
+"startDate": "2026-12-27T11:00:00-05:00",
+"endDate": "2026-12-27T12:00:00-05:00",
+"price_lo": 37.05,
+"price_hi": 37.05,
+"none": true
+},
+"https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226195017": {
+"checked_at": "2026-12-14T02:25:04Z",
+"evidence_url": "https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226195017",
+"startDate": "2026-12-16T11:00:00-05:00",
+"endDate": "2026-12-16T12:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Learn how yoga can aid in recovery from substance use and eating disorders.",
+"where": "event description",
+"match": "in recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/sober-international-christmas-toy-giveaway-tickets-2006595000663": {
+"checked_at": "2026-12-14T02:25:05Z",
+"evidence_url": "https://www.eventbrite.com/e/sober-international-christmas-toy-giveaway-tickets-2006595000663",
+"quote": "Eventbrite - carla garza presents SOBER INTERNATIONAL CHRISTMAS TOY GIVEAWAY - Sunday, December 20, 2026 at toy giveaway, WHITTER, CA.",
+"where": "page description",
+"match": "SOBER",
+"org": false
+},
+"https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626396569": {
+"checked_at": "2026-12-14T02:25:05Z",
+"evidence_url": "https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626396569",
+"startDate": "2027-01-08T21:00:00-08:00",
+"endDate": "2027-01-08T22:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 40.0,
+"quote": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians.",
+"where": "event description",
+"match": "sober",
+"org": false
+},
+"https://www.eventbrite.com/e/self-guided-pod-meditation-and-recorded-sound-bath-experience-tickets-2006098599915": {
+"checked_at": "2026-12-14T02:25:05Z",
+"evidence_url": "https://www.eventbrite.com/e/self-guided-pod-meditation-and-recorded-sound-bath-experience-tickets-2006098599915",
+"startDate": "2026-12-13T19:00:00-08:00",
+"endDate": "2026-12-13T20:00:00-08:00",
+"price_lo": 25.0,
+"price_hi": 30.0,
+"none": true
+},
+"https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203": {
+"checked_at": "2026-12-14T02:25:07Z",
+"evidence_url": "https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203",
+"startDate": "2027-01-10T19:00:00-08:00",
+"endDate": "2027-01-10T20:00:00-08:00",
+"price_lo": 34.92,
+"price_hi": 74.41,
+"none": true
+},
+"https://www.eventbrite.com/e/here-held-full-moon-breathwork-journey-tickets-2005308792580": {
+"checked_at": "2026-12-14T02:25:06Z",
+"evidence_url": "https://www.eventbrite.com/e/here-held-full-moon-breathwork-journey-tickets-2005308792580",
+"startDate": "2027-01-24T19:00:00-08:00",
+"endDate": "2027-01-24T20:30:00-08:00",
+"price_lo": 33.0,
+"price_hi": 33.0,
+"none": true
+},
+"https://www.eventbrite.com/e/sunset-limpia-sound-bath-tickets-2004975930982": {
+"checked_at": "2026-12-14T02:25:06Z",
+"evidence_url": "https://www.eventbrite.com/e/sunset-limpia-sound-bath-tickets-2004975930982",
+"startDate": "2026-12-20T15:30:00-08:00",
+"endDate": "2026-12-20T17:30:00-08:00",
+"price_lo": 23.18,
+"price_hi": 44.52,
+"none": true
+},
+"https://www.eventbrite.com/e/winter-solstice-multiple-healer-sound-bath-meditation-the-shatto-chapel-tickets-2005983419407": {
+"checked_at": "2026-12-14T02:25:07Z",
+"evidence_url": "https://www.eventbrite.com/e/winter-solstice-multiple-healer-sound-bath-meditation-the-shatto-chapel-tickets-2005983419407",
+"startDate": "2026-12-21T18:30:00-08:00",
+"endDate": "2026-12-21T19:30:00-08:00",
+"price_lo": 49.87,
+"price_hi": 95.75,
+"none": true
+},
+"https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623344768": {
+"checked_at": "2026-12-14T02:25:07Z",
+"evidence_url": "https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623344768",
+"startDate": "2026-12-19T08:00:00-08:00",
+"endDate": "2026-12-19T09:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Food Addicts in Recovery Anonymous (FA)",
+"where": "organizer",
+"match": "Food Addicts in Recovery Anonymous",
+"org": true
+},
+"https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536159942": {
+"checked_at": "2026-12-14T02:25:08Z",
+"evidence_url": "https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536159942",
+"startDate": "2026-12-18T12:00:00-08:00",
+"endDate": "2026-12-18T13:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "12-Step the Native American Way.",
+"where": "event description",
+"match": "12-Step",
+"org": false
+},
+"https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539482881": {
+"checked_at": "2026-12-14T02:25:08Z",
+"evidence_url": "https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539482881",
+"startDate": "2026-12-18T18:00:00-08:00",
+"endDate": "2026-12-18T19:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "All Recovery Meetings offer a universal, inclusive support space for individuals navigating various paths to addiction recovery.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-family-friends-tickets-1969383324538": {
+"checked_at": "2026-12-14T02:25:08Z",
+"evidence_url": "https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-family-friends-tickets-1969383324538",
+"startDate": "2026-12-18T19:00:00-08:00",
+"endDate": "2026-12-18T20:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery Family & Friends meetings are a dedicated space for those with loved ones who are struggling with addiction.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
 }
 }

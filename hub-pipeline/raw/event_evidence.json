@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-13T02:40:35Z"
+"checked_at": "2026-12-14T02:25:28Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -958,7 +958,7 @@
 "https://www.eventbrite.com/e/full-moon-beach-yoga-free-flow-release-on-fort-lauderdale-beach-registration-2005823152043": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-beach-yoga-free-flow-release-on-fort-lauderdale-beach-registration-2005823152043",
-"checked_at": "2026-12-06T19:09:51Z"
+"checked_at": "2026-12-14T02:25:29Z"
 },
 "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-122326-invite-share-tickets-2005081080487": {
 "none": true,
@@ -1072,5 +1072,75 @@
 "none": true,
 "evidence_url": "https://www.myboca.us/calendar.aspx?EID=16771",
 "checked_at": "2026-12-13T02:40:35Z"
+},
+"https://www.eventbrite.com/e/free-monday-hatha-yoga-stress-relief-meditation-miami-beach-430pm-tickets-2004865714321": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-monday-hatha-yoga-stress-relief-meditation-miami-beach-430pm-tickets-2004865714321",
+"checked_at": "2026-12-14T02:25:28Z"
+},
+"https://www.eventbrite.com/e/beach-clean-up-with-the-city-of-fort-lauderdale-tickets-2005912068996": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/beach-clean-up-with-the-city-of-fort-lauderdale-tickets-2005912068996",
+"checked_at": "2026-12-14T02:25:28Z"
+},
+"https://www.eventbrite.com/e/free-vinyasa-yoga-meditation-relaxation-miami-beach-friday-530pm-tickets-2004865979113": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-vinyasa-yoga-meditation-relaxation-miami-beach-friday-530pm-tickets-2004865979113",
+"checked_at": "2026-12-14T02:25:28Z"
+},
+"https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925571872": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925571872",
+"checked_at": "2026-12-14T02:25:28Z"
+},
+"https://www.eventbrite.com/e/art-meditation-holiday-edition-tickets-2006345498395": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/art-meditation-holiday-edition-tickets-2006345498395",
+"checked_at": "2026-12-14T02:25:28Z"
+},
+"https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860827273": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860827273",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/5-sunday-yoga-at-the-vizcaya-village-farmers-market-tickets-738838213987?aff=web&occurrence=2026-12-20": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/5-vizcaya-village-wellness-class-yoga-breathwork-sound-healing-tickets-738838213987?occurrence=2026-12-20&aff=web",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/holiday-glow-pilates-with-discolates-tickets-2005309640115": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/holiday-glow-pilates-with-discolates-tickets-2005309640115",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721089718": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721089718",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2005967549941": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2005967549941",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668775325": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668775325",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/sound-bath-ceremony-with-breathwork-tickets-2005920036828": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-ceremony-with-breathwork-tickets-2005920036828",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612",
+"checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475347265": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475347265",
+"checked_at": "2026-12-14T02:25:29Z"
 }
 }
