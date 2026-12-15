@@ -818,7 +818,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880": {
-"checked_at": "2026-12-08T00:26:23Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880",
 "startDate": "2026-12-31T20:00:00-08:00",
 "endDate": "2027-01-01T01:00:00-08:00",
@@ -854,7 +854,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882": {
-"checked_at": "2026-12-08T00:26:24Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882",
 "startDate": "2027-01-01T21:00:00-08:00",
 "endDate": "2027-01-01T22:30:00-08:00",
@@ -878,12 +878,12 @@
 "org": false
 },
 "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943": {
-"checked_at": "2026-12-08T00:26:24Z",
+"checked_at": "2026-12-15T08:27:00Z",
 "evidence_url": "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943",
 "startDate": "2026-12-25T19:30:00-08:00",
 "endDate": "2026-12-25T23:30:00-08:00",
-"price_lo": 25.0,
-"price_hi": 45.0,
+"price_lo": 28.52,
+"price_hi": 55.0,
 "quote": "A sober, come-as-you-are Christmas night ecstatic dance for anyone craving community,",
 "where": "event description",
 "match": "sober",
@@ -911,7 +911,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157": {
-"checked_at": "2026-12-08T00:26:24Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157",
 "startDate": "2027-01-20T18:30:00-08:00",
 "endDate": "2027-01-20T20:30:00-08:00",
@@ -1451,7 +1451,7 @@
 "org": false
 },
 "https://www.eventbrite.it/e/lavender-laugh-lounge-sober-friendly-queer-stand-up-comedy-tickets-2005050336531": {
-"checked_at": "2026-12-06T19:09:27Z",
+"checked_at": "2026-12-15T08:27:02Z",
 "evidence_url": "https://www.eventbrite.it/e/lavender-laugh-lounge-sober-friendly-queer-stand-up-comedy-tickets-2005050336531",
 "startDate": "2027-01-02T18:30:00-06:00",
 "endDate": "2027-01-02T20:00:00-06:00",
@@ -1480,7 +1480,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822": {
-"checked_at": "2026-12-08T00:26:24Z",
+"checked_at": "2026-12-15T08:27:00Z",
 "evidence_url": "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822",
 "startDate": "2027-01-18T19:00:00-08:00",
 "endDate": "2027-01-18T21:00:00-08:00",
@@ -1501,7 +1501,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142": {
-"checked_at": "2026-12-08T00:26:24Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142",
 "startDate": "2027-01-03T19:00:00-08:00",
 "endDate": "2027-01-03T20:00:00-08:00",
@@ -1522,7 +1522,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970": {
-"checked_at": "2026-12-08T00:26:25Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970",
 "startDate": "2027-01-06T18:30:00-06:00",
 "endDate": "2027-01-06T21:00:00-06:00",
@@ -1543,7 +1543,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/wellness-in-the-sky-sound-bath-meditation-tickets-1996744832545": {
-"checked_at": "2026-12-08T00:26:26Z",
+"checked_at": "2026-12-15T08:27:01Z",
 "evidence_url": "https://www.eventbrite.com/e/wellness-in-the-sky-sound-bath-meditation-tickets-1996744832545",
 "startDate": "2026-12-15T18:30:00-06:00",
 "endDate": "2026-12-15T21:00:00-06:00",
@@ -1947,5 +1947,113 @@
 "where": "event description",
 "match": "SMART Recovery",
 "org": false
+},
+"https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-peer-support-group-tickets-1969380013635": {
+"checked_at": "2026-12-15T08:27:02Z",
+"evidence_url": "https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-addiction-recovery-support-group-tickets-1969380013635",
+"startDate": "2026-12-18T19:00:00-08:00",
+"endDate": "2026-12-18T20:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery is the leading evidence-based addiction recovery program.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/spaced-out-nye-vol-ii-cosmic-jungle-dj-lazerbrain-18-zero-proof-tickets-2006120641843": {
+"checked_at": "2026-12-15T08:27:01Z",
+"evidence_url": "https://www.eventbrite.com/e/spaced-out-nye-vol-ii-cosmic-jungle-dj-lazerbrain-18-zero-proof-tickets-2006120641843",
+"startDate": "2026-12-31T21:00:00-08:00",
+"endDate": "2027-01-01T01:00:00-08:00",
+"price_lo": 20.27,
+"price_hi": 130.18,
+"none": true
+},
+"https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363304303": {
+"checked_at": "2026-12-15T08:27:01Z",
+"evidence_url": "https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363304303",
+"startDate": "2026-12-16T16:30:00-06:00",
+"endDate": "2026-12-16T18:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "'s community meeting at New Beginnings Church offers a safe space for addiction recovery support.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588": {
+"checked_at": "2026-12-15T08:27:02Z",
+"evidence_url": "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588",
+"startDate": "2027-01-09T13:00:00-06:00",
+"endDate": "2027-01-09T17:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "'s community meeting at New Beginnings Church offers a safe space for addiction recovery support.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/starlight-sapphic-yoga-social-tickets-2005495035638": {
+"checked_at": "2026-12-15T08:27:02Z",
+"evidence_url": "https://www.eventbrite.com/e/starlight-sapphic-yoga-social-tickets-2005495035638",
+"startDate": "2026-12-19T15:00:00-06:00",
+"endDate": "2026-12-19T18:00:00-06:00",
+"price_lo": 43.6,
+"price_hi": 54.5,
+"none": true
+},
+"https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039304534": {
+"checked_at": "2026-12-15T08:27:02Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039304534",
+"startDate": "2026-12-14T12:00:00-06:00",
+"endDate": "2026-12-14T13:00:00-06:00",
+"quote": "SMART Recovery is a free, in-person, science-based support program for people who want to change their drinking, drug use or other behaviors",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002059619215": {
+"checked_at": "2026-12-15T08:27:02Z",
+"evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002059619215",
+"startDate": "2026-12-16T18:30:00-06:00",
+"endDate": "2026-12-16T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Healing Through the Savior: Addiction Recovery Program (Open to All)",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/not-your-average-saturdays-pilates-yoga-local-market-tickets-2003043952382": {
+"checked_at": "2026-12-15T08:27:03Z",
+"evidence_url": "https://www.eventbrite.com/e/not-your-average-saturdays-pilates-yoga-local-market-tickets-2003043952382",
+"startDate": "2026-12-19T09:00:00-06:00",
+"endDate": "2026-12-19T12:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/pickle-pair-speed-dating-at-elite-pickleball-tickets-2005429745353": {
+"checked_at": "2026-12-15T08:27:05Z",
+"evidence_url": "https://www.eventbrite.com/e/pickle-pair-speed-dating-at-elite-pickleball-tickets-2005429745353",
+"startDate": "2026-12-13T18:00:00-06:00",
+"endDate": "2026-12-13T21:00:00-06:00",
+"none": true
+},
+"https://www.eventbrite.com/e/slow-flow-yoga-and-sound-bath-tickets-2005939016597": {
+"checked_at": "2026-12-15T08:27:03Z",
+"evidence_url": "https://www.eventbrite.com/e/slow-flow-yoga-and-sound-bath-tickets-2005939016597",
+"startDate": "2026-12-14T09:30:00-06:00",
+"endDate": "2026-12-14T10:30:00-06:00",
+"none": true
+},
+"https://www.eventbrite.com/e/winter-solstice-sound-bath-tickets-2005728881076": {
+"checked_at": "2026-12-15T08:27:03Z",
+"evidence_url": "https://www.eventbrite.com/e/winter-solstice-sound-bath-tickets-2005728881076",
+"startDate": "2026-12-20T10:00:00-06:00",
+"endDate": "2026-12-20T11:00:00-06:00",
+"price_lo": 30.0,
+"price_hi": 30.0,
+"none": true
 }
 }

@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-14T02:25:28Z"
+"checked_at": "2026-12-15T08:27:09Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -968,12 +968,12 @@
 "https://www.eventbrite.com/e/pilates-padel-x-tickets-2005551473445": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pilates-padel-x-tickets-2005551473445",
-"checked_at": "2026-12-08T00:26:47Z"
+"checked_at": "2026-12-15T08:27:09Z"
 },
 "https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287",
-"checked_at": "2026-12-08T00:26:47Z"
+"checked_at": "2026-12-15T08:27:09Z"
 },
 "https://www.eventbrite.com/e/delray-vibe-flow-house-mingle-acai-yoga-cinema-night-jam-sesh-tickets-2006046524155": {
 "none": true,
