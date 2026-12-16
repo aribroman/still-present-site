@@ -350,7 +350,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658": {
-"checked_at": "2026-12-08T22:18:20Z",
+"checked_at": "2026-12-16T04:59:19Z",
 "evidence_url": "https://www.eventbrite.com/e/2027-keep-on-tookin-tickets-1995467382658",
 "startDate": "2027-01-15T17:00:00-06:00",
 "endDate": "2027-01-17T12:00:00-06:00",
@@ -600,7 +600,7 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-13T02:40:31Z"
+"checked_at": "2026-12-16T04:59:20Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
 "checked_at": "2026-12-11T04:17:49Z",
@@ -999,7 +999,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561": {
-"checked_at": "2026-12-08T22:18:19Z",
+"checked_at": "2026-12-16T04:59:17Z",
 "evidence_url": "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561",
 "startDate": "2027-01-19T17:30:00-06:00",
 "endDate": "2027-01-19T19:30:00-06:00",
@@ -1020,7 +1020,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125": {
-"checked_at": "2026-12-08T22:18:18Z",
+"checked_at": "2026-12-16T04:59:17Z",
 "evidence_url": "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125",
 "startDate": "2026-12-20T17:00:00-06:00",
 "endDate": "2026-12-20T19:00:00-06:00",
@@ -1129,7 +1129,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031": {
-"checked_at": "2026-12-08T22:18:21Z",
+"checked_at": "2026-12-16T04:59:17Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031",
 "startDate": "2027-01-08T18:00:00-06:00",
 "endDate": "2027-01-08T20:00:00-06:00",
@@ -1168,7 +1168,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804": {
-"checked_at": "2026-12-08T22:18:20Z",
+"checked_at": "2026-12-16T04:59:21Z",
 "evidence_url": "https://www.eventbrite.com/e/hope-for-the-holidays-the-comeback-club-tickets-2004976205804",
 "startDate": "2026-12-19T14:00:00-06:00",
 "endDate": "2026-12-19T16:00:00-06:00",
@@ -1180,7 +1180,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972": {
-"checked_at": "2026-12-08T22:18:20Z",
+"checked_at": "2026-12-16T04:59:20Z",
 "evidence_url": "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972",
 "startDate": "2027-01-17T17:00:00-06:00",
 "endDate": "2027-01-17T21:00:00-06:00",
@@ -1609,12 +1609,10 @@
 "none": true
 },
 "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768286508": {
-"checked_at": "2026-12-08T22:18:18Z",
+"checked_at": "2026-12-16T04:59:17Z",
 "evidence_url": "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768286508",
 "startDate": "2026-12-14T17:00:00-08:00",
 "endDate": "2026-12-14T18:30:00-08:00",
-"price_lo": 0.0,
-"price_hi": 0.0,
 "quote": "Free, science-based SMART Recovery meetings.",
 "where": "event description",
 "match": "SMART Recovery",
@@ -1660,7 +1658,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518": {
-"checked_at": "2026-12-08T22:18:20Z",
+"checked_at": "2026-12-16T04:59:18Z",
 "evidence_url": "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518",
 "startDate": "2027-01-30T10:00:00-06:00",
 "endDate": "2027-01-30T12:00:00-06:00",
@@ -1696,10 +1694,10 @@
 "org": false
 },
 "https://www.eventbrite.com/e/pilates-pastries-presents-tickets-2005505578171": {
-"checked_at": "2026-12-08T22:18:19Z",
+"checked_at": "2026-12-16T04:59:18Z",
 "evidence_url": "https://www.eventbrite.com/e/pilates-pastries-presents-tickets-2005505578171",
-"startDate": "2026-12-12T09:30:00-06:00",
-"endDate": "2026-12-12T11:30:00-06:00",
+"startDate": "2026-12-19T09:30:00-06:00",
+"endDate": "2026-12-19T11:30:00-06:00",
 "price_lo": 0.0,
 "price_hi": 0.0,
 "none": true
@@ -2055,5 +2053,17 @@
 "price_lo": 30.0,
 "price_hi": 30.0,
 "none": true
+},
+"https://www.eventbrite.com/e/family-funday-tickets-2006468335805": {
+"checked_at": "2026-12-16T04:59:19Z",
+"evidence_url": "https://www.eventbrite.com/e/family-funday-tickets-2006468335805",
+"startDate": "2026-12-26T12:00:00-06:00",
+"endDate": "2026-12-26T14:00:00-06:00",
+"price_lo": 25.09,
+"price_hi": 25.09,
+"quote": "Alcohol-free.",
+"where": "event description",
+"match": "Alcohol-free",
+"org": false
 }
 }

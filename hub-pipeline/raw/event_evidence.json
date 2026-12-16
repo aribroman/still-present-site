@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-15T08:27:09Z"
+"checked_at": "2026-12-16T04:59:28Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1142,5 +1142,13 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475347265",
 "checked_at": "2026-12-14T02:25:29Z"
+},
+"https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265": {
+"quote": "The Cross Florida Conference is a Christ-centered Recovery event that renews the broken using the 12-step Process.",
+"where": "event description",
+"evidence_url": "https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265",
+"match": "12-step",
+"org": false,
+"checked_at": "2026-12-16T04:59:28Z"
 }
 }
