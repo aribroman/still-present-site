@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-16T20:13:45Z"
+"checked_at": "2026-12-17T17:10:24Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -858,7 +858,7 @@
 "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304",
-"checked_at": "2026-12-10T01:23:56Z"
+"checked_at": "2026-12-17T17:10:25Z"
 },
 "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721087712": {
 "none": true,
@@ -883,7 +883,7 @@
 "https://www.hollywoodfl.org/calendar.aspx?EID=12066": {
 "none": true,
 "evidence_url": "https://www.hollywoodfl.org/calendar.aspx?EID=12066",
-"checked_at": "2026-12-10T01:23:57Z"
+"checked_at": "2026-12-17T17:10:25Z"
 },
 "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8193": {
 "none": true,
@@ -893,7 +893,7 @@
 "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194": {
 "none": true,
 "evidence_url": "https://www.hallandalebeachfl.gov/calendar.aspx?EID=8194",
-"checked_at": "2026-12-10T01:23:57Z"
+"checked_at": "2026-12-17T17:10:25Z"
 },
 "https://www.hollywoodfl.org/calendar.aspx?EID=15737": {
 "none": true,
@@ -1011,12 +1011,12 @@
 "https://www.eventbrite.com/e/jetset-on-the-mat-holiday-edition-pilates-by-the-christmas-tree-tickets-2006081240994": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/jetset-on-the-mat-holiday-edition-pilates-by-the-christmas-tree-tickets-2006081240994",
-"checked_at": "2026-12-10T01:23:56Z"
+"checked_at": "2026-12-17T17:10:24Z"
 },
 "https://www.eventbrite.com/e/awaken-an-epic-poolside-sound-bath-under-the-stars-tickets-2005908924591": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/awaken-an-epic-poolside-sound-bath-under-the-stars-tickets-2005908924591",
-"checked_at": "2026-12-10T01:23:56Z"
+"checked_at": "2026-12-17T17:10:25Z"
 },
 "https://www.eventbrite.com/e/silent-night-yoga-dharma-talk-tickets-2006345708022": {
 "none": true,
@@ -1056,7 +1056,7 @@
 "https://www.ppines.com/calendar.aspx?EID=8433": {
 "none": true,
 "evidence_url": "https://www.ppines.com/calendar.aspx?EID=8433",
-"checked_at": "2026-12-10T01:23:58Z"
+"checked_at": "2026-12-17T17:10:25Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16824": {
 "none": true,
