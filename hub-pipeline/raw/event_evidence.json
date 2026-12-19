@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-18T16:41:05Z"
+"checked_at": "2026-12-19T15:46:21Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -707,12 +707,12 @@
 "https://www.eventbrite.com/e/christmas-morning-beach-yoga-jolly-flow-on-fort-lauderdale-beach-tickets-1998501394469": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/christmas-morning-beach-yoga-jolly-flow-on-fort-lauderdale-beach-tickets-1998501394469",
-"checked_at": "2026-11-27T16:33:35Z"
+"checked_at": "2026-12-19T15:46:22Z"
 },
 "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/counter-current-run-club-december-tickets-2004841577126",
-"checked_at": "2026-12-12T04:03:09Z"
+"checked_at": "2026-12-19T15:46:22Z"
 },
 "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005417792602": {
 "none": true,
@@ -742,7 +742,7 @@
 "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/rooftop-yoga-flow-tickets-2005392385609",
-"checked_at": "2026-12-12T04:03:09Z"
+"checked_at": "2026-12-19T15:46:23Z"
 },
 "https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-840-miami-tickets-2004761567816": {
 "none": true,
@@ -938,7 +938,7 @@
 "https://www.eventbrite.com/e/tree-nursery-volunteer-day-general-public-122326-tickets-2002820645465": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/tree-nursery-volunteer-day-general-public-122326-tickets-2002820645465",
-"checked_at": "2026-12-06T19:09:50Z"
+"checked_at": "2026-12-19T15:46:23Z"
 },
 "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475346262": {
 "none": true,
@@ -963,7 +963,7 @@
 "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-122326-invite-share-tickets-2005081080487": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-122326-invite-share-tickets-2005081080487",
-"checked_at": "2026-12-08T00:26:47Z"
+"checked_at": "2026-12-19T15:46:22Z"
 },
 "https://www.eventbrite.com/e/pilates-padel-x-tickets-2005551473445": {
 "none": true,
@@ -1066,7 +1066,7 @@
 "https://www.northmiamifl.gov/calendar.aspx?EID=5951": {
 "none": true,
 "evidence_url": "https://www.northmiamifl.gov/calendar.aspx?EID=5951",
-"checked_at": "2026-12-12T04:03:10Z"
+"checked_at": "2026-12-19T15:46:24Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16771": {
 "none": true,
@@ -1155,5 +1155,80 @@
 "none": true,
 "evidence_url": "https://www.myboca.us/calendar.aspx?EID=16825",
 "checked_at": "2026-12-18T16:41:06Z"
+},
+"https://www.eventbrite.com/e/beach-yoga-season-5-weekly-donation-class-at-carlin-park-tickets-2002568442118": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/beach-yoga-season-5-weekly-donation-class-at-carlin-park-tickets-2002568442118",
+"checked_at": "2026-12-19T15:46:21Z"
+},
+"https://www.eventbrite.co.uk/e/joe-the-juice-burning-soles-5k-run-club-miami-december-tickets-2004696623566": {
+"none": true,
+"evidence_url": "https://www.eventbrite.co.uk/e/joe-the-juice-burning-soles-5k-run-club-miami-december-tickets-2004696623566",
+"checked_at": "2026-12-19T15:46:21Z"
+},
+"https://www.eventbrite.com/e/ceremonial-sound-bath-meditation-tickets-2004324885688": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/ceremonial-sound-bath-meditation-tickets-2004324885688",
+"checked_at": "2026-12-19T15:46:21Z"
+},
+"https://www.eventbrite.com/e/a-holiday-house-concert-jazz-piano-at-rienne-coral-gables-tickets-2006022635704": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/a-holiday-house-concert-jazz-piano-at-rienne-coral-gables-tickets-2006022635704",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/babe-bayside-new-years-day-pilates-spa-day-tickets-2007031790112": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/babe-bayside-new-years-day-pilates-spa-day-tickets-2007031790112",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668776328": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668776328",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860828276": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860828276",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1122027-tickets-2005309012237": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1122027-tickets-2005309012237",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925572875": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925572875",
+"checked_at": "2026-12-19T15:46:22Z"
+},
+"https://www.eventbrite.com/e/soul-in-motion-a-90-minute-yoga-journey-with-jonah-kest-tickets-2004099289925": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/soul-in-motion-a-90-minute-yoga-journey-with-jonah-kest-tickets-2004099289925",
+"checked_at": "2026-12-19T15:46:23Z"
+},
+"https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367604789": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367604789",
+"checked_at": "2026-12-19T15:46:23Z"
+},
+"https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475348268": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475348268",
+"checked_at": "2026-12-19T15:46:23Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16772": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16772",
+"checked_at": "2026-12-19T15:46:23Z"
+},
+"https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723689795": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723689795",
+"checked_at": "2026-12-19T15:46:26Z"
+},
+"https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507601766": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507601766",
+"checked_at": "2026-12-19T15:46:26Z"
 }
 }

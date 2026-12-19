@@ -578,7 +578,7 @@
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-18T16:40:58Z"
+"checked_at": "2026-12-19T15:46:17Z"
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
 "checked_at": "2026-12-18T16:40:58Z",
@@ -592,7 +592,7 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-18T16:40:58Z"
+"checked_at": "2026-12-19T15:46:17Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
 "checked_at": "2026-12-18T16:40:59Z",
@@ -647,7 +647,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/new-years-eve-dance-presented-by-the-soho-group-nycypaa-tickets-2005111773290": {
-"checked_at": "2026-12-12T04:03:04Z",
+"checked_at": "2026-12-19T15:46:17Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-dance-presented-by-the-soho-group-nycypaa-tickets-2005111773290",
 "startDate": "2026-12-31T20:30:00-05:00",
 "endDate": "2027-01-01T01:00:00-05:00",
@@ -659,7 +659,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindinspired-speed-dating-sober-singles-night-in-flatiron-tickets-2004833277301": {
-"checked_at": "2026-12-12T04:03:05Z",
+"checked_at": "2026-12-19T15:46:16Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindinspired-speed-dating-sober-singles-night-in-flatiron-tickets-2004833277301",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -680,7 +680,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/love-is-blind-singles-mixer-the-maze-sober-nyc-dating-event-tickets-2004833274292": {
-"checked_at": "2026-12-12T04:03:04Z",
+"checked_at": "2026-12-19T15:46:16Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blind-singles-mixer-the-maze-sober-nyc-dating-event-tickets-2004833274292",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -692,7 +692,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/blind-date-mixer-love-is-blindstyle-singles-night-the-maze-nyc-tickets-2004833276298": {
-"checked_at": "2026-12-12T04:03:05Z",
+"checked_at": "2026-12-19T15:46:17Z",
 "evidence_url": "https://www.eventbrite.com/e/blind-date-mixer-love-is-blindstyle-singles-night-the-maze-nyc-tickets-2004833276298",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -704,7 +704,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindstyle-speed-dating-the-maze-alcohol-free-nyc-singles-tickets-2004833278304": {
-"checked_at": "2026-12-12T04:03:05Z",
+"checked_at": "2026-12-19T15:46:17Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindstyle-speed-dating-the-maze-alcohol-free-nyc-singles-tickets-2004833278304",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
@@ -716,7 +716,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/love-is-blindinspired-singles-mixer-the-maze-nyc-alcohol-free-tickets-2004833272286": {
-"checked_at": "2026-12-12T04:03:05Z",
+"checked_at": "2026-12-19T15:46:17Z",
 "evidence_url": "https://www.eventbrite.com/e/love-is-blindinspired-singles-mixer-the-maze-nyc-alcohol-free-tickets-2004833272286",
 "startDate": "2027-01-21T19:00:00-05:00",
 "endDate": "2027-01-21T21:00:00-05:00",
