@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-19T15:46:21Z"
+"checked_at": "2026-12-20T16:02:16Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1230,5 +1230,15 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507601766",
 "checked_at": "2026-12-19T15:46:26Z"
+},
+"https://www.eventbrite.com/e/5-sunday-yoga-at-the-vizcaya-village-farmers-market-tickets-738838213987?aff=web&occurrence=2026-12-27": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/5-vizcaya-village-wellness-class-yoga-breathwork-sound-healing-tickets-738838213987?occurrence=2026-12-27&aff=web",
+"checked_at": "2026-12-20T16:02:17Z"
+},
+"https://www.eventbrite.com/e/pups-yoga-on-the-rooftop-with-village-yoga-x-furry-friends-tickets-2004613328428": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/pups-yoga-on-the-rooftop-with-village-yoga-x-furry-friends-tickets-2004613328428",
+"checked_at": "2026-12-20T16:02:17Z"
 }
 }

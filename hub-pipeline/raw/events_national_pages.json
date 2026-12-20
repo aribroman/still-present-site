@@ -789,7 +789,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2004918037822": {
-"checked_at": "2026-11-30T11:59:12Z",
+"checked_at": "2026-12-20T16:01:51Z",
 "evidence_url": "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2004918037822",
 "startDate": "2027-01-31T15:00:00-05:00",
 "endDate": "2027-01-31T20:30:00-05:00",
@@ -1577,7 +1577,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/pilates-and-prayer-tickets-2005484572342": {
-"checked_at": "2026-12-08T00:26:27Z",
+"checked_at": "2026-12-20T16:01:56Z",
 "evidence_url": "https://www.eventbrite.com/e/pilates-and-prayer-tickets-2005484572342",
 "startDate": "2026-12-30T18:30:00-06:00",
 "endDate": "2026-12-30T20:00:00-06:00",
@@ -2041,5 +2041,197 @@
 "where": "event description",
 "match": "Alcohol-free",
 "org": false
+},
+"https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2005030485155": {
+"checked_at": "2026-12-20T16:01:52Z",
+"evidence_url": "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2005030485155",
+"startDate": "2027-01-31T15:00:00-05:00",
+"endDate": "2027-01-31T20:30:00-05:00",
+"price_lo": 73.96,
+"price_hi": 143.26,
+"none": true
+},
+"https://www.eventbrite.com/e/beyond-yoga-x-ali-brunson-amb-progressions-tickets-2004907651757": {
+"checked_at": "2026-12-20T16:01:51Z",
+"evidence_url": "https://www.eventbrite.com/e/beyond-yoga-x-ali-brunson-amb-progressions-tickets-2004907651757",
+"startDate": "2026-12-20T10:30:00-05:00",
+"endDate": "2026-12-20T11:30:00-05:00",
+"price_lo": 35.0,
+"price_hi": 35.0,
+"none": true
+},
+"https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226196020": {
+"checked_at": "2026-12-20T16:01:52Z",
+"evidence_url": "https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226196020",
+"startDate": "2026-12-23T11:00:00-05:00",
+"endDate": "2026-12-23T12:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Learn how yoga can aid in recovery from substance use and eating disorders.",
+"where": "event description",
+"match": "in recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626407602": {
+"checked_at": "2026-12-20T16:01:52Z",
+"evidence_url": "https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626407602",
+"startDate": "2027-01-22T21:00:00-08:00",
+"endDate": "2027-01-22T22:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 40.0,
+"quote": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians.",
+"where": "event description",
+"match": "sober",
+"org": false
+},
+"https://www.eventbrite.com/e/letting-go-of-2026-the-breathwork-sound-bath-tickets-2006343461302": {
+"checked_at": "2026-12-20T16:01:53Z",
+"evidence_url": "https://www.eventbrite.com/e/letting-go-of-2026-the-breathwork-sound-bath-tickets-2006343461302",
+"startDate": "2026-12-20T18:00:00-08:00",
+"endDate": "2026-12-20T19:45:00-08:00",
+"price_lo": 39.19,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/sound-bath-love-letters-tickets-2005173170932": {
+"checked_at": "2026-12-20T16:01:53Z",
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-love-letters-tickets-2005173170932",
+"startDate": "2026-12-20T13:00:00-08:00",
+"endDate": "2026-12-20T15:00:00-08:00",
+"price_lo": 35.0,
+"price_hi": 65.0,
+"none": true
+},
+"https://www.eventbrite.com/e/full-moon-sound-bath-opening-with-an-emotion-code-clearing-and-reiki-tickets-2007053078787": {
+"checked_at": "2026-12-20T16:01:53Z",
+"evidence_url": "https://www.eventbrite.com/e/full-moon-sound-bath-opening-with-an-emotion-code-clearing-and-reiki-tickets-2007053078787",
+"startDate": "2026-12-23T19:30:00-08:00",
+"endDate": "2026-12-23T20:45:00-08:00",
+"price_lo": 77.0,
+"price_hi": 77.0,
+"none": true
+},
+"https://www.eventbrite.com/e/winter-solstice-2026-kundalini-yoga-meditation-harmanjot-jot-gianpreet-tickets-2006436020148": {
+"checked_at": "2026-12-20T16:01:55Z",
+"evidence_url": "https://www.eventbrite.com/e/winter-solstice-2026-kundalini-yoga-meditation-harmanjot-jot-gianpreet-tickets-2006436020148",
+"startDate": "2026-12-21T11:00:00-08:00",
+"endDate": "2026-12-21T13:30:00-08:00",
+"price_lo": 45.0,
+"price_hi": 45.0,
+"none": true
+},
+"https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623345771": {
+"checked_at": "2026-12-20T16:01:54Z",
+"evidence_url": "https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623345771",
+"startDate": "2026-12-26T08:00:00-08:00",
+"endDate": "2026-12-26T09:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Food Addicts in Recovery Anonymous (FA)",
+"where": "organizer",
+"match": "Food Addicts in Recovery Anonymous",
+"org": true
+},
+"https://www.eventbrite.com/e/smart-recovery-friends-family-support-group-tickets-2006736534996": {
+"checked_at": "2026-12-20T16:01:54Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-friends-family-support-group-tickets-2006736534996",
+"startDate": "2027-01-08T19:00:00-08:00",
+"endDate": "2027-01-08T20:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery Family & Friends meetings are a dedicated space for those with loved ones who are struggling with addiction.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-addiction-recovery-support-group-tickets-2006736780731": {
+"checked_at": "2026-12-20T16:01:54Z",
+"evidence_url": "https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-addiction-recovery-support-group-tickets-2006736780731",
+"startDate": "2027-01-08T19:00:00-08:00",
+"endDate": "2027-01-08T20:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery is the leading evidence-based addiction recovery program.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536160945": {
+"checked_at": "2026-12-20T16:01:56Z",
+"evidence_url": "https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536160945",
+"startDate": "2026-12-25T12:00:00-08:00",
+"endDate": "2026-12-25T13:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "12-Step the Native American Way.",
+"where": "event description",
+"match": "12-Step",
+"org": false
+},
+"https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539483884": {
+"checked_at": "2026-12-20T16:01:55Z",
+"evidence_url": "https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539483884",
+"startDate": "2026-12-25T18:00:00-08:00",
+"endDate": "2026-12-25T19:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "All Recovery Meetings offer a universal, inclusive support space for individuals navigating various paths to addiction recovery.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768287511": {
+"checked_at": "2026-12-20T16:01:55Z",
+"evidence_url": "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768287511",
+"startDate": "2026-12-21T17:00:00-08:00",
+"endDate": "2026-12-21T18:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Free, science-based SMART Recovery meetings.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/spaced-out-nye-vol-iicosmic-jungle-feat-dj-lazerbrain-18-zero-proof-tickets-2006120641843": {
+"checked_at": "2026-12-20T16:01:55Z",
+"evidence_url": "https://www.eventbrite.com/e/spaced-out-nye-vol-iicosmic-jungle-feat-dj-lazerbrain-18-zero-proof-tickets-2006120641843",
+"startDate": "2026-12-31T21:00:00-08:00",
+"endDate": "2027-01-01T01:00:00-08:00",
+"price_lo": 20.27,
+"price_hi": 130.18,
+"none": true
+},
+"https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363305306": {
+"checked_at": "2026-12-20T16:01:55Z",
+"evidence_url": "https://www.eventbrite.com/e/recovery-in-the-hood-tickets-1993363305306",
+"startDate": "2026-12-23T16:30:00-06:00",
+"endDate": "2026-12-23T18:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "'s community meeting at New Beginnings Church offers a safe space for addiction recovery support.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039305537": {
+"checked_at": "2026-12-20T16:01:56Z",
+"evidence_url": "https://www.eventbrite.com/e/smart-recovery-self-management-and-recovery-training-tickets-2005039305537",
+"startDate": "2026-12-21T12:00:00-06:00",
+"endDate": "2026-12-21T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "SMART Recovery is a free, in-person, science-based support program for people who want to change their drinking, drug use or other behaviors",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/free-hatha-yoga-class-strength-mobility-tickets-2003184272082": {
+"checked_at": "2026-12-20T16:01:56Z",
+"evidence_url": "https://www.eventbrite.com/e/free-hatha-yoga-class-strength-mobility-tickets-2003184272082",
+"startDate": "2026-12-23T19:15:00-06:00",
+"endDate": "2026-12-23T20:15:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
 }
 }
