@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-20T16:02:16Z"
+"checked_at": "2026-12-21T20:09:32Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1121,7 +1121,7 @@
 "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2005967549941": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2005967549941",
-"checked_at": "2026-12-14T02:25:29Z"
+"checked_at": "2026-12-21T20:09:33Z"
 },
 "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668775325": {
 "none": true,
@@ -1136,7 +1136,7 @@
 "https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612",
-"checked_at": "2026-12-14T02:25:29Z"
+"checked_at": "2026-12-21T20:09:32Z"
 },
 "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475347265": {
 "none": true,

@@ -1242,7 +1242,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/soberisoverrated-holiday-appreciation-tickets-2005803159244": {
-"checked_at": "2026-12-14T02:25:04Z",
+"checked_at": "2026-12-21T20:09:21Z",
 "evidence_url": "https://www.eventbrite.com/e/soberisoverrated-holiday-appreciation-tickets-2005803159244",
 "startDate": "2026-12-26T22:00:00-05:00",
 "endDate": "2026-12-27T04:00:00-05:00",
@@ -1254,7 +1254,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/late-20s30s-alcohol-free-happy-hour-maze-x-shaka-club-flatiron-tickets-2005211867675": {
-"checked_at": "2026-12-14T02:25:04Z",
+"checked_at": "2026-12-21T20:09:21Z",
 "evidence_url": "https://www.eventbrite.com/e/late-20s30s-alcohol-free-happy-hour-maze-x-shaka-club-flatiron-tickets-2005211867675",
 "startDate": "2027-01-07T19:30:00-05:00",
 "endDate": "2027-01-07T21:30:00-05:00",
@@ -1332,7 +1332,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/boom-nye-sober-soiree-black-gold-masquerade-hosted-by-glen-alen-tickets-2005721858070": {
-"checked_at": "2026-12-14T02:25:05Z",
+"checked_at": "2026-12-21T20:09:21Z",
 "evidence_url": "https://www.eventbrite.com/e/boom-nye-sober-soiree-black-gold-masquerade-hosted-by-glen-alen-tickets-2005721858070",
 "startDate": "2026-12-31T21:30:00-08:00",
 "endDate": "2027-01-01T00:30:00-08:00",
@@ -1368,7 +1368,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/yoga-for-recovery-oc-tickets-2004461688870": {
-"checked_at": "2026-12-14T02:25:07Z",
+"checked_at": "2026-12-21T20:09:22Z",
 "evidence_url": "https://www.eventbrite.com/e/yoga-for-recovery-oc-tickets-2004461688870",
 "startDate": "2027-01-07T18:30:00-08:00",
 "endDate": "2027-01-07T20:00:00-08:00",
@@ -1810,7 +1810,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-international-christmas-toy-giveaway-tickets-2006595000663": {
-"checked_at": "2026-12-14T02:25:05Z",
+"checked_at": "2026-12-21T20:09:22Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-international-christmas-toy-giveaway-tickets-2006595000663",
 "quote": "Eventbrite - carla garza presents SOBER INTERNATIONAL CHRISTMAS TOY GIVEAWAY - Sunday, December 20, 2026 at toy giveaway, WHITTER, CA.",
 "where": "page description",
@@ -1866,7 +1866,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/winter-solstice-multiple-healer-sound-bath-meditation-the-shatto-chapel-tickets-2005983419407": {
-"checked_at": "2026-12-14T02:25:07Z",
+"checked_at": "2026-12-21T20:09:23Z",
 "evidence_url": "https://www.eventbrite.com/e/winter-solstice-multiple-healer-sound-bath-meditation-the-shatto-chapel-tickets-2005983419407",
 "startDate": "2026-12-21T18:30:00-08:00",
 "endDate": "2026-12-21T19:30:00-08:00",
@@ -2233,5 +2233,138 @@
 "price_lo": 0.0,
 "price_hi": 0.0,
 "none": true
+},
+"https://www.eventbrite.com/e/soulful-saturday-yoga-tickets-2004800864353": {
+"checked_at": "2026-12-21T20:09:22Z",
+"evidence_url": "https://www.eventbrite.com/e/soulful-saturday-yoga-tickets-2004800864353",
+"startDate": "2027-01-02T10:00:00-06:00",
+"endDate": "2027-01-02T11:00:00-06:00",
+"price_lo": 17.85,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/zelia-flow-pilates-matcha-tickets-2006465635729": {
+"checked_at": "2026-12-21T20:09:23Z",
+"evidence_url": "https://www.eventbrite.com/e/zelia-flow-pilates-matcha-tickets-2006465635729",
+"startDate": "2027-01-09T10:00:00-06:00",
+"endDate": "2027-01-09T12:00:00-06:00",
+"price_lo": 87.21,
+"price_hi": 87.21,
+"none": true
+},
+"https://www.eventbrite.com/e/root-rise-kemetic-yoga-with-ali-1st-thursdays-sept-may-tickets-1996762243622": {
+"checked_at": "2026-12-21T20:09:23Z",
+"evidence_url": "https://www.eventbrite.com/e/root-rise-kemetic-yoga-with-ali-1st-thursdays-sept-may-tickets-1996762243622",
+"startDate": "2027-01-07T18:30:00-06:00",
+"endDate": "2027-01-07T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/smile-saturdays-yoga-tickets-2005203655111": {
+"checked_at": "2026-12-21T20:09:23Z",
+"evidence_url": "https://www.eventbrite.com/e/smile-saturdays-yoga-tickets-2005203655111",
+"startDate": "2027-01-09T10:00:00-06:00",
+"endDate": "2027-01-09T11:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/a-winter-solstice-sound-bath-for-reflection-renewal-new-beginnings-tickets-1991598562914": {
+"checked_at": "2026-12-21T20:09:24Z",
+"evidence_url": "https://www.eventbrite.com/e/a-winter-solstice-sound-bath-for-reflection-renewal-new-beginnings-tickets-1991598562914",
+"startDate": "2026-12-20T17:00:00-06:00",
+"endDate": "2026-12-20T18:30:00-06:00",
+"none": true
+},
+"https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002278635298": {
+"checked_at": "2026-12-21T20:09:24Z",
+"evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-open-to-all-tickets-2002278635298",
+"startDate": "2026-12-23T18:30:00-06:00",
+"endDate": "2026-12-23T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Healing Through the Savior: Addiction Recovery Program (Open to All)",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/free-sound-bath-sound-stillness-with-tasha-renee-at-halperin-park-tickets-2004831011524": {
+"checked_at": "2026-12-21T20:09:24Z",
+"evidence_url": "https://www.eventbrite.com/e/free-sound-bath-sound-stillness-with-tasha-renee-at-halperin-park-tickets-2004831011524",
+"startDate": "2026-12-30T18:30:00-06:00",
+"endDate": "2026-12-30T19:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/cocktail-class-at-hifi-at-the-finn-sober-sips-tickets-2006968172831": {
+"checked_at": "2026-12-21T20:09:24Z",
+"evidence_url": "https://www.eventbrite.com/e/cocktail-class-at-hifi-at-the-finn-sober-sips-tickets-2006968172831",
+"startDate": "2027-01-13T18:00:00-06:00",
+"endDate": "2027-01-13T20:00:00-06:00",
+"price_lo": 33.85,
+"price_hi": 33.85,
+"quote": "Discover the art of elevated, alcohol-free mixology in this hands-on class featuring Non-Alcoholic Spirits with local maker, Cut Above!",
+"where": "event description",
+"match": "alcohol-free",
+"org": false
+},
+"https://www.eventbrite.com/e/yin-yoga-tickets-1988601795502": {
+"checked_at": "2026-12-21T20:09:24Z",
+"evidence_url": "https://www.eventbrite.com/e/yin-yoga-tickets-1988601795502",
+"startDate": "2026-12-22T18:30:00-06:00",
+"endDate": "2026-12-22T19:30:00-06:00",
+"price_lo": 28.52,
+"price_hi": 39.19,
+"none": true
+},
+"https://www.eventbrite.com/e/kundalini-yoga-breathwork-stretching-meditation-tickets-2002313152540": {
+"checked_at": "2026-12-21T20:09:26Z",
+"evidence_url": "https://www.eventbrite.com/e/kundalini-yoga-breathwork-stretching-meditation-tickets-2002313152540",
+"startDate": "2026-12-23T19:00:00-06:00",
+"endDate": "2026-12-23T20:00:00-06:00",
+"price_lo": 17.85,
+"price_hi": 25.31,
+"none": true
+},
+"https://www.eventbrite.com/e/after-hour-asana-yoga-class-tickets-1982591414290": {
+"checked_at": "2026-12-21T20:09:25Z",
+"evidence_url": "https://www.eventbrite.com/e/after-hour-asana-yoga-class-tickets-1982591414290",
+"startDate": "2026-12-24T18:30:00-06:00",
+"endDate": "2026-12-24T20:30:00-06:00",
+"price_lo": 17.85,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/guided-meditation-class-tickets-2004090251892": {
+"checked_at": "2026-12-21T20:09:25Z",
+"evidence_url": "https://www.eventbrite.com/e/guided-meditation-class-tickets-2004090251892",
+"startDate": "2027-01-01T11:11:00-08:00",
+"endDate": "2027-01-01T12:00:00-08:00",
+"price_lo": 17.85,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/rise-into-2027-rooftop-sound-meditation-2027-goals-intention-workshop-tickets-2004602318497": {
+"checked_at": "2026-12-21T20:09:26Z",
+"evidence_url": "https://www.eventbrite.com/e/rise-into-2027-rooftop-sound-meditation-2027-goals-intention-workshop-tickets-2004602318497",
+"startDate": "2026-12-30T19:00:00-06:00",
+"endDate": "2026-12-30T20:30:00-06:00",
+"price_lo": 0.0,
+"price_hi": 49.87,
+"none": true
+},
+"https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682097117": {
+"checked_at": "2026-12-21T20:09:26Z",
+"evidence_url": "https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682097117",
+"startDate": "2026-12-24T19:00:00-05:00",
+"endDate": "2026-12-24T21:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Eventbrite - Mary Kay Isaacs presents Celebrate Recovery - Thursday, December 24, 2026 at Oakdale Church, Community Hall, Olney, MD.",
+"where": "page description",
+"match": "Celebrate Recovery",
+"org": false
 }
 }
