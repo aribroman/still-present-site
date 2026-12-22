@@ -578,7 +578,7 @@
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-19T15:46:17Z"
+"checked_at": "2026-12-22T17:54:47Z"
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
 "checked_at": "2026-12-18T16:40:58Z",
@@ -592,7 +592,7 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-19T15:46:17Z"
+"checked_at": "2026-12-22T17:54:47Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
 "checked_at": "2026-12-18T16:40:59Z",
@@ -810,7 +810,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880": {
-"checked_at": "2026-12-15T08:27:01Z",
+"checked_at": "2026-12-22T17:54:46Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880",
 "startDate": "2026-12-31T20:00:00-08:00",
 "endDate": "2027-01-01T01:00:00-08:00",
@@ -846,7 +846,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882": {
-"checked_at": "2026-12-15T08:27:01Z",
+"checked_at": "2026-12-22T17:54:46Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882",
 "startDate": "2027-01-01T21:00:00-08:00",
 "endDate": "2027-01-01T22:30:00-08:00",
@@ -870,7 +870,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943": {
-"checked_at": "2026-12-15T08:27:00Z",
+"checked_at": "2026-12-22T17:54:46Z",
 "evidence_url": "https://www.eventbrite.com/e/unwrap-yourself-a-christmas-night-ecstatic-dance-culver-city-tickets-2005314931943",
 "startDate": "2026-12-25T19:30:00-08:00",
 "endDate": "2026-12-25T23:30:00-08:00",
@@ -1466,7 +1466,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822": {
-"checked_at": "2026-12-15T08:27:00Z",
+"checked_at": "2026-12-22T17:54:46Z",
 "evidence_url": "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822",
 "startDate": "2027-01-18T19:00:00-08:00",
 "endDate": "2027-01-18T21:00:00-08:00",
@@ -1487,7 +1487,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142": {
-"checked_at": "2026-12-15T08:27:01Z",
+"checked_at": "2026-12-22T17:54:47Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142",
 "startDate": "2027-01-03T19:00:00-08:00",
 "endDate": "2027-01-03T20:00:00-08:00",
@@ -1508,7 +1508,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970": {
-"checked_at": "2026-12-15T08:27:01Z",
+"checked_at": "2026-12-22T17:54:46Z",
 "evidence_url": "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970",
 "startDate": "2027-01-06T18:30:00-06:00",
 "endDate": "2027-01-06T21:00:00-06:00",
@@ -1956,7 +1956,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588": {
-"checked_at": "2026-12-15T08:27:02Z",
+"checked_at": "2026-12-22T17:54:47Z",
 "evidence_url": "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588",
 "startDate": "2027-01-09T13:00:00-06:00",
 "endDate": "2027-01-09T17:00:00-06:00",
@@ -2022,12 +2022,10 @@
 "none": true
 },
 "https://www.eventbrite.com/e/winter-solstice-sound-bath-tickets-2005728881076": {
-"checked_at": "2026-12-15T08:27:03Z",
+"checked_at": "2026-12-22T17:54:47Z",
 "evidence_url": "https://www.eventbrite.com/e/winter-solstice-sound-bath-tickets-2005728881076",
 "startDate": "2026-12-20T10:00:00-06:00",
 "endDate": "2026-12-20T11:00:00-06:00",
-"price_lo": 30.0,
-"price_hi": 30.0,
 "none": true
 },
 "https://www.eventbrite.com/e/family-funday-tickets-2006468335805": {
@@ -2366,5 +2364,39 @@
 "where": "page description",
 "match": "Celebrate Recovery",
 "org": false
+},
+"https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685650098": {
+"checked_at": "2026-12-22T17:54:47Z",
+"evidence_url": "https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685650098",
+"startDate": "2026-12-26T09:30:00-05:00",
+"endDate": "2026-12-26T10:30:00-05:00",
+"price_lo": 33.85,
+"price_hi": 33.85,
+"none": true
+},
+"https://www.eventbrite.com/e/prayer-pilates-tickets-2005907614673": {
+"checked_at": "2026-12-22T17:54:47Z",
+"evidence_url": "https://www.eventbrite.com/e/prayer-pilates-tickets-2005907614673",
+"startDate": "2027-01-01T18:00:00-05:00",
+"endDate": "2027-01-01T21:00:00-05:00",
+"price_lo": 49.87,
+"price_hi": 71.21,
+"none": true
+},
+"https://www.eventbrite.com/e/world-meditation-day-sound-healing-deep-guided-meditation-tickets-2006402008418": {
+"checked_at": "2026-12-22T17:54:47Z",
+"evidence_url": "https://www.eventbrite.com/e/world-meditation-day-sound-healing-deep-guided-meditation-tickets-2006402008418",
+"startDate": "2026-12-21T18:00:00-05:00",
+"endDate": "2026-12-21T19:00:00-05:00",
+"none": true
+},
+"https://www.eventbrite.com/e/to-kill-a-mocktail-chapter-one-tickets-2006446838506": {
+"checked_at": "2026-12-22T17:54:47Z",
+"evidence_url": "https://www.eventbrite.com/e/to-kill-a-mocktail-chapter-one-tickets-2006446838506",
+"startDate": "2027-01-12T17:30:00-05:00",
+"endDate": "2027-01-12T19:30:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
 }
 }
