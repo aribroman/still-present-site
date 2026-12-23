@@ -578,7 +578,7 @@
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-22T17:54:47Z"
+"checked_at": "2026-12-23T17:48:25Z"
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
 "checked_at": "2026-12-18T16:40:58Z",
@@ -592,7 +592,7 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-22T17:54:47Z"
+"checked_at": "2026-12-23T17:48:26Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
 "checked_at": "2026-12-18T16:40:59Z",
@@ -991,12 +991,12 @@
 "org": false
 },
 "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561": {
-"checked_at": "2026-12-16T04:59:17Z",
+"checked_at": "2026-12-23T17:48:24Z",
 "evidence_url": "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561",
 "startDate": "2027-01-19T17:30:00-06:00",
 "endDate": "2027-01-19T19:30:00-06:00",
 "price_lo": 15.18,
-"price_hi": 28.52,
+"price_hi": 30.65,
 "quote": "This January, Get Lit is going sober!",
 "where": "event description",
 "match": "sober",
@@ -1012,12 +1012,10 @@
 "none": true
 },
 "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125": {
-"checked_at": "2026-12-16T04:59:17Z",
+"checked_at": "2026-12-23T17:48:25Z",
 "evidence_url": "https://www.eventbrite.com/e/18-sober-opossum-paint-sip-tickets-2004850938125",
 "startDate": "2026-12-20T17:00:00-06:00",
 "endDate": "2026-12-20T19:00:00-06:00",
-"price_lo": 31.51,
-"price_hi": 96.37,
 "quote": "Sober but Still Feral: Get ready to unleash your inner artist at the 18+ Sober Opossum Paint & Sip!",
 "where": "event description",
 "match": "Sober",
@@ -1121,7 +1119,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031": {
-"checked_at": "2026-12-16T04:59:17Z",
+"checked_at": "2026-12-23T17:48:25Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031",
 "startDate": "2027-01-08T18:00:00-06:00",
 "endDate": "2027-01-08T20:00:00-06:00",
@@ -1172,7 +1170,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972": {
-"checked_at": "2026-12-16T04:59:20Z",
+"checked_at": "2026-12-23T17:48:25Z",
 "evidence_url": "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972",
 "startDate": "2027-01-17T17:00:00-06:00",
 "endDate": "2027-01-17T21:00:00-06:00",
@@ -1644,7 +1642,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518": {
-"checked_at": "2026-12-16T04:59:18Z",
+"checked_at": "2026-12-23T17:48:25Z",
 "evidence_url": "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518",
 "startDate": "2027-01-30T10:00:00-06:00",
 "endDate": "2027-01-30T12:00:00-06:00",
@@ -2029,7 +2027,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/family-funday-tickets-2006468335805": {
-"checked_at": "2026-12-16T04:59:19Z",
+"checked_at": "2026-12-23T17:48:25Z",
 "evidence_url": "https://www.eventbrite.com/e/family-funday-tickets-2006468335805",
 "startDate": "2026-12-26T12:00:00-06:00",
 "endDate": "2026-12-26T14:00:00-06:00",

@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-22T17:54:54Z"
+"checked_at": "2026-12-23T17:48:32Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1149,7 +1149,7 @@
 "evidence_url": "https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265",
 "match": "12-step",
 "org": false,
-"checked_at": "2026-12-16T04:59:28Z"
+"checked_at": "2026-12-23T17:48:31Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16825": {
 "none": true,
