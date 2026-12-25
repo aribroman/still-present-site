@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-24T17:37:34Z"
+"checked_at": "2026-12-25T17:34:18Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -853,7 +853,7 @@
 "https://www.frostscience.org/event/muve-volunteer-workday-january-2027/": {
 "none": true,
 "evidence_url": "https://www.frostscience.org/event/muve-volunteer-workday-january-2027/",
-"checked_at": "2026-12-18T16:41:05Z"
+"checked_at": "2026-12-25T17:34:18Z"
 },
 "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304": {
 "none": true,
@@ -1240,5 +1240,10 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pups-yoga-on-the-rooftop-with-village-yoga-x-furry-friends-tickets-2004613328428",
 "checked_at": "2026-12-20T16:02:17Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16826": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16826",
+"checked_at": "2026-12-25T17:34:18Z"
 }
 }

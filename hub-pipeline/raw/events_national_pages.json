@@ -480,7 +480,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-1998132746834": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:11Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-high-sober-comedy-tickets-1998132746834",
 "startDate": "2026-11-15T21:00:00-05:00",
 "endDate": "2026-11-15T23:00:00-05:00",
@@ -490,7 +490,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/signature-tea-blending-experience-lawrenceville-tickets-2003915787063": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:11Z",
 "evidence_url": "https://www.eventbrite.com/e/signature-tea-blending-experience-lawrenceville-tickets-2003915787063",
 "startDate": "2026-11-12T18:00:00-05:00",
 "endDate": "2026-11-12T19:00:00-05:00",
@@ -500,7 +500,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-fa-meeting-saturday-stockbridge-1030am-tickets-1996414643942": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:11Z",
 "evidence_url": "https://www.eventbrite.com/e/food-addicts-in-recovery-fa-meeting-saturday-stockbridge-1030am-tickets-1996414643942",
 "startDate": "2026-11-07T10:30:00-05:00",
 "endDate": "2026-11-07T12:00:00-05:00",
@@ -510,7 +510,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/run-for-recovery-5k-thanksgiving-morning-tickets-2003086753401": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:12Z",
 "evidence_url": "https://www.eventbrite.com/e/run-for-recovery-5k-thanksgiving-morning-tickets-2003086753401",
 "startDate": "2026-11-26T08:00:00-07:00",
 "endDate": "2026-11-26T10:00:00-07:00",
@@ -520,7 +520,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1980427479904": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:11Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-meeting-tickets-1980427479904",
 "startDate": "2026-12-16T19:00:00-07:00",
 "endDate": "2026-12-16T20:00:00-07:00",
@@ -530,7 +530,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-meetings-tickets-1996973279837": {
-"checked_at": "2026-12-18T16:40:56Z",
+"checked_at": "2026-12-25T17:34:12Z",
 "evidence_url": "https://www.eventbrite.com/e/healing-through-the-savior-addiction-recovery-program-meetings-tickets-1996973279837",
 "startDate": "2026-11-03T18:00:00-07:00",
 "endDate": "2026-11-03T19:00:00-07:00",
@@ -540,7 +540,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/addiction-recovery-tickets-1997249012561": {
-"checked_at": "2026-12-18T16:40:57Z",
+"checked_at": "2026-12-25T17:34:12Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-tickets-1997249012561",
 "startDate": "2026-11-05T18:00:00-07:00",
 "endDate": "2026-11-05T19:00:00-07:00",
@@ -550,14 +550,14 @@
 "org": false
 },
 "https://www.eventbrite.com/e/free-restorative-yoga-tickets-1549754229619": {
-"checked_at": "2026-12-18T16:41:00Z",
+"checked_at": "2026-12-25T17:34:13Z",
 "evidence_url": "https://www.eventbrite.com/e/free-restorative-yoga-tickets-1549754229619",
 "startDate": "2026-11-04T17:00:00-07:00",
 "endDate": "2026-11-04T18:00:00-07:00",
 "none": true
 },
 "https://www.eventbrite.com/e/centra-ecstatic-dance-worcester-tickets-2004043216207": {
-"checked_at": "2026-12-18T16:40:57Z",
+"checked_at": "2026-12-25T17:34:12Z",
 "evidence_url": "https://www.eventbrite.com/e/centra-ecstatic-dance-worcester-tickets-2004043216207",
 "startDate": "2026-11-07T12:30:00-05:00",
 "endDate": "2026-11-07T16:00:00-05:00",
@@ -567,7 +567,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/paint-party-with-clear-mind-newport-tickets-2004232015912": {
-"checked_at": "2026-12-18T16:40:58Z",
+"checked_at": "2026-12-25T17:34:13Z",
 "evidence_url": "https://www.eventbrite.com/e/paint-party-with-clear-mind-newport-tickets-2004232015912",
 "startDate": "2026-11-20T18:00:00-05:00",
 "endDate": "2026-11-20T20:00:00-05:00",
@@ -578,10 +578,10 @@
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-24T17:37:25Z"
+"checked_at": "2026-12-25T17:34:13Z"
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
-"checked_at": "2026-12-18T16:40:58Z",
+"checked_at": "2026-12-25T17:34:13Z",
 "evidence_url": "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394",
 "startDate": "2026-11-14",
 "endDate": "2026-11-14",
@@ -592,10 +592,10 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-24T17:37:25Z"
+"checked_at": "2026-12-25T17:34:13Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
-"checked_at": "2026-12-18T16:40:59Z",
+"checked_at": "2026-12-25T17:34:13Z",
 "evidence_url": "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030",
 "startDate": "2026-11-08T10:00:00-05:00",
 "endDate": "2026-11-08T11:30:00-05:00",
@@ -605,7 +605,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/2027-fru-family-picnic-tickets-2003626818751": {
-"checked_at": "2026-12-18T16:40:59Z",
+"checked_at": "2026-12-25T17:34:13Z",
 "evidence_url": "https://www.eventbrite.com/e/2027-fru-family-picnic-tickets-2003626818751",
 "startDate": "2026-11-07T18:30:00-05:00",
 "endDate": "2026-11-07T21:00:00-05:00",
@@ -615,7 +615,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265": {
-"checked_at": "2026-12-18T16:40:59Z",
+"checked_at": "2026-12-25T17:34:14Z",
 "evidence_url": "https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265",
 "startDate": "2027-01-30T08:00:00-05:00",
 "endDate": "2027-01-30T17:30:00-05:00",
@@ -627,7 +627,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983476042236": {
-"checked_at": "2026-12-18T16:41:00Z",
+"checked_at": "2026-12-25T17:34:14Z",
 "evidence_url": "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983476042236",
 "startDate": "2026-11-10T10:30:00-05:00",
 "endDate": "2026-11-10",
@@ -637,7 +637,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983470445496": {
-"checked_at": "2026-12-18T16:41:00Z",
+"checked_at": "2026-12-25T17:34:14Z",
 "evidence_url": "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymousfa-in-person-meeting-tickets-1983470445496",
 "startDate": "2026-11-07T09:30:00-05:00",
 "endDate": "2026-11-07",
