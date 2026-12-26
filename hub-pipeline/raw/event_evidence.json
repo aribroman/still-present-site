@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-25T17:34:18Z"
+"checked_at": "2026-12-26T16:49:00Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -868,7 +868,7 @@
 "https://www.eventbrite.com/e/portside-pilates-marinemax-pompano-yacht-center-tickets-2004496520051": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/portside-pilates-marinemax-pompano-yacht-center-tickets-2004496520051",
-"checked_at": "2026-12-02T13:03:18Z"
+"checked_at": "2026-12-26T16:49:02Z"
 },
 "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2005422297075": {
 "none": true,
@@ -1066,7 +1066,7 @@
 "https://www.northmiamifl.gov/calendar.aspx?EID=5951": {
 "none": true,
 "evidence_url": "https://www.northmiamifl.gov/calendar.aspx?EID=5951",
-"checked_at": "2026-12-19T15:46:24Z"
+"checked_at": "2026-12-26T16:49:08Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16771": {
 "none": true,
@@ -1194,7 +1194,7 @@
 "https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1122027-tickets-2005309012237": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pbc-food-bank-volunteer-project-1122027-tickets-2005309012237",
-"checked_at": "2026-12-19T15:46:22Z"
+"checked_at": "2026-12-26T16:49:02Z"
 },
 "https://www.eventbrite.com/e/free-community-yoga-class-kirtan-in-the-grove-tickets-1986925572875": {
 "none": true,
@@ -1204,7 +1204,7 @@
 "https://www.eventbrite.com/e/soul-in-motion-a-90-minute-yoga-journey-with-jonah-kest-tickets-2004099289925": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/soul-in-motion-a-90-minute-yoga-journey-with-jonah-kest-tickets-2004099289925",
-"checked_at": "2026-12-19T15:46:23Z"
+"checked_at": "2026-12-26T16:49:03Z"
 },
 "https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367604789": {
 "none": true,
@@ -1245,5 +1245,168 @@
 "none": true,
 "evidence_url": "https://www.myboca.us/calendar.aspx?EID=16826",
 "checked_at": "2026-12-25T17:34:18Z"
+},
+"https://www.eventbrite.com/e/a-special-new-years-eve-beach-yoga-flow-jam-peace-out-2026-tickets-2005614069672": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/a-special-new-years-eve-beach-yoga-flow-jam-peace-out-2026-tickets-2005614069672",
+"checked_at": "2026-12-26T16:49:00Z"
+},
+"https://www.eventbrite.com/e/actv-studio-irl-vuori-boca-raton-x-pilates-addiction-tickets-2007726709635": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/actv-studio-irl-vuori-boca-raton-x-pilates-addiction-tickets-2007726709635",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2006890248758": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/chair-yoga-with-mike-mitchell-tickets-2006890248758",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/anuttara-raja-yoga-the-art-of-surrender-tickets-2006797673864": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/anuttara-raja-yoga-the-art-of-surrender-tickets-2006797673864",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/cacao-ritual-twin-hearts-meditation-tickets-2005158228238": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/cacao-ritual-twin-hearts-meditation-tickets-2005158228238",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/counter-current-run-club-january-tickets-2007526006326": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/counter-current-run-club-january-tickets-2007526006326",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/free-miami-beach-history-and-architecture-sunrise-walking-tour-tickets-2005653984057": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-miami-beach-history-and-architecture-sunrise-walking-tour-tickets-2005653984057",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860829279": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-yoga-class-kirtan-at-miami-iskcon-temple-tickets-1988860829279",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/fh-volunteer-tobymac-hits-deep-tour-2027-sunrise-fl-tickets-2002648345110": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/fh-volunteer-tobymac-hits-deep-tour-2027-sunrise-fl-tickets-2002648345110",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/full-circle-end-of-year-yin-yoga-sound-bath-tickets-2005948214107": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-circle-end-of-year-yin-yoga-sound-bath-tickets-2005948214107",
+"checked_at": "2026-12-26T16:49:01Z"
+},
+"https://www.eventbrite.com/e/gentle-vinyasa-yoga-with-franci-tickets-2003669955775": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/gentle-vinyasa-yoga-with-franci-tickets-2003669955775",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/full-moon-sound-bath-healing-tickets-2007766528735": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-sound-bath-healing-tickets-2007766528735",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/hello-2027-new-years-day-sunrise-beach-yoga-intention-setting-tickets-2007874492658": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/hello-2027-new-years-day-sunrise-beach-yoga-intention-setting-tickets-2007874492658",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/holiday-nature-walk-tickets-2006888136440": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/holiday-nature-walk-tickets-2006888136440",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/meditate-with-a-monk-in-miami-beach-fl-a-mindful-start-to-2027-registration-2007242916597": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/meditate-with-a-monk-in-miami-beach-fl-a-mindful-start-to-2027-registration-2007242916597",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2006740212997": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/new-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2006740212997",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/pilates-mat-on-the-intracoastal-tickets-1984672162865": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/pilates-mat-on-the-intracoastal-tickets-1984672162865",
+"checked_at": "2026-12-26T16:49:02Z"
+},
+"https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668800400": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668800400",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709070823": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709070823",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sunday-sunrise-meditation-tickets-1992169858675": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunday-sunrise-meditation-tickets-1992169858675",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507602769": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-beach-yoga-at-the-seagate-beach-club-tickets-1988507602769",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367605792": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunrise-yoga-on-the-beach-every-wednesday-7-am--tickets-1979367605792",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/super-full-moon-in-leo-flow-breathwork-free-yoga-miami-beach-10am-tickets-2006627113714": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/super-full-moon-in-leo-flow-breathwork-free-yoga-miami-beach-10am-tickets-2006627113714",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/the-last-sunrise-of-2026-yoga-flow-guided-meditation-tickets-2007690621695": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/the-last-sunrise-of-2026-yoga-flow-guided-meditation-tickets-2007690621695",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892754036": {
+"quote": "Come get a great sober workout!",
+"where": "event description",
+"evidence_url": "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892754036",
+"match": "sober",
+"org": false,
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/sunset-beach-yoga-flow-into-the-new-year-tickets-2006927857246": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sunset-beach-yoga-flow-into-the-new-year-tickets-2006927857246",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/w-miami-january-reset-month-pilates-flow-with-wellness-society-of-miami-tickets-2007575235572": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/w-miami-january-reset-month-pilates-flow-with-wellness-society-of-miami-tickets-2007575235572",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721090721": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721090721",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723690798": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-at-the-jupiter-lighthouse-tickets-1977723690798",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/welcome-the-year-an-intentional-vinyasa-yoga-class-tickets-2007685477308": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/welcome-the-year-an-intentional-vinyasa-yoga-class-tickets-2007685477308",
+"checked_at": "2026-12-26T16:49:03Z"
+},
+"https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475349271": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475349271",
+"checked_at": "2026-12-26T16:49:04Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16773": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16773",
+"checked_at": "2026-12-26T16:49:04Z"
 }
 }
