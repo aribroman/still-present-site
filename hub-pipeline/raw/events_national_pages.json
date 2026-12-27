@@ -789,7 +789,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2004918037822": {
-"checked_at": "2026-12-20T16:01:51Z",
+"checked_at": "2026-12-27T17:20:14Z",
 "evidence_url": "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2004918037822",
 "startDate": "2027-01-31T15:00:00-05:00",
 "endDate": "2027-01-31T20:30:00-05:00",
@@ -903,7 +903,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157": {
-"checked_at": "2026-12-15T08:27:01Z",
+"checked_at": "2026-12-27T17:20:15Z",
 "evidence_url": "https://www.eventbrite.com/e/generation-sos-speaker-night-tickets-2004965625157",
 "startDate": "2027-01-20T18:30:00-08:00",
 "endDate": "2027-01-20T20:30:00-08:00",
@@ -1816,7 +1816,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626396569": {
-"checked_at": "2026-12-14T02:25:05Z",
+"checked_at": "2026-12-27T17:20:14Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-la-wildest-improv-comedy-show-tickets-2006626396569",
 "startDate": "2027-01-08T21:00:00-08:00",
 "endDate": "2027-01-08T22:30:00-08:00",
@@ -1837,7 +1837,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203": {
-"checked_at": "2026-12-14T02:25:07Z",
+"checked_at": "2026-12-27T17:20:14Z",
 "evidence_url": "https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203",
 "startDate": "2027-01-10T19:00:00-08:00",
 "endDate": "2027-01-10T20:00:00-08:00",
@@ -2039,7 +2039,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2005030485155": {
-"checked_at": "2026-12-20T16:01:52Z",
+"checked_at": "2026-12-27T17:20:13Z",
 "evidence_url": "https://www.eventbrite.com/e/nyc-squish-stretch-smoosh-snuggles-wmonique-peter-aviva-tickets-2005030485155",
 "startDate": "2027-01-31T15:00:00-05:00",
 "endDate": "2027-01-31T20:30:00-05:00",
@@ -2129,7 +2129,7 @@
 "org": true
 },
 "https://www.eventbrite.com/e/smart-recovery-friends-family-support-group-tickets-2006736534996": {
-"checked_at": "2026-12-20T16:01:54Z",
+"checked_at": "2026-12-27T17:20:16Z",
 "evidence_url": "https://www.eventbrite.com/e/smart-recovery-friends-family-support-group-tickets-2006736534996",
 "startDate": "2027-01-08T19:00:00-08:00",
 "endDate": "2027-01-08T20:30:00-08:00",
@@ -2141,7 +2141,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-addiction-recovery-support-group-tickets-2006736780731": {
-"checked_at": "2026-12-20T16:01:54Z",
+"checked_at": "2026-12-27T17:20:16Z",
 "evidence_url": "https://www.eventbrite.com/e/temecula-valley-hospital-smart-recovery-addiction-recovery-support-group-tickets-2006736780731",
 "startDate": "2027-01-08T19:00:00-08:00",
 "endDate": "2027-01-08T20:30:00-08:00",
@@ -2396,5 +2396,145 @@
 "price_lo": 0.0,
 "price_hi": 0.0,
 "none": true
+},
+"https://www.eventbrite.com/e/hypoxixtm-breathwork-total-body-fitness-donation-based-tickets-2006345533500": {
+"checked_at": "2026-12-27T17:20:13Z",
+"evidence_url": "https://www.eventbrite.com/e/hypoxixtm-breathwork-total-body-fitness-donation-based-tickets-2006345533500",
+"startDate": "2027-01-07T17:30:00-05:00",
+"endDate": "2027-01-07T18:30:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/fbs-events-dry-january-journaling-workshop-tickets-2006609551184": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/fbs-events-dry-january-journaling-workshop-tickets-2006609551184",
+"startDate": "2027-01-20T18:30:00-05:00",
+"endDate": "2027-01-20T19:30:00-05:00",
+"price_lo": 7.0,
+"price_hi": 7.0,
+"quote": "Join author Tawny Lara for a reflective, judgment-free journaling workshop inspired by The Sobriety Deck.",
+"where": "event description",
+"match": "Sobriety",
+"org": false
+},
+"https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226197023": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/yoga-for-addiction-recovery-and-overcoming-eating-disorders-tickets-1986226197023",
+"startDate": "2026-12-30T11:00:00-05:00",
+"endDate": "2026-12-30T12:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Learn how yoga can aid in recovery from substance use and eating disorders.",
+"where": "event description",
+"match": "in recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/alcohol-free-new-years-eve-the-maze-tickets-2007680752175": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/alcohol-free-new-years-eve-the-maze-tickets-2007680752175",
+"startDate": "2026-12-31T20:00:00-05:00",
+"endDate": "2027-01-01T00:30:00-05:00",
+"price_lo": 241.94,
+"price_hi": 241.94,
+"quote": "Close out 2026 with us at The Maze (NYC's alcohol-free members club) for an evening of celebration.",
+"where": "event description",
+"match": "alcohol-free",
+"org": false
+},
+"https://www.eventbrite.com/e/unmade-in-mexico-tickets-2007484134085": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/unmade-in-mexico-tickets-2007484134085",
+"quote": "A night of standup poetry where we talk everything from growing up in LA, to being sober, to all the fun desmadre that led us to this moment",
+"where": "page description",
+"match": "sober",
+"org": false
+},
+"https://www.eventbrite.com/e/floating-magical-sound-bath-in-west-hollywood-serene-unique-tickets-2004697712824": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/floating-magical-sound-bath-in-west-hollywood-serene-unique-tickets-2004697712824",
+"startDate": "2027-01-03T11:00:00-08:00",
+"endDate": "2027-01-03T12:15:00-08:00",
+"price_lo": 33.85,
+"price_hi": 65.87,
+"none": true
+},
+"https://www.eventbrite.com/e/in-person-soulful-sundays-holiday-sound-bath-breathwork-intentions-tickets-2003697523230": {
+"checked_at": "2026-12-27T17:20:14Z",
+"evidence_url": "https://www.eventbrite.com/e/in-person-soulful-sundays-holiday-sound-bath-breathwork-intentions-tickets-2003697523230",
+"startDate": "2026-12-27T09:45:00-08:00",
+"endDate": "2026-12-27T11:00:00-08:00",
+"price_lo": 37.05,
+"price_hi": 37.05,
+"none": true
+},
+"https://www.eventbrite.com/e/unique-floating-magical-sound-bath-in-west-hollywood-serene-unique-tickets-2004739098610": {
+"checked_at": "2026-12-27T17:20:15Z",
+"evidence_url": "https://www.eventbrite.com/e/unique-floating-magical-sound-bath-in-west-hollywood-serene-unique-tickets-2004739098610",
+"startDate": "2027-01-03T13:00:00-08:00",
+"endDate": "2027-01-03T14:15:00-08:00",
+"price_lo": 33.85,
+"price_hi": 65.87,
+"none": true
+},
+"https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623346774": {
+"checked_at": "2026-12-27T17:20:15Z",
+"evidence_url": "https://www.eventbrite.com/e/free-meetings-offer-support-for-food-addiction-tickets-1981623346774",
+"startDate": "2027-01-02T08:00:00-08:00",
+"endDate": "2027-01-02T09:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Food Addicts in Recovery Anonymous (FA)",
+"where": "organizer",
+"match": "Food Addicts in Recovery Anonymous",
+"org": true
+},
+"https://www.eventbrite.com/e/addiction-recovery-program-tickets-2007244443163": {
+"checked_at": "2026-12-27T17:20:15Z",
+"evidence_url": "https://www.eventbrite.com/e/addiction-recovery-program-tickets-2007244443163",
+"startDate": "2027-01-06T18:00:00-08:00",
+"endDate": "2027-01-06T19:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Addiction Recovery Program",
+"where": "event description",
+"match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768288514": {
+"checked_at": "2026-12-27T17:20:17Z",
+"evidence_url": "https://www.eventbrite.com/e/the-purpose-of-recovery-a-smart-recovery-meeting-tickets-1989768288514",
+"startDate": "2026-12-28T17:00:00-08:00",
+"endDate": "2026-12-28T18:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Free, science-based SMART Recovery meetings.",
+"where": "event description",
+"match": "SMART Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536161948": {
+"checked_at": "2026-12-27T17:20:16Z",
+"evidence_url": "https://www.eventbrite.com/e/honoring-the-circle-red-road-to-wellbriety-tickets-1979536161948",
+"startDate": "2027-01-01T12:00:00-08:00",
+"endDate": "2027-01-01T13:30:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "12-Step the Native American Way.",
+"where": "event description",
+"match": "12-Step",
+"org": false
+},
+"https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539484887": {
+"checked_at": "2026-12-27T17:20:17Z",
+"evidence_url": "https://www.eventbrite.com/e/all-recovery-meeting-tickets-1979539484887",
+"startDate": "2027-01-01T18:00:00-08:00",
+"endDate": "2027-01-01T19:00:00-08:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "All Recovery Meetings offer a universal, inclusive support space for individuals navigating various paths to addiction recovery.",
+"where": "event description",
+"match": "addiction recovery",
+"org": false
 }
 }

@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-26T16:49:00Z"
+"checked_at": "2026-12-27T17:20:36Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1159,7 +1159,7 @@
 "https://www.eventbrite.com/e/beach-yoga-season-5-weekly-donation-class-at-carlin-park-tickets-2002568442118": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/beach-yoga-season-5-weekly-donation-class-at-carlin-park-tickets-2002568442118",
-"checked_at": "2026-12-19T15:46:21Z"
+"checked_at": "2026-12-27T17:20:37Z"
 },
 "https://www.eventbrite.co.uk/e/joe-the-juice-burning-soles-5k-run-club-miami-december-tickets-2004696623566": {
 "none": true,
@@ -1239,7 +1239,7 @@
 "https://www.eventbrite.com/e/pups-yoga-on-the-rooftop-with-village-yoga-x-furry-friends-tickets-2004613328428": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/pups-yoga-on-the-rooftop-with-village-yoga-x-furry-friends-tickets-2004613328428",
-"checked_at": "2026-12-20T16:02:17Z"
+"checked_at": "2026-12-27T17:20:38Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16826": {
 "none": true,
@@ -1408,5 +1408,50 @@
 "none": true,
 "evidence_url": "https://www.myboca.us/calendar.aspx?EID=16773",
 "checked_at": "2026-12-26T16:49:04Z"
+},
+"https://www.eventbrite.com/e/5-sunday-yoga-at-the-vizcaya-village-farmers-market-tickets-738838213987?aff=web&occurrence=2027-01-03": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/5-vizcaya-village-wellness-class-yoga-breathwork-sound-healing-tickets-738838213987?occurrence=2027-01-03&aff=web",
+"checked_at": "2026-12-27T17:20:36Z"
+},
+"https://www.eventbrite.com/e/full-circle-end-of-the-year-sound-bath-and-yin-yoga-tickets-2005940573253": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-circle-end-of-the-year-sound-bath-and-yin-yoga-tickets-2005940573253",
+"checked_at": "2026-12-27T17:20:36Z"
+},
+"https://www.eventbrite.com/e/handpan-meditation-with-yoni-marcos-tickets-2005797417069": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/handpan-meditation-with-yoni-marcos-tickets-2005797417069",
+"checked_at": "2026-12-27T17:20:36Z"
+},
+"https://www.eventbrite.com/e/free-morning-yoga-gentle-flow-back-pain-relief-miami-beach-fri-10am-tickets-2006621274248": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/free-morning-yoga-gentle-flow-back-pain-relief-miami-beach-fri-10am-tickets-2006621274248",
+"checked_at": "2026-12-27T17:20:37Z"
+},
+"https://www.eventbrite.com/e/5th-annual-running-edge-joumou-5k-fitness-fete-sneaker-drive-tickets-2005487347643": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/5th-annual-running-edge-joumou-5k-fitness-fete-sneaker-drive-tickets-2005487347643",
+"checked_at": "2026-12-27T17:20:37Z"
+},
+"https://www.eventbrite.com/e/annual-new-years-day-2027-yoga-flow-on-fort-lauderdale-beach-tickets-1998505855813": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/annual-new-years-day-2027-yoga-flow-on-fort-lauderdale-beach-tickets-1998505855813",
+"checked_at": "2026-12-27T17:20:37Z"
+},
+"https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668777331": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668777331",
+"checked_at": "2026-12-27T17:20:37Z"
+},
+"https://www.eventbrite.com/e/mindful-wellness-walk-in-fort-lauderdale-tickets-1996411946875": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/mindful-wellness-walk-in-fort-lauderdale-tickets-1996411946875",
+"checked_at": "2026-12-27T17:20:37Z"
+},
+"https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-12227-invite-share-tickets-2007673540605": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-12227-invite-share-tickets-2007673540605",
+"checked_at": "2026-12-27T17:20:38Z"
 }
 }
