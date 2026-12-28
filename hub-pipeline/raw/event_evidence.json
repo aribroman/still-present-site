@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-27T17:20:36Z"
+"checked_at": "2026-12-28T21:26:29Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1136,7 +1136,7 @@
 "https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/yoga-at-green-market-pompano-beach-tickets-2004654178612",
-"checked_at": "2026-12-21T20:09:32Z"
+"checked_at": "2026-12-28T21:26:29Z"
 },
 "https://www.eventbrite.com/e/yoga-kirtan-community-night-in-coconut-grove-tickets-1987475347265": {
 "none": true,
