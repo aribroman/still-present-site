@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-28T21:26:29Z"
+"checked_at": "2026-12-29T18:41:44Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -973,7 +973,7 @@
 "https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287": {
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-manifestation-tickets-2004499942287",
-"checked_at": "2026-12-22T17:54:54Z"
+"checked_at": "2026-12-29T18:41:45Z"
 },
 "https://www.eventbrite.com/e/delray-vibe-flow-house-mingle-acai-yoga-cinema-night-jam-sesh-tickets-2006046524155": {
 "none": true,

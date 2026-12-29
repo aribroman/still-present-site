@@ -810,7 +810,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880": {
-"checked_at": "2026-12-22T17:54:46Z",
+"checked_at": "2026-12-29T18:41:39Z",
 "evidence_url": "https://www.eventbrite.com/e/new-years-eve-party-aa-meeting-tickets-2004980911880",
 "startDate": "2026-12-31T20:00:00-08:00",
 "endDate": "2027-01-01T01:00:00-08:00",
@@ -846,7 +846,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882": {
-"checked_at": "2026-12-22T17:54:46Z",
+"checked_at": "2026-12-29T18:41:38Z",
 "evidence_url": "https://www.eventbrite.com/e/drunk-theatre-new-years-special-las-wildest-improv-comedy-show-tickets-2003994294882",
 "startDate": "2027-01-01T21:00:00-08:00",
 "endDate": "2027-01-01T22:30:00-08:00",
@@ -1464,7 +1464,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822": {
-"checked_at": "2026-12-22T17:54:46Z",
+"checked_at": "2026-12-29T18:41:38Z",
 "evidence_url": "https://www.eventbrite.com/e/angela-white-formerly-blac-chyna-sober-mine-book-signing-meet-greet-tickets-2005817728822",
 "startDate": "2027-01-18T19:00:00-08:00",
 "endDate": "2027-01-18T21:00:00-08:00",
@@ -1485,7 +1485,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-29T18:41:39Z",
 "evidence_url": "https://www.eventbrite.com/e/addiction-recovery-support-weekly-sundays-7-and-8-tickets-2005102028142",
 "startDate": "2027-01-03T19:00:00-08:00",
 "endDate": "2027-01-03T20:00:00-08:00",
@@ -1506,7 +1506,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970": {
-"checked_at": "2026-12-22T17:54:46Z",
+"checked_at": "2026-12-29T18:41:39Z",
 "evidence_url": "https://www.eventbrite.com/e/meet-irl-sober-speed-dating-ages-30-39-tickets-2004662990970",
 "startDate": "2027-01-06T18:30:00-06:00",
 "endDate": "2027-01-06T21:00:00-06:00",
@@ -1952,7 +1952,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-29T18:41:39Z",
 "evidence_url": "https://www.eventbrite.com/e/speakerthon-with-trina-jackson-tickets-1993366408588",
 "startDate": "2027-01-09T13:00:00-06:00",
 "endDate": "2027-01-09T17:00:00-06:00",
@@ -2641,6 +2641,130 @@
 "quote": "Healing Through the Savior: Addiction Recovery Program (Open to All)",
 "where": "event description",
 "match": "Addiction Recovery",
+"org": false
+},
+"https://www.eventbrite.com/e/pilates-and-purpose-tickets-2007570535514": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/pilates-and-purpose-tickets-2007570535514",
+"startDate": "2027-01-02T11:00:00-06:00",
+"endDate": "2027-01-02T13:00:00-06:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"none": true
+},
+"https://www.eventbrite.com/e/a-latte-pilates-tickets-2007241896546": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/a-latte-pilates-tickets-2007241896546",
+"startDate": "2027-01-09T07:00:00-06:00",
+"endDate": "2027-01-09T08:30:00-06:00",
+"price_lo": 28.52,
+"price_hi": 28.52,
+"none": true
+},
+"https://www.eventbrite.com/e/quiet-storm-formerly-trap-yoga-tickets-2007781210649": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/quiet-storm-formerly-trap-yoga-tickets-2007781210649",
+"startDate": "2027-01-10T10:00:00-05:00",
+"endDate": "2027-01-10T11:00:00-05:00",
+"price_lo": 21.2,
+"price_hi": 115.06,
+"none": true
+},
+"https://www.eventbrite.com/e/sound-in-the-round-an-immersive-sound-bath-tickets-2003315378224": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/sound-in-the-round-an-immersive-sound-bath-tickets-2003315378224",
+"startDate": "2027-01-10T10:00:00-05:00",
+"endDate": "2027-01-10T11:00:00-05:00",
+"price_lo": 51.89,
+"price_hi": 51.89,
+"none": true
+},
+"https://www.eventbrite.com/e/stress-release-saturday-evening-sound-bath-tickets-1992577709568": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/stress-release-saturday-evening-sound-bath-tickets-1992577709568",
+"startDate": "2027-01-02T17:00:00-05:00",
+"endDate": "2027-01-02T18:00:00-05:00",
+"price_lo": 49.87,
+"price_hi": 49.87,
+"none": true
+},
+"https://www.eventbrite.com/e/wellness-club-meditation-for-a-happy-month-now-monthly-tickets-2005787671921": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/wellness-club-meditation-for-a-happy-month-now-monthly-tickets-2005787671921",
+"startDate": "2027-01-03T18:30:00-05:00",
+"endDate": "2027-01-03T20:00:00-05:00",
+"price_lo": 26.75,
+"price_hi": 26.75,
+"none": true
+},
+"https://www.eventbrite.com/e/the-winter-exhale-yoga-sound-bath-brunch-experience-tickets-2006881818543": {
+"checked_at": "2026-12-29T18:41:39Z",
+"evidence_url": "https://www.eventbrite.com/e/the-winter-exhale-yoga-sound-bath-brunch-experience-tickets-2006881818543",
+"startDate": "2027-01-23T11:30:00-05:00",
+"endDate": "2027-01-23T14:00:00-05:00",
+"price_lo": 12.51,
+"price_hi": 49.87,
+"none": true
+},
+"https://www.eventbrite.com/e/bold-yoga-collective-restoration-station-tickets-2004922823135": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/bold-yoga-collective-restoration-station-tickets-2004922823135",
+"startDate": "2027-01-16T10:30:00-05:00",
+"endDate": "2027-01-16T23:30:00-05:00",
+"price_lo": 17.85,
+"price_hi": 17.85,
+"none": true
+},
+"https://www.eventbrite.com/e/chakra-reset-sunday-evening-sound-bath-tickets-1992599712379": {
+"error": "<HTTPError 404: 'Not Found'>",
+"checked_at": "2026-12-29T18:41:39Z"
+},
+"https://www.eventbrite.com/e/tapping-into-joy-a-heart-forward-yoga-workshop-with-jyll-salk-tickets-2006293023441": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/tapping-into-joy-a-heart-forward-yoga-workshop-with-jyll-salk-tickets-2006293023441",
+"startDate": "2027-01-09T12:30:00-05:00",
+"endDate": "2027-01-09T14:00:00-05:00",
+"price_lo": 45.0,
+"price_hi": 45.0,
+"none": true
+},
+"https://www.eventbrite.com/e/1111-awakening-sunday-morning-sound-bath-tickets-1992434988686": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/1111-awakening-sunday-morning-sound-bath-tickets-1992434988686",
+"startDate": "2027-01-03T11:00:00-05:00",
+"endDate": "2027-01-03T12:00:00-05:00",
+"price_lo": 49.87,
+"price_hi": 49.87,
+"none": true
+},
+"https://www.eventbrite.com/e/the-remedy-formerly-rb-yoga-tickets-2007780889689": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/the-remedy-formerly-rb-yoga-tickets-2007780889689",
+"startDate": "2027-01-10T11:30:00-05:00",
+"endDate": "2027-01-10T12:30:00-05:00",
+"price_lo": 35.88,
+"price_hi": 52.86,
+"none": true
+},
+"https://www.eventbrite.com/e/the-couples-stretch-experience-registration-2004265006588": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/the-couples-stretch-experience-registration-2004265006588",
+"startDate": "2027-01-15T18:00:00-05:00",
+"endDate": "2027-01-15T21:00:00-05:00",
+"price_lo": 125.0,
+"price_hi": 125.0,
+"none": true
+},
+"https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682098120": {
+"checked_at": "2026-12-29T18:41:40Z",
+"evidence_url": "https://www.eventbrite.com/e/celebrate-recovery-tickets-2004682098120",
+"startDate": "2026-12-31T19:00:00-05:00",
+"endDate": "2026-12-31T21:00:00-05:00",
+"price_lo": 0.0,
+"price_hi": 0.0,
+"quote": "Eventbrite - Mary Kay Isaacs presents Celebrate Recovery - Thursday, December 31, 2026 at Oakdale Church, Community Hall, Olney, MD.",
+"where": "page description",
+"match": "Celebrate Recovery",
 "org": false
 }
 }
