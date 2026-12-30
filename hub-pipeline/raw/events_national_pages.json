@@ -578,7 +578,7 @@
 },
 "https://www.eventbrite.com/e/food-addicts-in-recovery-anonymous-meeting-tickets-2003371525161": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-26T16:48:55Z"
+"checked_at": "2026-12-30T18:22:20Z"
 },
 "https://www.eventbrite.com/e/recovery-walks-presented-by-ccar-tickets-1996505399394": {
 "checked_at": "2026-12-25T17:34:13Z",
@@ -592,7 +592,7 @@
 },
 "https://www.eventbrite.com/e/zero-proof-cocktails-tasty-sips-without-the-spirits-tickets-2003478934425": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-26T16:48:55Z"
+"checked_at": "2026-12-30T18:22:20Z"
 },
 "https://www.eventbrite.com/e/sweat-strength-and-sobriety-tickets-1998892752030": {
 "checked_at": "2026-12-25T17:34:13Z",
@@ -991,7 +991,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561": {
-"checked_at": "2026-12-23T17:48:24Z",
+"checked_at": "2026-12-30T18:22:18Z",
 "evidence_url": "https://www.eventbrite.com/e/get-lit-dry-january-tickets-2000316186561",
 "startDate": "2027-01-19T17:30:00-06:00",
 "endDate": "2027-01-19T19:30:00-06:00",
@@ -1119,7 +1119,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031": {
-"checked_at": "2026-12-23T17:48:25Z",
+"checked_at": "2026-12-30T18:22:18Z",
 "evidence_url": "https://www.eventbrite.com/e/sober-girls-houston-mocktail-tour-tickets-2002455074031",
 "startDate": "2027-01-08T18:00:00-06:00",
 "endDate": "2027-01-08T20:00:00-06:00",
@@ -1170,7 +1170,7 @@
 "org": false
 },
 "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972": {
-"checked_at": "2026-12-23T17:48:25Z",
+"checked_at": "2026-12-30T18:22:18Z",
 "evidence_url": "https://www.eventbrite.com/e/post-sunset-a-nighttime-wellness-social-tickets-2003535953972",
 "startDate": "2027-01-17T17:00:00-06:00",
 "endDate": "2027-01-17T21:00:00-06:00",
@@ -1642,7 +1642,7 @@
 "none": true
 },
 "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518": {
-"checked_at": "2026-12-23T17:48:25Z",
+"checked_at": "2026-12-30T18:22:18Z",
 "evidence_url": "https://www.eventbrite.com/e/roll-for-recovery-tickets-2005719667518",
 "startDate": "2027-01-30T10:00:00-06:00",
 "endDate": "2027-01-30T12:00:00-06:00",
@@ -2362,16 +2362,14 @@
 "org": false
 },
 "https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685650098": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-30T18:22:19Z",
 "evidence_url": "https://www.eventbrite.com/e/weekend-wellness-yoga-with-paris-fit-tickets-1980685650098",
 "startDate": "2026-12-26T09:30:00-05:00",
 "endDate": "2026-12-26T10:30:00-05:00",
-"price_lo": 33.85,
-"price_hi": 33.85,
 "none": true
 },
 "https://www.eventbrite.com/e/prayer-pilates-tickets-2005907614673": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-30T18:22:19Z",
 "evidence_url": "https://www.eventbrite.com/e/prayer-pilates-tickets-2005907614673",
 "startDate": "2027-01-01T18:00:00-05:00",
 "endDate": "2027-01-01T21:00:00-05:00",
@@ -2380,14 +2378,14 @@
 "none": true
 },
 "https://www.eventbrite.com/e/world-meditation-day-sound-healing-deep-guided-meditation-tickets-2006402008418": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-30T18:22:19Z",
 "evidence_url": "https://www.eventbrite.com/e/world-meditation-day-sound-healing-deep-guided-meditation-tickets-2006402008418",
 "startDate": "2026-12-21T18:00:00-05:00",
 "endDate": "2026-12-21T19:00:00-05:00",
 "none": true
 },
 "https://www.eventbrite.com/e/to-kill-a-mocktail-chapter-one-tickets-2006446838506": {
-"checked_at": "2026-12-22T17:54:47Z",
+"checked_at": "2026-12-30T18:22:20Z",
 "evidence_url": "https://www.eventbrite.com/e/to-kill-a-mocktail-chapter-one-tickets-2006446838506",
 "startDate": "2027-01-12T17:30:00-05:00",
 "endDate": "2027-01-12T19:30:00-05:00",
@@ -2717,7 +2715,7 @@
 },
 "https://www.eventbrite.com/e/chakra-reset-sunday-evening-sound-bath-tickets-1992599712379": {
 "error": "<HTTPError 404: 'Not Found'>",
-"checked_at": "2026-12-29T18:41:39Z"
+"checked_at": "2026-12-30T18:22:18Z"
 },
 "https://www.eventbrite.com/e/tapping-into-joy-a-heart-forward-yoga-workshop-with-jyll-salk-tickets-2006293023441": {
 "checked_at": "2026-12-29T18:41:40Z",

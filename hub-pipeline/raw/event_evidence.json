@@ -6,7 +6,7 @@
 },
 "https://www.daniapointe.com/events": {
 "error": "<HTTPError 403: 'Forbidden'>",
-"checked_at": "2026-12-29T18:41:44Z"
+"checked_at": "2026-12-30T18:22:24Z"
 },
 "https://events.miamibeachfl.gov/event/miami-art-week-the-paddle-in-the-park-classic/": {
 "none": true,
@@ -1149,7 +1149,7 @@
 "evidence_url": "https://www.eventbrite.com/e/crossflorida-conference-2027-tickets-1998550473265",
 "match": "12-step",
 "org": false,
-"checked_at": "2026-12-23T17:48:31Z"
+"checked_at": "2026-12-30T18:22:25Z"
 },
 "https://www.myboca.us/calendar.aspx?EID=16825": {
 "none": true,
@@ -1453,5 +1453,35 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/full-moon-yoga-sound-healing-potluck-12227-invite-share-tickets-2007673540605",
 "checked_at": "2026-12-27T17:20:38Z"
+},
+"https://www.eventbrite.com/e/mat-pilates-sculpt-at-the-seagate-golf-club-tickets-2004377455927": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/mat-pilates-sculpt-at-the-seagate-golf-club-tickets-2004377455927",
+"checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709071826": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/sound-bath-with-ben-amrita-at-ingress-gallery-tickets-2005709071826",
+"checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721091724": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/volunteer-at-pike-food-forest-learn-skills-earn-service-hours-tickets-2003721091724",
+"checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668801403": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/joy-of-life-yoga-with-amrita-tickets-2006668801403",
+"checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.eventbrite.com/e/yoga-for-all-free-bi-monthly-yoga-sessions-tickets-1995617290035": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-for-all-free-bi-monthly-yoga-sessions-tickets-1995617290035",
+"checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.eventbrite.com/e/yoga-sound-bath-nature-art-bonnet-museum-garden-tickets-2006668655968": {
+"none": true,
+"evidence_url": "https://www.eventbrite.com/e/yoga-sound-bath-nature-art-bonnet-museum-garden-tickets-2006668655968",
+"checked_at": "2026-12-30T18:22:25Z"
 }
 }
