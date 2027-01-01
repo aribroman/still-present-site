@@ -853,7 +853,7 @@
 "https://www.frostscience.org/event/muve-volunteer-workday-january-2027/": {
 "none": true,
 "evidence_url": "https://www.frostscience.org/event/muve-volunteer-workday-january-2027/",
-"checked_at": "2026-12-25T17:34:18Z"
+"checked_at": "2027-01-01T18:47:45Z"
 },
 "https://www.eventbrite.com/e/full-moon-yoga-at-the-seagate-beach-club-tickets-1998371952304": {
 "none": true,
@@ -1483,5 +1483,10 @@
 "none": true,
 "evidence_url": "https://www.eventbrite.com/e/yoga-sound-bath-nature-art-bonnet-museum-garden-tickets-2006668655968",
 "checked_at": "2026-12-30T18:22:25Z"
+},
+"https://www.myboca.us/calendar.aspx?EID=16827": {
+"none": true,
+"evidence_url": "https://www.myboca.us/calendar.aspx?EID=16827",
+"checked_at": "2027-01-01T18:47:45Z"
 }
 }
